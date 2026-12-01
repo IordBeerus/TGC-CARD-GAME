@@ -1,0 +1,63 @@
+# ---- Unity generated / machine specific ----
+mygameproject/[Ll]ibrary/
+mygameproject/[Tt]emp/
+mygameproject/[Oo]bj/
+mygameproject/[Bb]uild/
+mygameproject/[Bb]uilds/
+mygameproject/[Ll]ogs/
+mygameproject/[Uu]ser[Ss]ettings/
+mygameproject/[Mm]emoryCaptures/
+mygameproject/[Rr]ecordings/
+mygameproject/[Qq]uarantine/
+mygameproject/RipFixBackup/
+mygameproject/*.csproj
+mygameproject/*.sln
+mygameproject/*.unityproj
+mygameproject/*.user
+mygameproject/sysinfo.txt
+*.suo
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+obj/
+Temp/
+Logs/
+UserSettings/
+
+# ---- build output shipped outside the project ----
+WebGLBuild/
+WindowsBuild/
+PlayInBrowser.log
+unity_editor_log.txt
+*.apk
+*.aab
+*.xapk
+
+# ---- files over GitHub's 100 MB per-file limit ----
+# (kept out of git; 3.3 GB in total, all under Assets/Mesh plus one scene)
+mygameproject/Assets/Mesh/Female_Combined_LOD0.asset
+mygameproject/Assets/Mesh/Female_Combined_LOD1.asset
+mygameproject/Assets/Mesh/Male_Combined_LOD0.asset
+mygameproject/Assets/Mesh/Male_Combined_LOD1.asset
+mygameproject/Assets/Mesh/Beard_01_LOD0.asset
+mygameproject/Assets/Mesh/Beard_01_LOD1.asset
+mygameproject/Assets/Mesh/Beard_02_LOD0.asset
+mygameproject/Assets/Mesh/Beard_02_LOD1.asset
+mygameproject/Assets/Mesh/Beard_03_LOD0.asset
+mygameproject/Assets/Mesh/Beard_03_LOD1.asset
+mygameproject/Assets/Mesh/Beard_04_LOD0.asset
+mygameproject/Assets/1_Game/Scenes/StartOptimized.unity
+
+# ---- editor / OS noise ----
+.vs/
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store

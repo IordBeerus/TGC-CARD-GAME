@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_Scenes:
+  - enabled: 1
+    path: Assets/GeneralArcade/Startup.unity
+    guid: 6ae9f52fedf7b7645b11b68fb31aed37
+  - enabled: 1
+    path: Assets/1_Game/Scenes/Title.unity
+    guid: 760162c63c1a3db45b92a10d151cb4a1
+  - enabled: 1
+    path: Assets/1_Game/Scenes/StartOptimized.unity
+    guid: 66b161737a577c14898f6f47f259181d
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
