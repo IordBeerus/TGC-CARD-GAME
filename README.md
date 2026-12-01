@@ -9,6 +9,33 @@ with AssetRipper and brought back to a playable state.
 - **C# source:** 700 scripts under `mygameproject/Assets/Scripts/Assembly-CSharp`, plus the
   `Assets/Editor` tooling used to repair the ripped project
 
+## Play in the browser
+
+**https://iordbeerus.github.io/TGC-CARD-GAME/**
+
+GitHub Pages serves the player page from `docs/`; the game data is too large for a Pages site
+(1 GB cap) and too large for one git file (100 MB cap), so it lives in `web-data/` as 13 ~90 MB
+parts. The page downloads them from `raw.githubusercontent.com` (which allows cross-origin
+reads), stitches them back into the original gzip file, unpacks it in the browser and hands the
+result to Unity. Expect a ~1.2 GB download the first time; the parts are cached by the browser.
+
+Regenerate the pieces after a new Unity build:
+
+```bash
+python tools/split_web_data.py        # WebGLBuild/Build/WebGLBuild.data.unityweb -> web-data/
+python tools/build_docs_player.py     # Unity template + chunk loader -> docs/
+```
+
+To try the same page locally, serve the **repository root** (not `docs/`) and open `/docs/`:
+
+```bash
+python -m http.server 8080 --bind 127.0.0.1
+# then http://127.0.0.1:8080/docs/
+```
+
+The page uses `web-data/` relative to itself on localhost and GitHub's raw URLs online.
+For the full-fat local build instead, run `PlayInBrowser.bat` (serves `WebGLBuild/` on port 8080).
+
 ## Layout
 
 ```
@@ -23,6 +50,9 @@ mygameproject/            Unity project (open this folder in Unity Hub)
   ProjectSettings/          project settings, build order, quality levels
 AuxiliaryFiles/           AssetRipper path map + recovered game assemblies
 PlayInBrowser.bat / .ps1  serves the WebGL build on localhost:8080 and opens it
+docs/                     GitHub Pages player (index.html + loader/framework/wasm)
+web-data/                 the WebGL data file split into 13 parts + manifest.json
+tools/                    split_web_data.py, build_docs_player.py
 ```
 
 ## Opening / building
@@ -44,7 +74,7 @@ The full working folder is about 28 GB, which GitHub cannot host. Excluded by `.
 | --- | --- | --- |
 | `mygameproject/Library` | 14 GB | Unity's local cache, regenerated on first open |
 | `WindowsBuild/` | 5 GB | built player (`TCGCardShop.exe`) |
-| `WebGLBuild/` | 1.2 GB | built player, includes a 1.2 GB `.data.unityweb` |
+| `WebGLBuild/` | 1.2 GB | built player, includes a 1.2 GB `.data.unityweb` (its data file is in `web-data/`) |
 | `mygameproject/RipFixBackup` | 888 MB | pre-edit backups of assets |
 | 12 asset files in `Assets/Mesh` + `Assets/1_Game/Scenes/StartOptimized.unity` | 3.3 GB | each is over GitHub's 100 MB per-file limit |
 
