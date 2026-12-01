@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: BinderThickness_AnimCtrl
+  m_Controller: {fileID: 9100000, guid: 419f534a696d7974dbbcb26dcc87502c, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: a7e77f84ebc53cf4db2cca0b98b1134c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: b66126b821ef7704f99338c7c087e8de, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 1c1c22e20bc3b354da42dbb1f65a76e8, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9e87be7da614a1143a29813fa559a790, type: 2}

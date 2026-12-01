@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Icon_2_UP_CardPreserver
+  m_Rect:
+    serializedVersion: 2
+    x: 338.13647
+    y: 502.02676
+    width: 315.7874
+    height: 503.89713
+  m_Offset: {x: 14.96981, y: 2.024693}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 17.066666
+  m_Pivot: {x: 0.5474047, y: 0.50401807}
+  m_Extrude: 1
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RenderDataKey:
+    95f11bf91491ca0489f1355acaded042: 21300000
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 3
+    texture: {fileID: 2800000, guid: c9a2045898461ae498a5cafc6fccf6a3, type: 3}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 129
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 45
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 2c0029002b002a002b00290028002a0029002200280029002700280022002600270022002500260022002400250022002300240022002100230022000200210022002000210002001f00200002001e001f0002001d001e0002001c001d0002001b001c0002001a001b00020000001a00020019001a00000016001a0019001800160019001700160018001400160017001500160014001300150014000c0013001400120013000c00110012000c00100011000c000f0010000c000e000f000c000d000e000c000b000d000c0007000b000c000a000b00070008000a000700090008000700060004000500030005000400000003000400010003000000020001000000
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 45
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 904
+      _typelessdata: 0140ddc001606a410000000001a0e6c0013031410000000001c0e4c001c02841000000000180e8c001603d41000000000160eac001606a41000000000120eec001d05441000000000100f0c001706941000000000130044101b05641000000000110064101b04741000000000110064101d05441000000000130044101a02a41000000000100ff400100c340000000000180f74001a057410000000001a0f5400180ca3f000000000100f040010096bf000000000160db40012032c1000000000180d94001403fc10000000001c0d54001f043c10000000001e0a64001a066c10000000001a09b4001206ec1000000000100964001605b41000000000120944001206ec1000000000100b43f019058c1000000000100703e010061410000000001809dbf01e0624100000000016081c001a06641000000000160ccc001f025c1000000000180f7c001701ec100000000014003c101b01ac100000000013004c101a00cc100000000010007c10180f7c00000000001e008c101c0d5c00000000001d009c10140b0c00000000001b00bc101808ec00000000001a00cc101601f410000000001a00cc1018077c00000000001900dc101c055c00000000001800ec1014030c000000000016010c10180d9bf00000000013013c1010070bd0000000001c019c101c073400000000001801dc101d018410000000001601fc101e0e24000000000014021c10140034100000000013022c101f016410000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 338.13647
+      y: 502.02676
+      width: 315.7874
+      height: 503.89713
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 255, y: 500}
+    settingsRaw: 67
+    uvTransform: {x: 17.066666, y: 511, z: 17.066666, w: 756}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 3
+    texture: {fileID: 0}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes: []
+    m_IndexBuffer:
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 0
+      m_Channels: []
+      m_DataSize: 0
+      _typelessdata:
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 0, y: 0}
+    settingsRaw: 0
+    uvTransform: {x: 0, y: 0, z: 0, w: 0}
+    downscaleMultiplier: 0
+  m_PhysicsShape: []
+  m_Bones: []
+  m_ScriptableObjects: []
+  m_SpriteID:

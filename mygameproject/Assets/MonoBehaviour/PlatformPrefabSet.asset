@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4f714b0414408db25b03b52714a876b, type: 3}
+  m_Name: PlatformPrefabSet
+  m_EditorClassIdentifier:
+  m_Prefabs:
+  - m_PrefabName: TitleScreen
+    m_XboxPrefab: {fileID: 1709254077376921, guid: 092ffef377c332b42a20993a0359080f, type: 2}
+    m_PS4Prefab: {fileID: 1709254077376921, guid: 15ee54150fcd0e847955f7fee5eacf86, type: 2}
+    m_PS5Prefab: {fileID: 1709254077376921, guid: 15ee54150fcd0e847955f7fee5eacf86, type: 2}
+    m_MSStorePrefab: {fileID: 1709254077376921, guid: ea784002ff6b07c4ea8d8685ec3128a6, type: 2}
+    m_SwitchPrefab: {fileID: 1709254077376921, guid: b5269d781eadb194ea480fe33d5fd0d2, type: 2}
+  - m_PrefabName: SettingScreen
+    m_XboxPrefab: {fileID: 1709254077376921, guid: b4433d65288de5847a9ecad0630e1809, type: 2}
+    m_PS4Prefab: {fileID: 1709254077376921, guid: 67580f7a42b6035498e9a362be067ef9, type: 2}
+    m_PS5Prefab: {fileID: 1709254077376921, guid: e6bd09846d0850643a805cec3810c24d, type: 2}
+    m_MSStorePrefab: {fileID: 1709254077376921, guid: 6d0af7840e8920f4a9333fba87eb8da5, type: 2}
+    m_SwitchPrefab: {fileID: 1709254077376921, guid: df13dd77e58a9e243912588990642b22, type: 2}
+  - m_PrefabName: PauseScreen
+    m_XboxPrefab: {fileID: 1709254077376921, guid: b4d661663ef330e4c9f63c701aeb5106, type: 2}
+    m_PS4Prefab: {fileID: 1709254077376921, guid: b4d661663ef330e4c9f63c701aeb5106, type: 2}
+    m_PS5Prefab: {fileID: 1709254077376921, guid: b4d661663ef330e4c9f63c701aeb5106, type: 2}
+    m_MSStorePrefab: {fileID: 1709254077376921, guid: d6e9f8104814c064cb040fd839e1c532, type: 2}
+    m_SwitchPrefab: {fileID: 1709254077376921, guid: b4d661663ef330e4c9f63c701aeb5106, type: 2}

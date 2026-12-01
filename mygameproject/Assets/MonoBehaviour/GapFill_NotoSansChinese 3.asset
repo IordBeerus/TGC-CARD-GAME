@@ -1,0 +1,143 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -667331979, guid: 67dfb1fdfb2b407222eda8e23ac8b724, type: 3}
+  m_Name: GapFill_NotoSansChinese 3
+  m_EditorClassIdentifier:
+  m_Version: 1.1.0
+  m_FaceInfo:
+    m_FaceIndex: 0
+    m_FamilyName: Noto Sans SC
+    m_StyleName: Thin
+    m_PointSize: 40
+    m_Scale: 1
+    m_UnitsPerEM: 1000
+    m_LineHeight: 57.92
+    m_AscentLine: 46.4
+    m_CapLine: 30
+    m_MeanLine: 22
+    m_Baseline: 0
+    m_DescentLine: -11.52
+    m_SuperscriptOffset: 46.4
+    m_SuperscriptSize: 0.5
+    m_SubscriptOffset: -11.52
+    m_SubscriptSize: 0.5
+    m_UnderlineOffset: -6
+    m_UnderlineThickness: 2
+    m_StrikethroughOffset: 8.8
+    m_StrikethroughThickness: 2
+    m_TabWidth: 9
+  m_Material: {fileID: 2100000, guid: 3e394b84af21c7a4e9080efe2f31b669, type: 2}
+  m_SourceFontFileGUID: 2b747c277184bee4d938e7939c7b4250
+  m_CreationSettings:
+    sourceFontFileName:
+    sourceFontFileGUID: 2b747c277184bee4d938e7939c7b4250
+    faceIndex: 0
+    pointSizeSamplingMode: 1
+    pointSize: 40
+    padding: 5
+    paddingMode: 2
+    packingMode: 0
+    atlasWidth: 2048
+    atlasHeight: 2048
+    characterSetSelectionMode: 6
+    characterSequence: 6741,6746,6749,674E-6751,6753,6756,6759,675C,675E-6766,676A,676D,676F-6773,6775,6777,677C,677E-677F,6785,6787,6789,678B-678C,6790,6795,6797,679A,679C-679D,67A0-67A2,67A6,67A9,67AF,67B3-67B4,67B6-67B9,67BB,67C0-67C1,67C4,67C6,67CA,67CE-67D1,67D3-67D4,67D8,67DA,67DD-67DE,67E2,67E4,67E7,67E9,67EC,67EE-67EF,67F1,67F3-67F5,67FA-67FB,67FE-67FF,6801-6805,6813,6816-6817,681E,6821-6822,6829-682B,6832,6834,6838-6839,683C-683D,6840-6844,6846,6848,684D-684E,6850-6854,6859,685C-685D,685F,6863,6867,6874,6876-6877,687E-687F,6881,6883,6885,688D-688F,6893-6894,6897,689B,689D,689F-68A0,68A2,68A6-68A8,68AD,68AF-68B1,68B3,68B5-68B6,68B9-68BA,68BC,68C4,68C6,68C8-68CB,68CD,68CF,68D2,68D4-68D5,68D7-68D8,68DA,68DF-68E1,68E3,68E7,68EE-68EF,68F2,68F9-68FA,6900-6901,6904-6905,6908,690B-690F,6912,6919-691C,6921-6923,6925-6926,6928,692A,6930,6934,6936,6939,693D,693F,694A,6953-6955,6959-695A,695C-695E,6960-6962,6968,696A-696B,696D-696F,6973-6975,6977-6979,697C-697E,6981-6982,698A,698E,6991,6994-6995,6998,699B-699C,69A0,69A7,69AE,69B1-69B2,69B4,69BB,69BE-69BF,69C1,69C3,69C7,69CA-69CE,69D0,69D3,69D8-69D9,69DD-69DE,69E2,69E7-69E8,69EB,69ED,69F2,69F9,69FB,69FD,69FF,6A02,6A05,6A0A-6A0C,6A12-6A14,6A17,6A19,6A1B,6A1E-6A1F,6A21-6A23,6A29-6A2B,6A2E,6A30,6A35-6A36,6A38-6A3A,6A3D,6A44,6A46-6A48,6A4B,6A58-6A59,6A5F,6A61-6A62,6A66,6A6B,6A72-6A73,6A78,6A7E-6A80,6A84,6A8D-6A8E,6A90,6A97,6A9C,6AA0,6AA2-6AA3,6AAA,6AAC,6AAE,6AB3,6AB8,6ABB,6AC1-6AC3,6AD1,6AD3,6ADA-6ADB,6ADE-6ADF,6AE2,6AE4,6AE8,6AEA,6AFA-6AFB,6B04-6B05,6B0A,6B12,6B16,6B1D,6B1F-6B21,6B23,6B27,6B32,6B37-6B3A,6B3D-6B3E,6B43,6B47,6B49,6B4C,6B4E,6B50,6B53-6B54,6B59,6B5B,6B5F,6B61-6B66,6B69-6B6A,6B6F,6B73-6B74,6B77-6B79,6B7B,6B7F-6B80,6B83-6B84,6B86,6B89-6B8B,6B8D,6B95-6B96,6B98,6B9E,6BA4,6BAA-6BAB,6BAF,6BB1-6BB5,6BB7,6BBA-6BBC,6BBF-6BC0,6BC5-6BC6,6BCB,6BCD-6BCF,6BD2-6BD4,6BD6,6BD8,6BDB,6BDF,6BEB-6BEC,6BEF,6BF3,6C08,6C0F,6C11,6C13-6C14,6C17,6C1B,6C23-6C24,6C34,6C37-6C38,6C3E-6C42,6C4E,6C50,6C55,6C57,6C5A,6C5C-6C60,6C62,6C68,6C6A,6C6F-6C70,6C72-6C73,6C7A,6C7D-6C7E,6C81-6C83,6C86,6C88,6C8C-6C8D,6C90,6C92-6C93,6C96,6C99-6C9B,6CA1-6CA2,6CAB,6CAE,6CB1,6CB3,6CB8-6CBF,6CC1,6CC4-6CC5,6CC9-6CCA,6CCC,6CD3,6CD5,6CD7,6CD9-6CDB,6CDD,6CE1-6CE3,6CE5,6CE8,6CEA,6CEF-6CF1,6CF3,6D04,6D0B-6D0C,6D12,6D17,6D19,6D1B,6D1E-6D1F,6D25,6D29-6D2B,6D32-6D33,6D35-6D36,6D38,6D3B,6D3D-6D3E,6D41,6D44-6D45,6D59-6D5A,6D5C,6D63-6D64,6D66,6D69-6D6A,6D6C,6D6E-6D6F,6D74,6D77-6D79,6D85,6D87-6D89,6D8C,6D8E,6D93,6D95-6D96,6D99,6D9B-6D9C,6DAC,6DAF,6DB2,6DB5,6DB8,6DBC,6DC0,6DC5-6DC7,6DCB-6DCC,6DCF,6DD1-6DD2,6DD5,6DD8-6DDA,6DDE,6DE1,6DE4,6DE6,6DE8,6DEA-6DEC,6DEE,6DF1-6DF3,6DF5,6DF7-6DFC,6E05,6E07-6E0B,6E13,6E15,6E19-6E1B,6E1D,6E1F-6E21,6E23-6E27,6E29,6E2B-6E2F,6E34,6E38-6E3A,6E3C,6E3E,6E43,6E4A,6E4D-6E4E,6E56,6E58,6E5B-6E5C,6E5F,6E67,6E6B,6E6E-6E6F,6E72,6E76,6E7E-6E80,6E82,6E8C,6E8F-6E90,6E96,6E98,6E9C-6E9D,6E9F,6EA2,6EA5,6EAA-6EAB,6EAF,6EB2,6EB6-6EB7,6EBA,6EBD,6EBF,6EC2,6EC4-6EC5,6EC9,6ECB-6ECC,6ED1,6ED3-6ED5,6EDD-6EDE,6EEC,6EEF,6EF2,6EF4,6EF7-6EF8,6EFE-6EFF,6F01-6F02,6F06,6F09,6F0F,6F11,6F13-6F15,6F20,6F22-6F23,6F2B-6F2C,6F31-6F32,6F38,6F3E-6F3F,6F41,6F45,6F51,6F54,6F58,6F5B-6F5C,6F5F,6F64,6F66,6F6D-6F70,6F74,6F78,6F7A,6F7C,6F80-6F82,6F84,6F86,6F88,6F8E,6F91,6F97,6FA1,6FA3-6FA4,6FAA,6FB1,6FB3,6FB5,6FB9,6FC0-6FC3,6FC6,6FD4-6FD5,6FD8,6FDB,6FDF-6FE1,6FE4,6FEB-6FEC,6FEE-6FEF,6FF1,6FF3,6FF5-6FF6,6FFA,6FFE,7001,7005-7007,7009,700B,700F,7011,7015,7018,701A-701B,701D-701F,7026-7028,702C,7030,7032,703E,704C,7051,7058,7063,706B,706F-7070,7078,707C-707D,7085,7089-708A,708E,7092,7099,70AB-70AF,70B3,70B8-70BB,70C8,70CB,70CF,70D9,70DD,70DF,70F1,70F9,70FD,7104,7109,710F,7114,7119-711A,711C,7121,7126,7130,7136,713C,7146-7147,7149,714C,714E,7155-7156,7159,715C,7162,7164-7167,7169,716C,716E,717D,7184,7188,718A,718F,7194-7195,7199,719F,71A8,71AC,71B1,71B9,71BE,71C1,71C3,71C8-71C9,71CE,71D0,71D2,71D4-71D5,71D7,71DF-71E0,71E5-71E7,71EC-71EE,71F5,71F9,71FB-71FC,71FE-71FF,7206,720D,7210,721B,7228,722A,722C-722D,7230,7232,7235-7236,723A-7240,7246-7248,724B-724C,7252,7258-7259,725B,725D,725F,7261-7262,7267,7269,7272,7274,7279,727D-727E,7280-7282,7287,7292,7296,72A0,72A2,72A7,72AC,72AF,72B1-72B2,72B6,72B9,72BE,72C0,72C2-72C4,72C6,72CE,72D0,72D2,72D7,72D9,72DB
+    referencedFontAssetGUID: 180ffac021a2c1248862cc034f81005b
+    referencedTextAssetGUID:
+    fontStyle: 0
+    fontStyleModifier: 0
+    renderMode: 4165
+    includeFontFeatures: 0
+  m_SourceFontFile: {fileID: 12800000, guid: 87c1a7854e30bff4bad11be7ea105cef, type: 3}
+  m_SourceFontFilePath:
+  m_AtlasPopulationMode: 1
+  InternalDynamicOS: 0
+  m_GlyphTable: []
+  m_CharacterTable: []
+  m_AtlasTextures:
+  - {fileID: 2800000, guid: 1305afe40042a2c4babe4e23849c51ed, type: 3}
+  m_AtlasTextureIndex: 0
+  m_IsMultiAtlasTexturesEnabled: 1
+  m_GetFontFeatures: 1
+  m_ClearDynamicDataOnBuild: 1
+  m_AtlasWidth: 2048
+  m_AtlasHeight: 2048
+  m_AtlasPadding: 5
+  m_AtlasRenderMode: 4165
+  m_UsedGlyphRects: []
+  m_FreeGlyphRects:
+  - m_X: 0
+    m_Y: 0
+    m_Width: 2047
+    m_Height: 2047
+  m_FontFeatureTable:
+    m_MultipleSubstitutionRecords: []
+    m_LigatureSubstitutionRecords: []
+    m_GlyphPairAdjustmentRecords: []
+    m_MarkToBaseAdjustmentRecords: []
+    m_MarkToMarkAdjustmentRecords: []
+  m_ShouldReimportFontFeatures: 0
+  m_FallbackFontAssetTable: []
+  m_FontWeightTable:
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  fontWeights: []
+  normalStyle: 1.3
+  normalSpacingOffset: 0
+  boldStyle: 1.55
+  boldSpacing: 7
+  italicStyle: 35
+  tabSize: 10
+  m_fontInfo:
+    Name:
+    PointSize: 0
+    Scale: 0
+    CharacterCount: 0
+    LineHeight: 0
+    Baseline: 0
+    Ascender: 0
+    CapHeight: 0
+    Descender: 0
+    CenterLine: 0
+    SuperscriptOffset: 0
+    SubscriptOffset: 0
+    SubSize: 0
+    Underline: 0
+    UnderlineThickness: 0
+    strikethrough: 0
+    strikethroughThickness: 0
+    TabWidth: 0
+    Padding: 0
+    AtlasWidth: 0
+    AtlasHeight: 0
+  m_glyphInfoList: []
+  m_KerningTable:
+    kerningPairs: []
+  fallbackFontAssets: []
+  atlas: {fileID: 0}

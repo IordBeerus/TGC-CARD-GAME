@@ -1,0 +1,5147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fd1970a7362b35214305ef4bed65b4d, type: 3}
+  m_Name: StockItemData_ScriptableObjectOptimized
+  m_EditorClassIdentifier:
+  m_ShownAllItemType: 00000000170000003f000000010000001d0000001e0000001f00000020000000020000001800000019000000210000001a0000001b0000004700000022000000030000003700000023000000400000001c000000240000003500000045000000410000003800000004000000270000004b0000005300000005000000390000002a0000004e000000060000002d00000042000000460000003a000000070000003000000008000000430000004a00000009000000340000000a00000044000000280000000b0000003b0000002b00000049000000480000004c0000003d0000000c0000002e0000004f0000000d0000003c000000500000000e00000036000000310000003e0000005200000051000000290000000f0000004d0000002f0000002c000000320000003300000081000000
+  m_ShownItemType: 00000000010000000200000003000000040000000500000006000000070000003700000038000000390000003a00000008000000090000000a0000000b0000000c0000000d0000000e0000000f0000003b0000003c0000003d0000003e0000008100000025000000590000005a0000005b0000007f000000260000005c0000005d0000005e00000080000000
+  m_ShownAccessoryItemType: 170000003f000000400000001d0000001e0000001f000000200000004100000042000000430000004400000018000000190000001a0000001b0000001c0000003600000047000000450000004b000000530000004e000000460000004a00000049000000480000004c0000004f0000005000000052000000510000004d0000006d0000006e0000006f000000700000005f000000600000006100000062000000630000006400000065000000660000006700000068000000690000006a000000
+  m_ShownFigurineItemType: 21000000220000002300000024000000270000002a0000002d00000030000000280000002b0000002e00000031000000290000002c0000002f000000320000003400000033000000350000007d0000007e000000
+  m_ShownBoardGameItemType: 760000007c0000007100000075000000720000007700000078000000790000007a00000073000000740000007b0000005700000058000000560000005400000055000000ffffffffffffffffffffffff
+  m_CardPackItemTypeList: 00000000020000000400000006000000080000000a0000000c0000000e00000081000000
+  m_ShownCollectionPackType: 0000000001000000020000000300000004000000050000000600000007000000080000000a0000000b000000090000000f000000
+  m_ShownCardExpansionType: 00000000010000000200000004000000050000000300000007000000
+  m_ItemDataList:
+  - name: Basic Card Pack
+    category: 1
+    icon: {fileID: 21300000, guid: 021542bfe5677d94eb0ae0efb57d87ce, type: 2}
+    iconScale: 1
+    baseCost: 1.5
+    marketPriceMinPercent: 1.5
+    marketPriceMaxPercent: 2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 0000000015000000
+  - name: Basic Card Box
+    category: 1
+    icon: {fileID: 21300000, guid: 0dc2e507455f4e24f9ee75d44594cea9, type: 3}
+    iconScale: 0.85
+    baseCost: 12
+    marketPriceMinPercent: 0.9
+    marketPriceMaxPercent: 1.1
+    boxFollowItemPrice: 0
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.2
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 0000000015000000
+  - name: Rare Card Pack
+    category: 1
+    icon: {fileID: 21300000, guid: 16872d660d4ffaa4baad11e166e7fb54, type: 2}
+    iconScale: 1
+    baseCost: 2.2
+    marketPriceMinPercent: 1.4
+    marketPriceMaxPercent: 2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 0100000015000000
+  - name: Rare Card Box
+    category: 1
+    icon: {fileID: 21300000, guid: 17b8533015c30424793f656d710a402b, type: 3}
+    iconScale: 0.85
+    baseCost: 17.5
+    marketPriceMinPercent: 0.9
+    marketPriceMaxPercent: 1.15
+    boxFollowItemPrice: 2
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.2
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 0100000015000000
+  - name: Epic Card Pack
+    category: 1
+    icon: {fileID: 21300000, guid: 20c1d857b7483fd4a86cdfab9928a2f0, type: 2}
+    iconScale: 1
+    baseCost: 3.5
+    marketPriceMinPercent: 1.3
+    marketPriceMaxPercent: 2.1
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 0200000015000000
+  - name: Epic Card Box
+    category: 1
+    icon: {fileID: 21300000, guid: ffa652f7bcec53e469edd3a08a9fc284, type: 3}
+    iconScale: 0.85
+    baseCost: 27
+    marketPriceMinPercent: 0.9
+    marketPriceMaxPercent: 1.18
+    boxFollowItemPrice: 4
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.2
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 0200000015000000
+  - name: Legendary Card Pack
+    category: 1
+    icon: {fileID: 21300000, guid: 647573adccf0d924cacb85bf4308a1db, type: 2}
+    iconScale: 1
+    baseCost: 4.95
+    marketPriceMinPercent: 1.4
+    marketPriceMaxPercent: 2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 0300000015000000
+  - name: Legendary Card Box
+    category: 1
+    icon: {fileID: 21300000, guid: 2ba32369310868d4a9479762abde8c34, type: 3}
+    iconScale: 0.85
+    baseCost: 38.5
+    marketPriceMinPercent: 0.9
+    marketPriceMaxPercent: 1.2
+    boxFollowItemPrice: 6
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.2
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 0300000015000000
+  - name: Basic Destiny Pack
+    category: 1
+    icon: {fileID: 21300000, guid: d83317afff48eed43aeb17d613ba82f5, type: 2}
+    iconScale: 1
+    baseCost: 4
+    marketPriceMinPercent: 1.6
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 00000000
+  - name: Basic Destiny Box
+    category: 1
+    icon: {fileID: 21300000, guid: 7e0160251f557404fbecd46b567ee231, type: 3}
+    iconScale: 0.85
+    baseCost: 32
+    marketPriceMinPercent: 0.9
+    marketPriceMaxPercent: 1.18
+    boxFollowItemPrice: 8
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.2
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 00000000
+  - name: Rare Destiny Pack
+    category: 1
+    icon: {fileID: 21300000, guid: 5c9e100df74248d408aac7e075b45cdd, type: 2}
+    iconScale: 1
+    baseCost: 5.5
+    marketPriceMinPercent: 1.6
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 01000000
+  - name: Rare Destiny Box
+    category: 1
+    icon: {fileID: 21300000, guid: e5026bc508e8a074bbb989ffb50038bb, type: 3}
+    iconScale: 0.85
+    baseCost: 38
+    marketPriceMinPercent: 0.9
+    marketPriceMaxPercent: 1.15
+    boxFollowItemPrice: 10
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.2
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 01000000
+  - name: Epic Destiny Pack
+    category: 1
+    icon: {fileID: 21300000, guid: 31199867f0c6a894ca69e7983c1b3409, type: 2}
+    iconScale: 1
+    baseCost: 7
+    marketPriceMinPercent: 1.65
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 02000000
+  - name: Epic Destiny Box
+    category: 1
+    icon: {fileID: 21300000, guid: a8b480f4efad14a45959d7280f3d073c, type: 3}
+    iconScale: 0.85
+    baseCost: 56
+    marketPriceMinPercent: 0.9
+    marketPriceMaxPercent: 1.18
+    boxFollowItemPrice: 12
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.2
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 02000000
+  - name: Legendary Destiny Pack
+    category: 1
+    icon: {fileID: 21300000, guid: dd55bdd91ceb20f46afe3be40758e3bd, type: 2}
+    iconScale: 1
+    baseCost: 9
+    marketPriceMinPercent: 1.7
+    marketPriceMaxPercent: 2.7
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 03000000
+  - name: Legendary Destiny Box
+    category: 1
+    icon: {fileID: 21300000, guid: cc8e3d3cadcc0254bb2a6197a721168e, type: 3}
+    iconScale: 0.85
+    baseCost: 72
+    marketPriceMinPercent: 0.9
+    marketPriceMaxPercent: 1.2
+    boxFollowItemPrice: 14
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.2
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 03000000
+  - name: Ghost Pack
+    category: 1
+    icon: {fileID: 21300000, guid: ac512f454ca6a7d4c9116caf96acfbb3, type: 2}
+    iconScale: 1
+    baseCost: 5000
+    marketPriceMinPercent: 1.1
+    marketPriceMaxPercent: 1.2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 03000000110000000f000000
+  - name: Megabot Pack
+    category: 1
+    icon: {fileID: 0}
+    iconScale: 1
+    baseCost: 35
+    marketPriceMinPercent: 1.2
+    marketPriceMaxPercent: 1.3
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 0e000000010000000d0000000f000000
+  - name: Aetheria RPG Pack
+    category: 1
+    icon: {fileID: 0}
+    iconScale: 1
+    baseCost: 10
+    marketPriceMinPercent: 1.2
+    marketPriceMaxPercent: 1.3
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 0d0000000e00000002000000
+  - name: Feline Career Pack
+    category: 1
+    icon: {fileID: 0}
+    iconScale: 1
+    baseCost: 12
+    marketPriceMinPercent: 1.2
+    marketPriceMaxPercent: 1.3
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 00000000010000000c000000
+  - name: Foodie GO Pack
+    category: 1
+    icon: {fileID: 0}
+    iconScale: 1
+    baseCost: 10
+    marketPriceMinPercent: 1.2
+    marketPriceMaxPercent: 1.3
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType:
+  - name: Foodie GO BW Pack
+    category: 1
+    icon: {fileID: 0}
+    iconScale: 1
+    baseCost: 15
+    marketPriceMinPercent: 1.2
+    marketPriceMaxPercent: 1.3
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType:
+  - name: Foodie GO JP Pack
+    category: 1
+    icon: {fileID: 0}
+    iconScale: 1
+    baseCost: 20
+    marketPriceMinPercent: 1.2
+    marketPriceMaxPercent: 1.3
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType:
+  - name: Cleanser
+    category: 0
+    icon: {fileID: 21300000, guid: 72ca2a01a18631a4d85a290510c8015a, type: 2}
+    iconScale: 1
+    baseCost: 7.5
+    marketPriceMinPercent: 1.2
+    marketPriceMaxPercent: 1.75
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.01
+    scaleOffsetInBox: -0.5
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0.045, z: 0}
+    colliderScale: {x: 0.075, y: 0.225, z: 0.075}
+    affectedPriceChangeType: 010000000200000006000000090000000c0000000e000000
+  - name: Deck Box Red
+    category: 2
+    icon: {fileID: 21300000, guid: c2850145d153c79469e2cd88aa1f98e6, type: 2}
+    iconScale: 1
+    baseCost: 12
+    marketPriceMinPercent: 1.25
+    marketPriceMaxPercent: 1.75
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.18
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.09, y: 0.125, z: 0.09}
+    affectedPriceChangeType: 0600000003000000
+  - name: Deck Box Green
+    category: 2
+    icon: {fileID: 21300000, guid: 2f447bf8940c088449764f5cc5069259, type: 2}
+    iconScale: 1
+    baseCost: 12
+    marketPriceMinPercent: 1.25
+    marketPriceMaxPercent: 1.75
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.18
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.09, y: 0.125, z: 0.09}
+    affectedPriceChangeType: 070000000300000002000000
+  - name: Deck Box Blue
+    category: 2
+    icon: {fileID: 21300000, guid: 67cab31a1abe6124484601e56e13b717, type: 2}
+    iconScale: 1
+    baseCost: 12
+    marketPriceMinPercent: 1.25
+    marketPriceMaxPercent: 1.75
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.18
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.09, y: 0.125, z: 0.09}
+    affectedPriceChangeType: 080000000300000000000000
+  - name: Deck Box Yellow
+    category: 2
+    icon: {fileID: 21300000, guid: a353c4ab1620ad848ab040f74372ca40, type: 2}
+    iconScale: 1
+    baseCost: 12
+    marketPriceMinPercent: 1.25
+    marketPriceMaxPercent: 1.75
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.18
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.09, y: 0.125, z: 0.09}
+    affectedPriceChangeType: 090000000300000001000000
+  - name: Collection Book
+    category: 0
+    icon: {fileID: 21300000, guid: 640691c03f1f58049baadeec689d31bf, type: 2}
+    iconScale: 1
+    baseCost: 30
+    marketPriceMinPercent: 1.5
+    marketPriceMaxPercent: 2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.021
+    scaleOffsetInBox: -0.05
+    itemHandScaleOffset: -0.1
+    itemDimension: {x: 4, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.08, z: 0}
+    colliderScale: {x: 0.3, y: 0.29, z: 0.06}
+    affectedPriceChangeType: 02000000030000000d0000000e0000000f000000
+  - name: D20 Dice Red
+    category: 3
+    icon: {fileID: 21300000, guid: 18ce0c8aa533a884aaee4efe12d3a4e4, type: 2}
+    iconScale: 1
+    baseCost: 10
+    marketPriceMinPercent: 1.25
+    marketPriceMaxPercent: 1.55
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: 0
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.1, z: 0.08}
+    affectedPriceChangeType:
+  - name: D20 Dice Blue
+    category: 3
+    icon: {fileID: 21300000, guid: 74117e3e3b861804db4d302b2848e296, type: 2}
+    iconScale: 1
+    baseCost: 10
+    marketPriceMinPercent: 1.25
+    marketPriceMaxPercent: 1.55
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: 0
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.1, z: 0.08}
+    affectedPriceChangeType:
+  - name: D20 Dice Black
+    category: 3
+    icon: {fileID: 21300000, guid: 681b801132917bf4fa289c83a61596ea, type: 2}
+    iconScale: 1
+    baseCost: 10
+    marketPriceMinPercent: 1.35
+    marketPriceMaxPercent: 1.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: 0
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.1, z: 0.08}
+    affectedPriceChangeType:
+  - name: D20 Dice White
+    category: 3
+    icon: {fileID: 21300000, guid: 6368d750c51bc81449b2cf256da678e7, type: 2}
+    iconScale: 1
+    baseCost: 10
+    marketPriceMinPercent: 1.35
+    marketPriceMaxPercent: 1.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: 0
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.1, z: 0.08}
+    affectedPriceChangeType:
+  - name: Pigni Plushie
+    category: 7
+    icon: {fileID: 21300000, guid: f623d95a19cd0404394303ebe4b312a3, type: 2}
+    iconScale: 1
+    baseCost: 12
+    marketPriceMinPercent: 1.6
+    marketPriceMaxPercent: 2.2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.3, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.1, y: 0.1, z: 0.1}
+    affectedPriceChangeType: 00000000060000001500000014000000
+  - name: Nanomite Plushie
+    category: 7
+    icon: {fileID: 21300000, guid: 90a63dfb0304a7247be05bf5269b1692, type: 2}
+    iconScale: 1
+    baseCost: 14
+    marketPriceMinPercent: 1.6
+    marketPriceMaxPercent: 2.1
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: 0
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0.01, z: 0}
+    colliderScale: {x: 0.08, y: 0.12, z: 0.08}
+    affectedPriceChangeType: 00000000060000001500000014000000
+  - name: Minstar Plushie
+    category: 7
+    icon: {fileID: 21300000, guid: 4816199adc537b041849b854b3896bc6, type: 2}
+    iconScale: 1
+    baseCost: 8
+    marketPriceMinPercent: 1.65
+    marketPriceMaxPercent: 1.9
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.29
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2.6, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.12, y: 0.1, z: 0.04}
+    affectedPriceChangeType: 00000000060000001500000014000000
+  - name: Nocti Plushie
+    category: 7
+    icon: {fileID: 21300000, guid: 045b75e483dff4647b79940c28e70811, type: 2}
+    iconScale: 1
+    baseCost: 20
+    marketPriceMinPercent: 1.75
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 4, y: 2.6, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.15, y: 0.1, z: 0.1}
+    affectedPriceChangeType: 00000000060000001500000014000000
+  - name: Bulk Box
+    category: 1
+    icon: {fileID: 21300000, guid: a8bc8c12ed3054d4e8cc17358e4d9a7e, type: 3}
+    iconScale: 1
+    baseCost: 10
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 0000000012000000
+  - name: Bulk Box
+    category: 1
+    icon: {fileID: 21300000, guid: a4a2766030848a443a5bd3cf32efff8f, type: 3}
+    iconScale: 1
+    baseCost: 15
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 0000000012000000
+  - name: Burpig Figurine
+    category: 7
+    icon: {fileID: 21300000, guid: f732c1e3cc5a83047bad7abdf7354b99, type: 2}
+    iconScale: 1
+    baseCost: 12
+    marketPriceMinPercent: 1.75
+    marketPriceMaxPercent: 2.3
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.2
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: -0.008, z: 0}
+    colliderScale: {x: 0.1, y: 0.14, z: 0.12}
+    affectedPriceChangeType: 01000000060000001500000014000000
+  - name: Inferhog Figurine
+    category: 7
+    icon: {fileID: 21300000, guid: 9c372fa23ba53ea45b93ce67f96e0211, type: 2}
+    iconScale: 1
+    baseCost: 20
+    marketPriceMinPercent: 2.2
+    marketPriceMaxPercent: 3
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.07
+    scaleOffsetInBox: -0.3
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 9, z: 1}
+    colliderPosOffset: {x: 0, y: 0.04, z: 0.02}
+    colliderScale: {x: 0.15, y: 0.23, z: 0.22}
+    affectedPriceChangeType: 02000000060000001500000014000000
+  - name: Blazoar Plushie
+    category: 7
+    icon: {fileID: 21300000, guid: b8999871273740743a4d27220d8ba4ba, type: 2}
+    iconScale: 1
+    baseCost: 40
+    marketPriceMinPercent: 2
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.05
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 9, z: 1}
+    colliderPosOffset: {x: 0, y: 0.03, z: 0}
+    colliderScale: {x: 0.15, y: 0.19, z: 0.2}
+    affectedPriceChangeType: 03000000060000001500000014000000
+  - name: Decimite Figurine
+    category: 7
+    icon: {fileID: 21300000, guid: de71a856d9225884abb008bc70742967, type: 2}
+    iconScale: 1
+    baseCost: 13
+    marketPriceMinPercent: 1.7
+    marketPriceMaxPercent: 2.35
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.38
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0.02, z: 0}
+    colliderScale: {x: 0.1, y: 0.19, z: 0.08}
+    affectedPriceChangeType: 01000000070000001500000014000000
+  - name: Meganite Figurine
+    category: 7
+    icon: {fileID: 21300000, guid: e3c0d1513f9093a48933f5d369a52a86, type: 2}
+    iconScale: 1
+    baseCost: 20
+    marketPriceMinPercent: 2
+    marketPriceMaxPercent: 3.1
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.07
+    scaleOffsetInBox: -0.4
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 8, z: 1}
+    colliderPosOffset: {x: 0.02, y: 0.07, z: 0.03}
+    colliderScale: {x: 0.22, y: 0.3, z: 0.17}
+    affectedPriceChangeType: 02000000070000001500000014000000
+  - name: Giganite Statue
+    category: 7
+    icon: {fileID: 21300000, guid: dde6faa9abdc666408b38835cec25baf, type: 2}
+    iconScale: 1
+    baseCost: 70
+    marketPriceMinPercent: 2.2
+    marketPriceMaxPercent: 2.65
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.025
+    scaleOffsetInBox: -0.05
+    itemHandScaleOffset: 0
+    itemDimension: {x: 4, y: 5, z: 1}
+    colliderPosOffset: {x: 0, y: 0.05, z: 0.01}
+    colliderScale: {x: 0.3, y: 0.25, z: 0.14}
+    affectedPriceChangeType: 03000000070000001500000014000000
+  - name: Trickstar Figurine
+    category: 7
+    icon: {fileID: 21300000, guid: ef815f711602d3542ae6e5e6bc500275, type: 2}
+    iconScale: 1
+    baseCost: 12
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2.4
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.2
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: -0.003, z: 0}
+    colliderScale: {x: 0.1, y: 0.15, z: 0.1}
+    affectedPriceChangeType: 01000000080000001500000014000000
+  - name: Princestar Figurine
+    category: 7
+    icon: {fileID: 21300000, guid: e611aec6f88a48a49b9ce488c0fb2ab9, type: 2}
+    iconScale: 1
+    baseCost: 15
+    marketPriceMinPercent: 2
+    marketPriceMaxPercent: 2.8
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.07
+    scaleOffsetInBox: -0.45
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 8, z: 1}
+    colliderPosOffset: {x: 0, y: 0.05, z: 0}
+    colliderScale: {x: 0.2, y: 0.25, z: 0.13}
+    affectedPriceChangeType: 02000000080000001500000014000000
+  - name: Kingstar Plushie
+    category: 7
+    icon: {fileID: 21300000, guid: cb42c579273bc6a4ba86b332506a75b3, type: 2}
+    iconScale: 1
+    baseCost: 45
+    marketPriceMinPercent: 2
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.075
+    scaleOffsetInBox: -0.32
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 8, z: 1}
+    colliderPosOffset: {x: 0, y: 0.02, z: 0}
+    colliderScale: {x: 0.2, y: 0.17, z: 0.2}
+    affectedPriceChangeType: 03000000080000001500000014000000
+  - name: Lunight Figurine
+    category: 7
+    icon: {fileID: 21300000, guid: 7300d57b25a13f144817448fda167649, type: 2}
+    iconScale: 1
+    baseCost: 18
+    marketPriceMinPercent: 2.1
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.2
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0.01, z: 0}
+    colliderScale: {x: 0.12, y: 0.16, z: 0.08}
+    affectedPriceChangeType: 01000000090000001500000014000000
+  - name: Vampicant Figurine
+    category: 7
+    icon: {fileID: 21300000, guid: 4e7609cb2fc00364faffd7ab23741822, type: 2}
+    iconScale: 1
+    baseCost: 20
+    marketPriceMinPercent: 2.5
+    marketPriceMaxPercent: 3
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.075
+    scaleOffsetInBox: -0.5
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 8, z: 1}
+    colliderPosOffset: {x: 0, y: 0.05, z: 0}
+    colliderScale: {x: 0.2, y: 0.25, z: 0.15}
+    affectedPriceChangeType: 02000000090000001500000014000000
+  - name: Dracunix Figurine
+    category: 7
+    icon: {fileID: 21300000, guid: ceb60b721e9292c4d90b12e99b40d5e1, type: 2}
+    iconScale: 1
+    baseCost: 80
+    marketPriceMinPercent: 2
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.04
+    scaleOffsetInBox: -0.3
+    itemHandScaleOffset: 0
+    itemDimension: {x: 3.5, y: 9, z: 1}
+    colliderPosOffset: {x: 0, y: 0.09, z: 0}
+    colliderScale: {x: 0.18, y: 0.31, z: 0.2}
+    affectedPriceChangeType: 030000000900000015000000140000000f000000
+  - name: Drilceros Action Figure
+    category: 7
+    icon: {fileID: 21300000, guid: 13890d35f5ee00f41987607b3688101a, type: 2}
+    iconScale: 1
+    baseCost: 65
+    marketPriceMinPercent: 2
+    marketPriceMaxPercent: 2.4
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.07
+    scaleOffsetInBox: -0.15
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0.04, z: 0}
+    colliderScale: {x: 0.15, y: 0.21, z: 0.08}
+    affectedPriceChangeType: 0200000007000000150000001400000011000000
+  - name: Bonfiox Plushie
+    category: 7
+    icon: {fileID: 21300000, guid: ae4a55122492ed04d99abf84d70a46b0, type: 2}
+    iconScale: 1
+    baseCost: 16
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2.35
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.015
+    scaleOffsetInBox: -0.2
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 9, z: 1}
+    colliderPosOffset: {x: 0, y: 0.02, z: 0}
+    colliderScale: {x: 0.075, y: 0.16, z: 0.23}
+    affectedPriceChangeType: 01000000060000001500000014000000
+  - name: ToonZ Plushie
+    category: 7
+    icon: {fileID: 21300000, guid: 902f737efedd84c4bb2621253757b1d5, type: 2}
+    iconScale: 1
+    baseCost: 12
+    marketPriceMinPercent: 1.75
+    marketPriceMaxPercent: 2.3
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 1
+    posYOffsetInBox: 0.04
+    scaleOffsetInBox: -0.15
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0.06, z: 0}
+    colliderScale: {x: 0.11, y: 0.24, z: 0.07}
+    affectedPriceChangeType: 06000000150000001400000000000000
+  - name: Premium Collection Book
+    category: 0
+    icon: {fileID: 21300000, guid: 29baff62aa5c70a4ba9fc8056adafed0, type: 2}
+    iconScale: 1
+    baseCost: 50
+    marketPriceMinPercent: 1.5
+    marketPriceMaxPercent: 1.9
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.021
+    scaleOffsetInBox: -0.05
+    itemHandScaleOffset: -0.1
+    itemDimension: {x: 4, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.08, z: 0}
+    colliderScale: {x: 0.3, y: 0.29, z: 0.06}
+    affectedPriceChangeType: 0100000002000000030000000d0000000e0000000f000000
+  - name: Fire Battle Deck
+    category: 1
+    icon: {fileID: 21300000, guid: acd0dae6a3f87de4c93f09f62532956d, type: 2}
+    iconScale: 1
+    baseCost: 15
+    marketPriceMinPercent: 1.5
+    marketPriceMaxPercent: 1.75
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.28
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.5, y: 3, z: 1}
+    colliderPosOffset: {x: 0, y: 0.017, z: 0.007}
+    colliderScale: {x: 0.11, y: 0.17, z: 0.05}
+    affectedPriceChangeType: 150000000600000000000000
+  - name: Earth Battle Deck
+    category: 1
+    icon: {fileID: 21300000, guid: bbb06a767d4cc0b49b6c5694ae53fd63, type: 2}
+    iconScale: 1
+    baseCost: 17
+    marketPriceMinPercent: 1.5
+    marketPriceMaxPercent: 1.75
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.28
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.5, y: 3, z: 1}
+    colliderPosOffset: {x: 0, y: 0.017, z: 0.007}
+    colliderScale: {x: 0.11, y: 0.17, z: 0.05}
+    affectedPriceChangeType: 150000000700000001000000
+  - name: Water Battle Deck
+    category: 1
+    icon: {fileID: 21300000, guid: 5fc8d8a5dbe7e0a449c4dee27e8e089b, type: 2}
+    iconScale: 1
+    baseCost: 18.5
+    marketPriceMinPercent: 1.5
+    marketPriceMaxPercent: 1.75
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.28
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.5, y: 3, z: 1}
+    colliderPosOffset: {x: 0, y: 0.017, z: 0.007}
+    colliderScale: {x: 0.11, y: 0.17, z: 0.05}
+    affectedPriceChangeType: 150000000800000002000000
+  - name: Wind Battle Deck
+    category: 1
+    icon: {fileID: 21300000, guid: 0418b6ed198d62540aa847011cd7e2d5, type: 2}
+    iconScale: 1
+    baseCost: 20
+    marketPriceMinPercent: 1.5
+    marketPriceMaxPercent: 1.75
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.28
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.5, y: 3, z: 1}
+    colliderPosOffset: {x: 0, y: 0.017, z: 0.007}
+    colliderScale: {x: 0.11, y: 0.17, z: 0.05}
+    affectedPriceChangeType: 150000000900000003000000
+  - name: Fire Destiny Deck
+    category: 1
+    icon: {fileID: 21300000, guid: 1165c79ea736183459ebd800be922871, type: 2}
+    iconScale: 1
+    baseCost: 20
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.28
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.5, y: 3, z: 1}
+    colliderPosOffset: {x: 0, y: 0.017, z: 0.007}
+    colliderScale: {x: 0.11, y: 0.17, z: 0.05}
+    affectedPriceChangeType: 1500000006000000000000000b000000
+  - name: Earth Destiny Deck
+    category: 1
+    icon: {fileID: 21300000, guid: 8880b92d9e77d964c88719f6178b0e14, type: 2}
+    iconScale: 1
+    baseCost: 23
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.28
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.5, y: 3, z: 1}
+    colliderPosOffset: {x: 0, y: 0.017, z: 0.007}
+    colliderScale: {x: 0.11, y: 0.17, z: 0.05}
+    affectedPriceChangeType: 1500000007000000010000000c000000
+  - name: Water Destiny Deck
+    category: 1
+    icon: {fileID: 21300000, guid: 44526ed4411a5be40af711b4824bc247, type: 2}
+    iconScale: 1
+    baseCost: 22
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.28
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.5, y: 3, z: 1}
+    colliderPosOffset: {x: 0, y: 0.017, z: 0.007}
+    colliderScale: {x: 0.11, y: 0.17, z: 0.05}
+    affectedPriceChangeType: 1500000008000000020000000d000000
+  - name: Wind Destiny Deck
+    category: 1
+    icon: {fileID: 21300000, guid: f334fc4434f66cf4c963a481517a0e7b, type: 2}
+    iconScale: 1
+    baseCost: 24
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.28
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.5, y: 3, z: 1}
+    colliderPosOffset: {x: 0, y: 0.017, z: 0.007}
+    colliderScale: {x: 0.11, y: 0.17, z: 0.05}
+    affectedPriceChangeType: 1500000009000000030000000e000000
+  - name: Card Sleeves (Clear)
+    category: 4
+    icon: {fileID: 21300000, guid: 3928638af3bb7dd429d2c4ff3757da6a, type: 2}
+    iconScale: 1
+    baseCost: 0.5
+    marketPriceMinPercent: 3
+    marketPriceMaxPercent: 4
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1.5, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 020000000000000011000000
+  - name: Card Sleeves (Tetramon)
+    category: 4
+    icon: {fileID: 21300000, guid: 55633a3958baffb468fb0e1fb8a4e626, type: 2}
+    iconScale: 1
+    baseCost: 0.7
+    marketPriceMinPercent: 3
+    marketPriceMaxPercent: 4
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1.5, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 15000000010000000300000012000000
+  - name: Card Sleeves (Fire)
+    category: 4
+    icon: {fileID: 21300000, guid: 2b491154dbc1cbd4988413444ee9b2de, type: 2}
+    iconScale: 1
+    baseCost: 1
+    marketPriceMinPercent: 3.5
+    marketPriceMaxPercent: 4
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1.5, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 150000000600000003000000
+  - name: Card Sleeves (Earth)
+    category: 4
+    icon: {fileID: 21300000, guid: 51ea1bcc7af1f284585f715d90e5f0fb, type: 2}
+    iconScale: 1
+    baseCost: 1
+    marketPriceMinPercent: 3.5
+    marketPriceMaxPercent: 4
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1.5, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 150000000700000003000000
+  - name: Card Sleeves (Water)
+    category: 4
+    icon: {fileID: 21300000, guid: 05fddd91aea62964f8dfdf5ad0360213, type: 2}
+    iconScale: 1
+    baseCost: 1
+    marketPriceMinPercent: 3.5
+    marketPriceMaxPercent: 4
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1.5, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 150000000800000002000000
+  - name: Card Sleeves (Wind)
+    category: 4
+    icon: {fileID: 21300000, guid: 9828e7447d9983e4da826f44a49510e2, type: 2}
+    iconScale: 1
+    baseCost: 1
+    marketPriceMinPercent: 3.5
+    marketPriceMaxPercent: 4
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1.5, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 150000000900000001000000
+  - name: Playmat (Clamigo)
+    category: 6
+    icon: {fileID: 21300000, guid: 8fb78b2589351ac428aa99936fbae49a, type: 2}
+    iconScale: 1
+    baseCost: 10
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2.4
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 0100000008000000
+  - name: Playmat (Duel)
+    category: 6
+    icon: {fileID: 21300000, guid: 2c1dceee259f3d8448b53b1a7f409029, type: 2}
+    iconScale: 1
+    baseCost: 11.5
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 03000000
+  - name: Playmat (Drilceros)
+    category: 6
+    icon: {fileID: 21300000, guid: 74a062a247283eb46b1bc032a058d832, type: 2}
+    iconScale: 1
+    baseCost: 10
+    marketPriceMinPercent: 1.5
+    marketPriceMaxPercent: 2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 0200000007000000
+  - name: Playmat (Drakon)
+    category: 6
+    icon: {fileID: 21300000, guid: 298c41fc65d71cb4aa2e3b2cb116e730, type: 2}
+    iconScale: 1
+    baseCost: 15
+    marketPriceMinPercent: 1.85
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 0300000006000000
+  - name: Playmat (The Four Dragons)
+    category: 6
+    icon: {fileID: 21300000, guid: 09f963f207ba22044adae3d45a18d3e4, type: 2}
+    iconScale: 1
+    baseCost: 15
+    marketPriceMinPercent: 1.85
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 03000000
+  - name: Playmat (Dracunix)
+    category: 6
+    icon: {fileID: 21300000, guid: 37646c1d84592b74c9d683f343449d53, type: 2}
+    iconScale: 1
+    baseCost: 12
+    marketPriceMinPercent: 1.85
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 0300000009000000
+  - name: Playmat (Wispo)
+    category: 6
+    icon: {fileID: 21300000, guid: a95849aa3fdd850419fad3db138e95c7, type: 2}
+    iconScale: 1
+    baseCost: 10
+    marketPriceMinPercent: 1.85
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 070000000b000000
+  - name: Playmat (GigatronX Evo)
+    category: 6
+    icon: {fileID: 21300000, guid: caf7075d592d17e419f9ddccd680328a, type: 2}
+    iconScale: 1
+    baseCost: 17
+    marketPriceMinPercent: 1.85
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 03000000090000000d000000
+  - name: Playmat (Tetramon)
+    category: 6
+    icon: {fileID: 21300000, guid: d87a7a876cfb2ee4890c72af0318edc2, type: 2}
+    iconScale: 1
+    baseCost: 25
+    marketPriceMinPercent: 1.85
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 1500000000000000030000000600000008000000
+  - name: Playmat (Kyrone)
+    category: 6
+    icon: {fileID: 21300000, guid: aa40e443d88d95e47a8436d60afb43a6, type: 2}
+    iconScale: 1
+    baseCost: 10
+    marketPriceMinPercent: 1.85
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 0000000008000000
+  - name: Playmat (Fire)
+    category: 6
+    icon: {fileID: 21300000, guid: 3210f8d25f192df4ca0af593bb32e77f, type: 2}
+    iconScale: 1
+    baseCost: 20
+    marketPriceMinPercent: 1.85
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 06000000
+  - name: Playmat (Earth)
+    category: 6
+    icon: {fileID: 21300000, guid: 23bdece66ac48c544911838f2572cab9, type: 2}
+    iconScale: 1
+    baseCost: 20
+    marketPriceMinPercent: 1.85
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 07000000
+  - name: Playmat (Wind)
+    category: 6
+    icon: {fileID: 21300000, guid: 3cd252218c1eaff489a683c71c60f7ce, type: 2}
+    iconScale: 1
+    baseCost: 20
+    marketPriceMinPercent: 1.85
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 09000000
+  - name: Playmat (Water)
+    category: 6
+    icon: {fileID: 21300000, guid: f917d0286ba709d4bb8aa62c2f37dcea, type: 2}
+    iconScale: 1
+    baseCost: 20
+    marketPriceMinPercent: 1.85
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 08000000
+  - name: Playmat (Lunight)
+    category: 6
+    icon: {fileID: 21300000, guid: 8adef6e0153021a4ca535f1d8e589fee, type: 2}
+    iconScale: 1
+    baseCost: 10
+    marketPriceMinPercent: 1.85
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 0100000009000000
+  - name: Necromansters
+    category: 8
+    icon: {fileID: 21300000, guid: 2995fc2bcf9c241409f65788fc503f80, type: 2}
+    iconScale: 1
+    baseCost: 20
+    marketPriceMinPercent: 1.9
+    marketPriceMaxPercent: 2.1
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.03
+    scaleOffsetInBox: -0.25
+    itemHandScaleOffset: -0.15
+    itemDimension: {x: 1.5, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0.063, z: 0}
+    colliderScale: {x: 0.13, y: 0.26, z: 0.08}
+    affectedPriceChangeType:
+  - name: Claim!
+    category: 8
+    icon: {fileID: 21300000, guid: d4b766ce2beb3af4b88afa5c8807aae6, type: 2}
+    iconScale: 1
+    baseCost: 8
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2.2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.03
+    scaleOffsetInBox: -0.35
+    itemHandScaleOffset: -0.15
+    itemDimension: {x: 1.5, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0.045, z: 0}
+    colliderScale: {x: 0.17, y: 0.22, z: 0.1}
+    affectedPriceChangeType:
+  - name: Mafia Works
+    category: 8
+    icon: {fileID: 21300000, guid: 334720767de2c6a4191bdfe8d6daaa41, type: 2}
+    iconScale: 1
+    baseCost: 20
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.05
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: -0.15
+    itemDimension: {x: 3, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0.035, z: 0}
+    colliderScale: {x: 0.31, y: 0.19, z: 0.1}
+    affectedPriceChangeType:
+  - name: System Gate 1
+    category: 8
+    icon: {fileID: 21300000, guid: cfc38206785b22b4cb318eaf305c76a0, type: 2}
+    iconScale: 1
+    baseCost: 17.5
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.05
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: -0.15
+    itemDimension: {x: 3, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0.035, z: 0}
+    colliderScale: {x: 0.3, y: 0.191, z: 0.08}
+    affectedPriceChangeType:
+  - name: System Gate 2
+    category: 8
+    icon: {fileID: 21300000, guid: b1d5d950161c22442934e27ed802b5ae, type: 2}
+    iconScale: 1
+    baseCost: 17.5
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.05
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: -0.15
+    itemDimension: {x: 3, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0.035, z: 0}
+    colliderScale: {x: 0.3, y: 0.191, z: 0.08}
+    affectedPriceChangeType:
+  - name: Bulk Box
+    category: 1
+    icon: {fileID: 21300000, guid: e81b76855b80ae54891b5b5393ac567e, type: 3}
+    iconScale: 1
+    baseCost: 60
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 0100000012000000
+  - name: Bulk Box
+    category: 1
+    icon: {fileID: 21300000, guid: 44b2f48fa7dda2240ad3e9beff6db7a6, type: 3}
+    iconScale: 1
+    baseCost: 120
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 0200000011000000
+  - name: Bulk Box
+    category: 1
+    icon: {fileID: 21300000, guid: 08e57e8ae04e6154b9ec3d6b8c261b31, type: 3}
+    iconScale: 1
+    baseCost: 250
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 0300000011000000
+  - name: Bulk Box
+    category: 1
+    icon: {fileID: 21300000, guid: f537bc5570a3e994298315f7784dbc00, type: 3}
+    iconScale: 1
+    baseCost: 75
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 0100000012000000
+  - name: Bulk Box
+    category: 1
+    icon: {fileID: 21300000, guid: a5243338b0ce3a441b571915c383255a, type: 3}
+    iconScale: 1
+    baseCost: 150
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 0200000011000000
+  - name: Bulk Box
+    category: 1
+    icon: {fileID: 21300000, guid: 74821981c5a4eb748a4a06d951de88e5, type: 3}
+    iconScale: 1
+    baseCost: 300
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 0300000011000000
+  - name: Comic Vol 1
+    category: 5
+    icon: {fileID: 21300000, guid: 79060768920f11640b249896789440cd, type: 2}
+    iconScale: 1
+    baseCost: 5
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 1.9
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.008
+    scaleOffsetInBox: -0.3
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 1.33, z: 1}
+    colliderPosOffset: {x: 0.002, y: 0.02, z: 0.001}
+    colliderScale: {x: 0.13, y: 0.17, z: 0.023}
+    affectedPriceChangeType:
+  - name: Comic Vol 2
+    category: 5
+    icon: {fileID: 21300000, guid: 298329fd7b3808b46ba7a2c616f5c475, type: 2}
+    iconScale: 1
+    baseCost: 6
+    marketPriceMinPercent: 1.9
+    marketPriceMaxPercent: 1.95
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.008
+    scaleOffsetInBox: -0.3
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 1.33, z: 1}
+    colliderPosOffset: {x: 0.002, y: 0.02, z: 0.001}
+    colliderScale: {x: 0.13, y: 0.17, z: 0.023}
+    affectedPriceChangeType:
+  - name: Comic Vol 3
+    category: 5
+    icon: {fileID: 21300000, guid: f1dcc8160acba424084276c6c3184a13, type: 2}
+    iconScale: 1
+    baseCost: 7
+    marketPriceMinPercent: 1.9
+    marketPriceMaxPercent: 2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.008
+    scaleOffsetInBox: -0.3
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 1.33, z: 1}
+    colliderPosOffset: {x: 0.002, y: 0.02, z: 0.001}
+    colliderScale: {x: 0.13, y: 0.17, z: 0.023}
+    affectedPriceChangeType:
+  - name: Comic Vol 4
+    category: 5
+    icon: {fileID: 21300000, guid: 2743183e980c7514c9a2a2465cfa8118, type: 2}
+    iconScale: 1
+    baseCost: 8
+    marketPriceMinPercent: 1.9
+    marketPriceMaxPercent: 2.1
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.008
+    scaleOffsetInBox: -0.3
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 1.33, z: 1}
+    colliderPosOffset: {x: 0.002, y: 0.02, z: 0.001}
+    colliderScale: {x: 0.13, y: 0.17, z: 0.023}
+    affectedPriceChangeType:
+  - name: Comic Vol 5
+    category: 5
+    icon: {fileID: 21300000, guid: 27e22ad8eeae6ae4c8c9c154bb4b771e, type: 2}
+    iconScale: 1
+    baseCost: 10
+    marketPriceMinPercent: 1.9
+    marketPriceMaxPercent: 2.2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.008
+    scaleOffsetInBox: -0.3
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 1.33, z: 1}
+    colliderPosOffset: {x: 0.002, y: 0.02, z: 0.001}
+    colliderScale: {x: 0.13, y: 0.17, z: 0.023}
+    affectedPriceChangeType:
+  - name: Comic Vol 6
+    category: 5
+    icon: {fileID: 21300000, guid: d0ad8df0a031ab84f8593ce138faa9c8, type: 2}
+    iconScale: 1
+    baseCost: 12
+    marketPriceMinPercent: 2
+    marketPriceMaxPercent: 2.3
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.008
+    scaleOffsetInBox: -0.3
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 1.33, z: 1}
+    colliderPosOffset: {x: 0.002, y: 0.02, z: 0.001}
+    colliderScale: {x: 0.13, y: 0.17, z: 0.023}
+    affectedPriceChangeType:
+  - name: Comic Vol 7
+    category: 5
+    icon: {fileID: 21300000, guid: 27d02b3152d725e4fa1b59007ca6c542, type: 2}
+    iconScale: 1
+    baseCost: 14
+    marketPriceMinPercent: 2
+    marketPriceMaxPercent: 2.4
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.008
+    scaleOffsetInBox: -0.3
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 1.33, z: 1}
+    colliderPosOffset: {x: 0.002, y: 0.02, z: 0.001}
+    colliderScale: {x: 0.13, y: 0.17, z: 0.023}
+    affectedPriceChangeType:
+  - name: Comic Vol 8
+    category: 5
+    icon: {fileID: 21300000, guid: e82d71370311c9544b0db4909ffeea5b, type: 2}
+    iconScale: 1
+    baseCost: 16
+    marketPriceMinPercent: 2
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.008
+    scaleOffsetInBox: -0.3
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 1.33, z: 1}
+    colliderPosOffset: {x: 0.002, y: 0.02, z: 0.001}
+    colliderScale: {x: 0.13, y: 0.17, z: 0.023}
+    affectedPriceChangeType:
+  - name: Comic Vol 9
+    category: 5
+    icon: {fileID: 21300000, guid: b0ee8c2dbbfcc934ea32da53dd81538e, type: 2}
+    iconScale: 1
+    baseCost: 18
+    marketPriceMinPercent: 2.1
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.008
+    scaleOffsetInBox: -0.3
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 1.33, z: 1}
+    colliderPosOffset: {x: 0.002, y: 0.02, z: 0.001}
+    colliderScale: {x: 0.13, y: 0.17, z: 0.023}
+    affectedPriceChangeType:
+  - name: Comic Vol 10
+    category: 5
+    icon: {fileID: 21300000, guid: ba4dc9d4c5e33804e85743d29e3a1229, type: 2}
+    iconScale: 1
+    baseCost: 20
+    marketPriceMinPercent: 2.1
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.008
+    scaleOffsetInBox: -0.3
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 1.33, z: 1}
+    colliderPosOffset: {x: 0.002, y: 0.02, z: 0.001}
+    colliderScale: {x: 0.13, y: 0.17, z: 0.023}
+    affectedPriceChangeType:
+  - name: Comic Vol 11
+    category: 5
+    icon: {fileID: 21300000, guid: 8469ef39532de504ead975598c003a50, type: 2}
+    iconScale: 1
+    baseCost: 22
+    marketPriceMinPercent: 2.1
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.008
+    scaleOffsetInBox: -0.3
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 1.33, z: 1}
+    colliderPosOffset: {x: 0.002, y: 0.02, z: 0.001}
+    colliderScale: {x: 0.13, y: 0.17, z: 0.023}
+    affectedPriceChangeType:
+  - name: Comic Vol 12
+    category: 5
+    icon: {fileID: 21300000, guid: 8368eb3d60e1b4b4195e6aee1a8a04b4, type: 2}
+    iconScale: 1
+    baseCost: 24
+    marketPriceMinPercent: 2.1
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.008
+    scaleOffsetInBox: -0.3
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 1.33, z: 1}
+    colliderPosOffset: {x: 0.002, y: 0.02, z: 0.001}
+    colliderScale: {x: 0.13, y: 0.17, z: 0.023}
+    affectedPriceChangeType:
+  - name: Comic Vol 13
+    category: 5
+    icon: {fileID: 21300000, guid: 2a9c8fce8a4ad7144a285e53dd05be96, type: 2}
+    iconScale: 1
+    baseCost: 26
+    marketPriceMinPercent: 2.1
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.008
+    scaleOffsetInBox: -0.3
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 1.33, z: 1}
+    colliderPosOffset: {x: 0.002, y: 0.02, z: 0.001}
+    colliderScale: {x: 0.13, y: 0.17, z: 0.023}
+    affectedPriceChangeType:
+  - name: Comic Vol 14
+    category: 5
+    icon: {fileID: 21300000, guid: b57768c47f63846419d1d2ace26ffdd3, type: 2}
+    iconScale: 1
+    baseCost: 28
+    marketPriceMinPercent: 2.1
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: -0.008
+    scaleOffsetInBox: -0.3
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1.33, y: 1.33, z: 1}
+    colliderPosOffset: {x: 0.002, y: 0.02, z: 0.001}
+    colliderScale: {x: 0.13, y: 0.17, z: 0.023}
+    affectedPriceChangeType:
+  - name: Playmat (Dracunix)
+    category: 6
+    icon: {fileID: 21300000, guid: 2138b3ebe46196144995e698660daf8f, type: 2}
+    iconScale: 1
+    baseCost: 25
+    marketPriceMinPercent: 2
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 0300000009000000
+  - name: Playmat (GigatronX)
+    category: 6
+    icon: {fileID: 21300000, guid: 42427be16e16c184c8ceb2d9081b9a0b, type: 2}
+    iconScale: 1
+    baseCost: 27
+    marketPriceMinPercent: 2.1
+    marketPriceMaxPercent: 2.35
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 0300000009000000
+  - name: Playmat (Katengu Black)
+    category: 6
+    icon: {fileID: 21300000, guid: c91390b750a20f14d9ee12b1cc09fdc0, type: 2}
+    iconScale: 1
+    baseCost: 30
+    marketPriceMinPercent: 2.1
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 0300000009000000
+  - name: Playmat (Katengu White)
+    category: 6
+    icon: {fileID: 21300000, guid: 76188c9597257a047a596663797501b5, type: 2}
+    iconScale: 1
+    baseCost: 30
+    marketPriceMinPercent: 2.1
+    marketPriceMaxPercent: 2.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.105, z: 0}
+    colliderScale: {x: 0.05, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 0300000009000000
+  - name: Magnetic Holder
+    category: 4
+    icon: {fileID: 21300000, guid: efb57ae7f4c7efc4faf4093bf6aa4eed, type: 2}
+    iconScale: 1
+    baseCost: 0.8
+    marketPriceMinPercent: 3
+    marketPriceMaxPercent: 4.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.005
+    scaleOffsetInBox: -0.15
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1.5, z: 1}
+    colliderPosOffset: {x: 0.0035, y: -0.015, z: 0.001}
+    colliderScale: {x: 0.075, y: 0.115, z: 0.01}
+    affectedPriceChangeType: 020000000300000011000000
+  - name: Card Preserver
+    category: 4
+    icon: {fileID: 21300000, guid: ea9bb52ec42dff84884ad4f697fcdf67, type: 2}
+    iconScale: 1
+    baseCost: 1.8
+    marketPriceMinPercent: 2.5
+    marketPriceMaxPercent: 3.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.18
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1.5, z: 1}
+    colliderPosOffset: {x: 0.003, y: 0, z: 0.002}
+    colliderScale: {x: 0.085, y: 0.135, z: 0.022}
+    affectedPriceChangeType: 0200000003000000
+  - name: Pocket Pages
+    category: 4
+    icon: {fileID: 21300000, guid: 8060a345785ec824db7a46ddffdee564, type: 2}
+    iconScale: 1
+    baseCost: 20
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2.4
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.015
+    scaleOffsetInBox: -0.25
+    itemHandScaleOffset: -0.1
+    itemDimension: {x: 2, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.082, z: 0}
+    colliderScale: {x: 0.22, y: 0.29, z: 0.05}
+    affectedPriceChangeType: 000000000e0000000f000000
+  - name: Card Holder
+    category: 4
+    icon: {fileID: 21300000, guid: fba78ecf7bcfb6b4a9b40e59d6549f1a, type: 2}
+    iconScale: 1
+    baseCost: 14
+    marketPriceMinPercent: 2
+    marketPriceMaxPercent: 2.8
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.01
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0.002, z: 0}
+    colliderScale: {x: 0.155, y: 0.118, z: 0.095}
+    affectedPriceChangeType: 00000000010000000f000000
+  - name: Toploader
+    category: 4
+    icon: {fileID: 21300000, guid: ef8a0671e3acd0546a4ed02ee296b858, type: 2}
+    iconScale: 1
+    baseCost: 1.5
+    marketPriceMinPercent: 2.5
+    marketPriceMaxPercent: 3.8
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.12
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0.003, y: -0.012, z: 0.005}
+    colliderScale: {x: 0.07, y: 0.105, z: 0.04}
+    affectedPriceChangeType: 1100000003000000
+  - name: Penny Sleeves
+    category: 4
+    icon: {fileID: 21300000, guid: 04f1646fa156e6047a8b8d1284ac61b5, type: 2}
+    iconScale: 1
+    baseCost: 0.7
+    marketPriceMinPercent: 3
+    marketPriceMaxPercent: 4
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.005
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1.5, z: 1}
+    colliderPosOffset: {x: 0.004, y: -0.006, z: 0.005}
+    colliderScale: {x: 0.07, y: 0.125, z: 0.021}
+    affectedPriceChangeType: 15000000000000000b00000012000000
+  - name: Playmat Gray
+    category: 0
+    icon: {fileID: 21300000, guid: 826070457e1951c41812634cdc0238e6, type: 2}
+    iconScale: 1
+    baseCost: 11
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.085, z: -0.005}
+    colliderScale: {x: 0.05, y: 0.3, z: 0.045}
+    affectedPriceChangeType: 0600000000000000
+  - name: Playmat Green
+    category: 0
+    icon: {fileID: 21300000, guid: 5a22bfee3889cde4e90e4f9548fc8dc4, type: 2}
+    iconScale: 1
+    baseCost: 11
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.085, z: -0.005}
+    colliderScale: {x: 0.05, y: 0.3, z: 0.045}
+    affectedPriceChangeType: 0700000001000000
+  - name: Playmat Purple
+    category: 0
+    icon: {fileID: 21300000, guid: 2b98d36ef993c55449c7c8745475eb9a, type: 2}
+    iconScale: 1
+    baseCost: 11
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.085, z: -0.005}
+    colliderScale: {x: 0.05, y: 0.3, z: 0.045}
+    affectedPriceChangeType: 0800000002000000
+  - name: Playmat Yellow
+    category: 0
+    icon: {fileID: 21300000, guid: a3b5d54a05e62c24c890dd18e73b829b, type: 2}
+    iconScale: 1
+    baseCost: 11
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2.6
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.02
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.085, z: -0.005}
+    colliderScale: {x: 0.05, y: 0.3, z: 0.045}
+    affectedPriceChangeType: 0900000003000000
+  - name: Collectors Album
+    category: 0
+    icon: {fileID: 21300000, guid: 807792c3a7b065349bae9837abebc79d, type: 2}
+    iconScale: 1
+    baseCost: 38
+    marketPriceMinPercent: 1.8
+    marketPriceMaxPercent: 2.4
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.021
+    scaleOffsetInBox: -0.05
+    itemHandScaleOffset: -0.1
+    itemDimension: {x: 4, y: 2, z: 1}
+    colliderPosOffset: {x: 0, y: 0.08, z: 0}
+    colliderScale: {x: 0.28, y: 0.29, z: 0.06}
+    affectedPriceChangeType: 02000000030000000e0000000f000000
+  - name: Tower Deckbox
+    category: 0
+    icon: {fileID: 21300000, guid: e94ce07cd3f71ce41879b0f78f6c8e12, type: 2}
+    iconScale: 1
+    baseCost: 10
+    marketPriceMinPercent: 1.4
+    marketPriceMaxPercent: 2
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.18
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 4, z: 1}
+    colliderPosOffset: {x: 0.0025, y: 0.003, z: 0}
+    colliderScale: {x: 0.086, y: 0.135, z: 0.085}
+    affectedPriceChangeType: 02000000
+  - name: EVO Blazoar Statue
+    category: 7
+    icon: {fileID: 21300000, guid: 5e2192ea0c5a91b459bfeb716edcda34, type: 2}
+    iconScale: 1
+    baseCost: 125
+    marketPriceMinPercent: 2.5
+    marketPriceMaxPercent: 3.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.04
+    scaleOffsetInBox: -0.42
+    itemHandScaleOffset: -0.2
+    itemDimension: {x: 3.5, y: 9, z: 1}
+    colliderPosOffset: {x: 0, y: 0.12, z: 0}
+    colliderScale: {x: 0.3, y: 0.39, z: 0.3}
+    affectedPriceChangeType: 03000000060000001500000014000000
+  - name: EVO Kingstar Statue
+    category: 7
+    icon: {fileID: 21300000, guid: 12101e34b8e2a1d4d8e22abcb7a370e2, type: 2}
+    iconScale: 1
+    baseCost: 125
+    marketPriceMinPercent: 2.5
+    marketPriceMaxPercent: 3.5
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 1
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0.04
+    scaleOffsetInBox: -0.35
+    itemHandScaleOffset: -0.2
+    itemDimension: {x: 3.5, y: 9, z: 1}
+    colliderPosOffset: {x: 0, y: 0.1, z: 0}
+    colliderScale: {x: 0.35, y: 0.33, z: 0.3}
+    affectedPriceChangeType: 03000000080000001500000014000000
+  - name: Bulk Box
+    category: 1
+    icon: {fileID: 21300000, guid: 8bc7c2a8330634c46adbb7eea0f6d8b3, type: 3}
+    iconScale: 1
+    baseCost: 750
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 11000000
+  - name: Bulk Box
+    category: 1
+    icon: {fileID: 21300000, guid: 33d0de2d5b082f94abc10e885d706048, type: 3}
+    iconScale: 1
+    baseCost: 900
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 1
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.1
+    itemHandScaleOffset: 0
+    itemDimension: {x: 2, y: 4, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.178, y: 0.13, z: 0.107}
+    affectedPriceChangeType: 11000000
+  - name: Ascension Card Pack
+    category: 1
+    icon: {fileID: 21300000, guid: 377e9d06ed76afd4584f07d07142c834, type: 3}
+    iconScale: 1
+    baseCost: 12
+    marketPriceMinPercent: 2
+    marketPriceMaxPercent: 3
+    boxFollowItemPrice: -1
+    isNotBoosterPack: 0
+    isTallItem: 0
+    isHideItemUntilUnlocked: 0
+    posYOffsetInBox: 0
+    scaleOffsetInBox: -0.13
+    itemHandScaleOffset: 0
+    itemDimension: {x: 1, y: 1, z: 1}
+    colliderPosOffset: {x: 0, y: 0, z: 0}
+    colliderScale: {x: 0.08, y: 0.14, z: 0.022}
+    affectedPriceChangeType: 04000000110000000f000000
+  m_ItemMeshDataList:
+  - name: Basic Pack
+    mesh: {fileID: 4300000, guid: c8e2f552b866b384397cab5c6a6be712, type: 2}
+    material: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Basic Box
+    mesh: {fileID: 4300000, guid: 4d786ee09eb4e3447a475bdf1cc981de, type: 2}
+    material: {fileID: 2100000, guid: 73639272f2721ab4e8ec3bb1776d0811, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Rare Pack
+    mesh: {fileID: 4300000, guid: c8e2f552b866b384397cab5c6a6be712, type: 2}
+    material: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    materialList: []
+    textureIndex: 7
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Rare Box
+    mesh: {fileID: 4300000, guid: 4d786ee09eb4e3447a475bdf1cc981de, type: 2}
+    material: {fileID: 2100000, guid: 73639272f2721ab4e8ec3bb1776d0811, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 1
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Epic Pack
+    mesh: {fileID: 4300000, guid: c8e2f552b866b384397cab5c6a6be712, type: 2}
+    material: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    materialList: []
+    textureIndex: 5
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Epic Box
+    mesh: {fileID: 4300000, guid: 4d786ee09eb4e3447a475bdf1cc981de, type: 2}
+    material: {fileID: 2100000, guid: 73639272f2721ab4e8ec3bb1776d0811, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 2
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Legendary Pack
+    mesh: {fileID: 4300000, guid: c8e2f552b866b384397cab5c6a6be712, type: 2}
+    material: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    materialList: []
+    textureIndex: 6
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Legendary Box
+    mesh: {fileID: 4300000, guid: 4d786ee09eb4e3447a475bdf1cc981de, type: 2}
+    material: {fileID: 2100000, guid: 73639272f2721ab4e8ec3bb1776d0811, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 3
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Destiny Basic Pack
+    mesh: {fileID: 4300000, guid: c8e2f552b866b384397cab5c6a6be712, type: 2}
+    material: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    materialList: []
+    textureIndex: 1
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Destiny Basic Box
+    mesh: {fileID: 4300000, guid: 4d786ee09eb4e3447a475bdf1cc981de, type: 2}
+    material: {fileID: 2100000, guid: 73639272f2721ab4e8ec3bb1776d0811, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 4
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Destiny Rare Pack
+    mesh: {fileID: 4300000, guid: c8e2f552b866b384397cab5c6a6be712, type: 2}
+    material: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    materialList: []
+    textureIndex: 4
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Destiny Rare Box
+    mesh: {fileID: 4300000, guid: 4d786ee09eb4e3447a475bdf1cc981de, type: 2}
+    material: {fileID: 2100000, guid: 73639272f2721ab4e8ec3bb1776d0811, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 5
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Destiny Epic Pack
+    mesh: {fileID: 4300000, guid: c8e2f552b866b384397cab5c6a6be712, type: 2}
+    material: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    materialList: []
+    textureIndex: 2
+    secondTextureIndex: 0
+    arrayMaterialType: 3
+  - name: Destiny Epic Box
+    mesh: {fileID: 4300000, guid: 4d786ee09eb4e3447a475bdf1cc981de, type: 2}
+    material: {fileID: 2100000, guid: 73639272f2721ab4e8ec3bb1776d0811, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 6
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Destiny Legendary Pack
+    mesh: {fileID: 4300000, guid: c8e2f552b866b384397cab5c6a6be712, type: 2}
+    material: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    materialList: []
+    textureIndex: 3
+    secondTextureIndex: 0
+    arrayMaterialType: 3
+  - name: Destiny Legendary Box
+    mesh: {fileID: 4300000, guid: 4d786ee09eb4e3447a475bdf1cc981de, type: 2}
+    material: {fileID: 2100000, guid: 73639272f2721ab4e8ec3bb1776d0811, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 7
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Ghost Pack
+    mesh: {fileID: 4300000, guid: aff7cb09bd5d75e4ea1fe8d2d635e2cd, type: 2}
+    material: {fileID: 2100000, guid: 9099289bd43d32f4e82fb6b9af7ea999, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Megabot Pack
+    mesh: {fileID: 4300000, guid: aff7cb09bd5d75e4ea1fe8d2d635e2cd, type: 2}
+    material: {fileID: 2100000, guid: 9099289bd43d32f4e82fb6b9af7ea999, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Aetheria RPG Pack
+    mesh: {fileID: 4300000, guid: aff7cb09bd5d75e4ea1fe8d2d635e2cd, type: 2}
+    material: {fileID: 2100000, guid: 9099289bd43d32f4e82fb6b9af7ea999, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Whisker Workforce Pack
+    mesh: {fileID: 4300000, guid: aff7cb09bd5d75e4ea1fe8d2d635e2cd, type: 2}
+    material: {fileID: 2100000, guid: 9099289bd43d32f4e82fb6b9af7ea999, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Foodie GO Pack
+    mesh: {fileID: 4300000, guid: aff7cb09bd5d75e4ea1fe8d2d635e2cd, type: 2}
+    material: {fileID: 2100000, guid: 9099289bd43d32f4e82fb6b9af7ea999, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Foodie GO BW Pack
+    mesh: {fileID: 4300000, guid: aff7cb09bd5d75e4ea1fe8d2d635e2cd, type: 2}
+    material: {fileID: 2100000, guid: 9099289bd43d32f4e82fb6b9af7ea999, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Foodie GO JP Pack
+    mesh: {fileID: 4300000, guid: aff7cb09bd5d75e4ea1fe8d2d635e2cd, type: 2}
+    material: {fileID: 2100000, guid: 9099289bd43d32f4e82fb6b9af7ea999, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Cleanser
+    mesh: {fileID: 4300000, guid: 2759e34aa56f8ee47954175c35221657, type: 2}
+    material: {fileID: 2100000, guid: 84343b3ee1aac124eaebe14ab46a5185, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Deck Box Red
+    mesh: {fileID: 4300000, guid: 3e72cce3f5cce4e478055330e93a87a8, type: 2}
+    material: {fileID: 2100000, guid: 159fc201724eecc4d8e98f847e5a6a27, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Deck Box Green
+    mesh: {fileID: 4300000, guid: 3e72cce3f5cce4e478055330e93a87a8, type: 2}
+    material: {fileID: 2100000, guid: 159fc201724eecc4d8e98f847e5a6a27, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 1
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Deck Box Blue
+    mesh: {fileID: 4300000, guid: 3e72cce3f5cce4e478055330e93a87a8, type: 2}
+    material: {fileID: 2100000, guid: 159fc201724eecc4d8e98f847e5a6a27, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 2
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Deck Box Yellow
+    mesh: {fileID: 4300000, guid: 3e72cce3f5cce4e478055330e93a87a8, type: 2}
+    material: {fileID: 2100000, guid: 159fc201724eecc4d8e98f847e5a6a27, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 3
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Collection Book
+    mesh: {fileID: 4300000, guid: ab93b1093e800f640b7feca0eb42b8fd, type: 2}
+    material: {fileID: 2100000, guid: 28b7cabbdec74f3479b126d340590075, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: D20 Dice Red
+    mesh: {fileID: 4300000, guid: 89860da729528db4b9a264ffaa27d45b, type: 2}
+    material: {fileID: 2100000, guid: c47a45304e7741049af5ce2bec2cdcba, type: 2}
+    meshSecondary: {fileID: 4300000, guid: 161c21b60bd67ef47ae320b0d44c5ee1, type: 2}
+    materialSecondary: {fileID: 2100000, guid: 9a4c088e0af468b4ebc767f510f85349, type: 2}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 4
+  - name: D20 Dice Blue
+    mesh: {fileID: 4300000, guid: 89860da729528db4b9a264ffaa27d45b, type: 2}
+    material: {fileID: 2100000, guid: c47a45304e7741049af5ce2bec2cdcba, type: 2}
+    meshSecondary: {fileID: 4300000, guid: 161c21b60bd67ef47ae320b0d44c5ee1, type: 2}
+    materialSecondary: {fileID: 2100000, guid: 9a4c088e0af468b4ebc767f510f85349, type: 2}
+    materialList: []
+    textureIndex: 1
+    secondTextureIndex: 0
+    arrayMaterialType: 4
+  - name: D20 Dice Black
+    mesh: {fileID: 4300000, guid: 89860da729528db4b9a264ffaa27d45b, type: 2}
+    material: {fileID: 2100000, guid: c47a45304e7741049af5ce2bec2cdcba, type: 2}
+    meshSecondary: {fileID: 4300000, guid: 161c21b60bd67ef47ae320b0d44c5ee1, type: 2}
+    materialSecondary: {fileID: 2100000, guid: 9a4c088e0af468b4ebc767f510f85349, type: 2}
+    materialList: []
+    textureIndex: 2
+    secondTextureIndex: 0
+    arrayMaterialType: 4
+  - name: D20 Dice White
+    mesh: {fileID: 4300000, guid: 89860da729528db4b9a264ffaa27d45b, type: 2}
+    material: {fileID: 2100000, guid: c47a45304e7741049af5ce2bec2cdcba, type: 2}
+    meshSecondary: {fileID: 4300000, guid: 161c21b60bd67ef47ae320b0d44c5ee1, type: 2}
+    materialSecondary: {fileID: 2100000, guid: 9a4c088e0af468b4ebc767f510f85349, type: 2}
+    materialList: []
+    textureIndex: 3
+    secondTextureIndex: 0
+    arrayMaterialType: 4
+  - name: PiggyA Plushie
+    mesh: {fileID: 4300000, guid: 047540a6cdafd994bb2909edd83b8bc7, type: 2}
+    material: {fileID: 2100000, guid: c8559f128eee07248bb5338bad0af03c, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: GolemA Plushie
+    mesh: {fileID: 4300000, guid: 79098d797d72a0c499ea1bb75461885e, type: 2}
+    material: {fileID: 2100000, guid: f51eafff09a961c4d98b5ccff36de423, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: StarfishA Plushie
+    mesh: {fileID: 4300000, guid: 6fcda2a9b9aa95941ab7c0e061221159, type: 2}
+    material: {fileID: 2100000, guid: 6eb228fc882329b4a9716298387d4fe3, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: BatA Plushie
+    mesh: {fileID: 4300000, guid: f35926f0169dd934a8eb44083c589236, type: 2}
+    material: {fileID: 2100000, guid: 4ec9d259d6d2ef94b8c9a0dd9f401e25, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Bulk Box Tetramon Base
+    mesh: {fileID: 4300000, guid: 7957cedce7cfdd5479195787dcbe87c2, type: 2}
+    material: {fileID: 2100000, guid: fb4bc418152b43149bdc93ac8b76c14b, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Bulk Box Tetramon Destiny
+    mesh: {fileID: 4300000, guid: 7957cedce7cfdd5479195787dcbe87c2, type: 2}
+    material: {fileID: 2100000, guid: 4206c43005334044e9331971e04ab077, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Burpig Figurine
+    mesh: {fileID: 4300000, guid: 1b30cad5f98083d4c8301eaa1b01c984, type: 2}
+    material: {fileID: 2100000, guid: 6aa216ca4d4c8a445bc0fffb28513b19, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: 9f9c18d069893054695c388429d82cb4, type: 2}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Inferhog Figurine
+    mesh: {fileID: 4300000, guid: ff113801b06ae1a4eb076642b2f2e14e, type: 2}
+    material: {fileID: 2100000, guid: d70040dcdbeeffc46b2c333721825ea3, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: 9f9c18d069893054695c388429d82cb4, type: 2}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Blazoar Plushie
+    mesh: {fileID: 4300000, guid: cac9598f69d40264d89434af06b3a3dd, type: 2}
+    material: {fileID: 2100000, guid: 893424477debfe9448f0ca4795757b58, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Decimite Figurine
+    mesh: {fileID: 4300000, guid: 8091eaadd586f814aadb6bf9faa2ecaa, type: 2}
+    material: {fileID: 2100000, guid: 13ee78fc7e9de2a42a2fa49d6fd02f6d, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: 052723bc956a26b4e994ee715a167e30, type: 2}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Meganite Figurine
+    mesh: {fileID: 4300000, guid: 7bb8d5e9941d93741bccae3a5177b455, type: 2}
+    material: {fileID: 2100000, guid: b126a8625f3c7d5488f7bca5963b67ef, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: 052723bc956a26b4e994ee715a167e30, type: 2}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Giganite Statue
+    mesh: {fileID: 4300000, guid: a9e92943597658e4da3b1c47a94e3e34, type: 2}
+    material: {fileID: 2100000, guid: e6ab9390e6d4ee6409c9903a5d0d71cf, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Trickstar Figurine
+    mesh: {fileID: 4300000, guid: 21a3c4fabe41f254b9e87a6b4b16ead6, type: 2}
+    material: {fileID: 2100000, guid: 6859388c99a52444ab77a01b7b8c699c, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: d4e71fb770d97c9478c04e1f4d38add4, type: 2}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Princestar Figurine
+    mesh: {fileID: 4300000, guid: e35ed150dfdc75b4ba2238cf5465a299, type: 2}
+    material: {fileID: 2100000, guid: b38940aab5516a84ca606ee69e8c69e6, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: d4e71fb770d97c9478c04e1f4d38add4, type: 2}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Kingstar Plushie
+    mesh: {fileID: 4300000, guid: fb66fe788fcb9b24e99e0c328fecb697, type: 2}
+    material: {fileID: 2100000, guid: 759874af9e9695c428b09f8115fbde10, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Lunight Figurine
+    mesh: {fileID: 4300000, guid: 70c4dfb199b872642972da2ad1c72fe3, type: 2}
+    material: {fileID: 2100000, guid: 09382ac1aa962044aa36f94cd49abc25, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: 1d2286d8a78d0f6409e0f80be56d8791, type: 2}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Vampicant Figurine
+    mesh: {fileID: 4300000, guid: 63a07670c0481534ba4964767379151d, type: 2}
+    material: {fileID: 2100000, guid: 8f9d4aaeb377dd847822a5b2f1041809, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: 1d2286d8a78d0f6409e0f80be56d8791, type: 2}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Dracunix Figurine
+    mesh: {fileID: 4300000, guid: ca3d087451496b64da219d48a4c15df0, type: 2}
+    material: {fileID: 2100000, guid: 0a4b27b3f0dd8a8409284154c7dd1ff1, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: 1d2286d8a78d0f6409e0f80be56d8791, type: 2}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Drilceros Action Figure
+    mesh: {fileID: 4300000, guid: 04461e2f89484e44cb4a3b9a85bd8249, type: 2}
+    material: {fileID: 2100000, guid: b85ef3f3c4376c84d8b382fe14b2bbe8, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Bonfiox Plushie
+    mesh: {fileID: 4300000, guid: b68baa0d0946ac544836742103d2212a, type: 2}
+    material: {fileID: 2100000, guid: b706f2aeed58cf443a7227a40b787a7a, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: ToonZ Plushie
+    mesh: {fileID: 4300000, guid: 868813c2078e5d4429e4a1c94399f62b, type: 2}
+    material: {fileID: 2100000, guid: 0cd470dcc17034d4ba6f4cd634f31111, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Premium Collection Book
+    mesh: {fileID: 4300000, guid: ab93b1093e800f640b7feca0eb42b8fd, type: 2}
+    material: {fileID: 2100000, guid: 28b7cabbdec74f3479b126d340590075, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 1
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Fire Battle Deck
+    mesh: {fileID: 4300000, guid: cc1cf6e1cdafce0479c2c700c6131169, type: 2}
+    material: {fileID: 2100000, guid: a0674109bece5514eb2993a686fbe322, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 2
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Earth Battle Deck
+    mesh: {fileID: 4300000, guid: cc1cf6e1cdafce0479c2c700c6131169, type: 2}
+    material: {fileID: 2100000, guid: a0674109bece5514eb2993a686fbe322, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Water Battle Deck
+    mesh: {fileID: 4300000, guid: cc1cf6e1cdafce0479c2c700c6131169, type: 2}
+    material: {fileID: 2100000, guid: a0674109bece5514eb2993a686fbe322, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 4
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Wind Battle Deck
+    mesh: {fileID: 4300000, guid: cc1cf6e1cdafce0479c2c700c6131169, type: 2}
+    material: {fileID: 2100000, guid: a0674109bece5514eb2993a686fbe322, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 6
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Fire Destiny Deck
+    mesh: {fileID: 4300000, guid: cc1cf6e1cdafce0479c2c700c6131169, type: 2}
+    material: {fileID: 2100000, guid: a0674109bece5514eb2993a686fbe322, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 3
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Earth Destiny Deck
+    mesh: {fileID: 4300000, guid: cc1cf6e1cdafce0479c2c700c6131169, type: 2}
+    material: {fileID: 2100000, guid: a0674109bece5514eb2993a686fbe322, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 1
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Water Destiny Deck
+    mesh: {fileID: 4300000, guid: cc1cf6e1cdafce0479c2c700c6131169, type: 2}
+    material: {fileID: 2100000, guid: a0674109bece5514eb2993a686fbe322, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 5
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Wind Destiny Deck
+    mesh: {fileID: 4300000, guid: cc1cf6e1cdafce0479c2c700c6131169, type: 2}
+    material: {fileID: 2100000, guid: a0674109bece5514eb2993a686fbe322, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 7
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Card Sleeves (Clear)
+    mesh: {fileID: 4300000, guid: 2e8e2332b2543634c99af9866baaaa2b, type: 2}
+    material: {fileID: 2100000, guid: 434d71dd1dc0967479f9807123fd03e1, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 1
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Card Sleeves (Tetramon)
+    mesh: {fileID: 4300000, guid: 2e8e2332b2543634c99af9866baaaa2b, type: 2}
+    material: {fileID: 2100000, guid: 434d71dd1dc0967479f9807123fd03e1, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 4
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Card Sleeves (Fire)
+    mesh: {fileID: 4300000, guid: 2e8e2332b2543634c99af9866baaaa2b, type: 2}
+    material: {fileID: 2100000, guid: 434d71dd1dc0967479f9807123fd03e1, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 3
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Card Sleeves (Earth)
+    mesh: {fileID: 4300000, guid: 2e8e2332b2543634c99af9866baaaa2b, type: 2}
+    material: {fileID: 2100000, guid: 434d71dd1dc0967479f9807123fd03e1, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 2
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Card Sleeves (Water)
+    mesh: {fileID: 4300000, guid: 2e8e2332b2543634c99af9866baaaa2b, type: 2}
+    material: {fileID: 2100000, guid: 434d71dd1dc0967479f9807123fd03e1, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 5
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Card Sleeves (Wind)
+    mesh: {fileID: 4300000, guid: 2e8e2332b2543634c99af9866baaaa2b, type: 2}
+    material: {fileID: 2100000, guid: 434d71dd1dc0967479f9807123fd03e1, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 6
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (Clamigo)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (Duel)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 1
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (Drilceros)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 2
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (Drakon)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 3
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (The Four Dragons)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 4
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (Dracunix)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 5
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (Wispo)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 6
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (GigatronX Evo)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 7
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (Tetramon)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 8
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (Kyrone)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 9
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (Fire)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 10
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (Earth)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 11
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (Wind)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 12
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (Water)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 13
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (Lunight)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 14
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Boardgame_Speedrobo_Necro
+    mesh: {fileID: 4300000, guid: 582dd39853377ca418cecbf2ffe3b48d, type: 2}
+    material: {fileID: 2100000, guid: ccc79cfeef0e4484d80256b1d3c06d3e, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Boardgame_Speedrobo_Claim
+    mesh: {fileID: 4300000, guid: ca4c210b56fdd40458fd341808079405, type: 2}
+    material: {fileID: 2100000, guid: d7ae728b84ea06e4ba6e56457acceb00, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Boardgame_Speedrobo_Mafia
+    mesh: {fileID: 4300000, guid: 21c4ad41b45938a4a92ba9d81b936f1c, type: 2}
+    material: {fileID: 2100000, guid: d7ae728b84ea06e4ba6e56457acceb00, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Boardgame_Speedrobo_SystemGate1
+    mesh: {fileID: 4300000, guid: 7f95eb2877fe9f342a01e2dd04f19ea8, type: 2}
+    material: {fileID: 2100000, guid: 5fe14155fc84a374c96cf0bd077855f0, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Boardgame_Speedrobo_SystemGate2
+    mesh: {fileID: 4300000, guid: ff89516dc9a47a04a8c4b654d091dc64, type: 2}
+    material: {fileID: 2100000, guid: 5fe14155fc84a374c96cf0bd077855f0, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Bulk Box Tetramon Base HG
+    mesh: {fileID: 4300000, guid: 7957cedce7cfdd5479195787dcbe87c2, type: 2}
+    material: {fileID: 2100000, guid: 733cf4509bee6484c812352cb1ab3f8f, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Bulk Box Tetramon Base MG
+    mesh: {fileID: 4300000, guid: 7957cedce7cfdd5479195787dcbe87c2, type: 2}
+    material: {fileID: 2100000, guid: 88470c7ac65858742a0f1c4bd29e79f1, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Bulk Box Tetramon Base PG
+    mesh: {fileID: 4300000, guid: 7957cedce7cfdd5479195787dcbe87c2, type: 2}
+    material: {fileID: 2100000, guid: 59fdc508d935ded4eaf1db0a6932a5bc, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Bulk Box Tetramon Destiny HG
+    mesh: {fileID: 4300000, guid: 7957cedce7cfdd5479195787dcbe87c2, type: 2}
+    material: {fileID: 2100000, guid: b5496a799fa0d614d9fa02d11cf7020e, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Bulk Box Tetramon Destiny MG
+    mesh: {fileID: 4300000, guid: 7957cedce7cfdd5479195787dcbe87c2, type: 2}
+    material: {fileID: 2100000, guid: 9db38d2fed6f77d4fadff66ab0e48f7a, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Bulk Box Tetramon Destiny PG
+    mesh: {fileID: 4300000, guid: 7957cedce7cfdd5479195787dcbe87c2, type: 2}
+    material: {fileID: 2100000, guid: f8f78608797e60f4293904dd321d957f, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Comic 1
+    mesh: {fileID: 4300000, guid: 8a9a850adf6aaa943950c0779b74d045, type: 2}
+    material: {fileID: 2100000, guid: 5123de1722a27da4380d55a179eade63, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Comic 2
+    mesh: {fileID: 4300000, guid: 8a9a850adf6aaa943950c0779b74d045, type: 2}
+    material: {fileID: 2100000, guid: 5123de1722a27da4380d55a179eade63, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 1
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Comic 3
+    mesh: {fileID: 4300000, guid: 8a9a850adf6aaa943950c0779b74d045, type: 2}
+    material: {fileID: 2100000, guid: 5123de1722a27da4380d55a179eade63, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 2
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Comic 4
+    mesh: {fileID: 4300000, guid: 8a9a850adf6aaa943950c0779b74d045, type: 2}
+    material: {fileID: 2100000, guid: 5123de1722a27da4380d55a179eade63, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 3
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Comic 5
+    mesh: {fileID: 4300000, guid: 8a9a850adf6aaa943950c0779b74d045, type: 2}
+    material: {fileID: 2100000, guid: 5123de1722a27da4380d55a179eade63, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 4
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Comic 6
+    mesh: {fileID: 4300000, guid: 8a9a850adf6aaa943950c0779b74d045, type: 2}
+    material: {fileID: 2100000, guid: 5123de1722a27da4380d55a179eade63, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 5
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Comic 7
+    mesh: {fileID: 4300000, guid: 8a9a850adf6aaa943950c0779b74d045, type: 2}
+    material: {fileID: 2100000, guid: 5123de1722a27da4380d55a179eade63, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 6
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Comic 8
+    mesh: {fileID: 4300000, guid: 8a9a850adf6aaa943950c0779b74d045, type: 2}
+    material: {fileID: 2100000, guid: 5123de1722a27da4380d55a179eade63, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 7
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Comic 9
+    mesh: {fileID: 4300000, guid: 8a9a850adf6aaa943950c0779b74d045, type: 2}
+    material: {fileID: 2100000, guid: 5123de1722a27da4380d55a179eade63, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 8
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Comic 10
+    mesh: {fileID: 4300000, guid: 8a9a850adf6aaa943950c0779b74d045, type: 2}
+    material: {fileID: 2100000, guid: 5123de1722a27da4380d55a179eade63, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 9
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Comic 11
+    mesh: {fileID: 4300000, guid: 8a9a850adf6aaa943950c0779b74d045, type: 2}
+    material: {fileID: 2100000, guid: 5123de1722a27da4380d55a179eade63, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 10
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Comic 12
+    mesh: {fileID: 4300000, guid: 8a9a850adf6aaa943950c0779b74d045, type: 2}
+    material: {fileID: 2100000, guid: 5123de1722a27da4380d55a179eade63, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 11
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Comic 13
+    mesh: {fileID: 4300000, guid: 8a9a850adf6aaa943950c0779b74d045, type: 2}
+    material: {fileID: 2100000, guid: 5123de1722a27da4380d55a179eade63, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 11
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Comic 14
+    mesh: {fileID: 4300000, guid: 8a9a850adf6aaa943950c0779b74d045, type: 2}
+    material: {fileID: 2100000, guid: 5123de1722a27da4380d55a179eade63, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 11
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (Dracunix)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 15
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (GigatronX)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 16
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (Katengu Black)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 17
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat (Katengu White)
+    mesh: {fileID: 4300000, guid: d0ddac4d1e5688843ae3ff6b75d54400, type: 2}
+    material: {fileID: 2100000, guid: 4e4d002fe18345c4dbdb777bc8a81778, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 18
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Magnetic Holder
+    mesh: {fileID: 4300000, guid: 679df159c59e34249a15dd37db8b9696, type: 2}
+    material: {fileID: 2100000, guid: b027298a63ce76742b6ced171b9798fa, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Card Preserver
+    mesh: {fileID: 4300000, guid: 6811afa365a90ca4da6a7025a5144229, type: 2}
+    material: {fileID: 2100000, guid: a9635573806fda244b06d1aa92bf1b44, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Pocket Pages
+    mesh: {fileID: 4300000, guid: 4758e320c7168d64280253c6fbe49ce4, type: 2}
+    material: {fileID: 2100000, guid: 7e1a27a7739817e4393a40003f905402, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Card Holder
+    mesh: {fileID: 4300000, guid: 2b4ae5f78bef8b64ca0783814ef13ed4, type: 2}
+    material: {fileID: 2100000, guid: e0ad38b2f68c12643b09ce67edb25ffa, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Toploader
+    mesh: {fileID: 4300000, guid: 41a9067ad7f3a4c459413d2a13da42a5, type: 2}
+    material: {fileID: 2100000, guid: be98afac4c4024745afa307e6d72fc0f, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Penny Sleeves
+    mesh: {fileID: 4300000, guid: a638eb8e86eee0145aded131f5410a05, type: 2}
+    material: {fileID: 2100000, guid: aa278c766c96c864eba70eee29265002, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Playmat Gray
+    mesh: {fileID: 4300000, guid: 08d5361794b98c1439a3ff46f907e723, type: 2}
+    material: {fileID: 2100000, guid: 32539b54eb4e7514784adf7af63ec632, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 1
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat Green
+    mesh: {fileID: 4300000, guid: 08d5361794b98c1439a3ff46f907e723, type: 2}
+    material: {fileID: 2100000, guid: 32539b54eb4e7514784adf7af63ec632, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat Purple
+    mesh: {fileID: 4300000, guid: 08d5361794b98c1439a3ff46f907e723, type: 2}
+    material: {fileID: 2100000, guid: 32539b54eb4e7514784adf7af63ec632, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 2
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Playmat Yellow
+    mesh: {fileID: 4300000, guid: 08d5361794b98c1439a3ff46f907e723, type: 2}
+    material: {fileID: 2100000, guid: 32539b54eb4e7514784adf7af63ec632, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 3
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Collectors Album
+    mesh: {fileID: 4300000, guid: ab93b1093e800f640b7feca0eb42b8fd, type: 2}
+    material: {fileID: 2100000, guid: 28b7cabbdec74f3479b126d340590075, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 2
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  - name: Tower Deckbox
+    mesh: {fileID: 4300000, guid: 61d8f68cce298ef4190947c01c89698f, type: 2}
+    material: {fileID: 2100000, guid: bc38750c168b5bb4ab962bfa9961f276, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Blazoar Evo Figurine
+    mesh: {fileID: 4300000, guid: 1f34cca3f5763464fa38de9135dc88b7, type: 2}
+    material: {fileID: 0}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList:
+    - {fileID: 2100000, guid: b9c91a2e1e1581243bfaaa995ae1bb47, type: 2}
+    - {fileID: 2100000, guid: 6898cee6caaff1e4592cc60517dbe9f2, type: 2}
+    - {fileID: 2100000, guid: 1779288ad3e629448aca9aa41a2741b2, type: 2}
+    - {fileID: 2100000, guid: 6c69b0c860539784daada84a49ba8392, type: 2}
+    - {fileID: 2100000, guid: 0847586004b3496409296b3f8caa4298, type: 2}
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Kingstar Evo Figurine
+    mesh: {fileID: 4300000, guid: be7fe5ad252c29d439234f33d86a94e0, type: 2}
+    material: {fileID: 0}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList:
+    - {fileID: 2100000, guid: 26feb6a2548df0b48833510df66b25d2, type: 2}
+    - {fileID: 2100000, guid: 69d4a6a5c9e4d6e4e8d45a1df8f75965, type: 2}
+    - {fileID: 2100000, guid: 54cae222b36f5af4dbf52c053f20cd3c, type: 2}
+    - {fileID: 2100000, guid: 68bcf0a1fe2465d4ca05284c65e785b2, type: 2}
+    - {fileID: 2100000, guid: e5645a0b58a511e4fb4076f17c66646d, type: 2}
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Bulk Box Tetramon Base UG
+    mesh: {fileID: 4300000, guid: 7957cedce7cfdd5479195787dcbe87c2, type: 2}
+    material: {fileID: 2100000, guid: 8e8ea07923c1276408cfac30399efba0, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Bulk Box Tetramon Destiny UG
+    mesh: {fileID: 4300000, guid: 7957cedce7cfdd5479195787dcbe87c2, type: 2}
+    material: {fileID: 2100000, guid: ce5bef7c0ae157244b3104da68c05ede, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 0}
+    materialList: []
+    textureIndex: 0
+    secondTextureIndex: 0
+    arrayMaterialType: 0
+  - name: Ascension Card Pack
+    mesh: {fileID: 4300000, guid: c8e2f552b866b384397cab5c6a6be712, type: 2}
+    material: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    meshSecondary: {fileID: 0}
+    materialSecondary: {fileID: 2100000, guid: 3f4a819b6d874a245a41f00008d4c34d, type: 2}
+    materialList: []
+    textureIndex: 8
+    secondTextureIndex: 0
+    arrayMaterialType: 1
+  m_RestockDataList:
+  - name: Common Pack (32)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 32
+    licenseShopLevelRequired: 1
+    licensePrice: 0
+    itemType: 0
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: Common Pack (64)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 64
+    licenseShopLevelRequired: 2
+    licensePrice: 50
+    itemType: 0
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: Common Box (4)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 4
+    licenseShopLevelRequired: 3
+    licensePrice: 150
+    itemType: 1
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: Common Box (8)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 4
+    licensePrice: 200
+    itemType: 1
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: Rare Pack (32)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 32
+    licenseShopLevelRequired: 5
+    licensePrice: 300
+    itemType: 2
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Rare Pack (64)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 64
+    licenseShopLevelRequired: 8
+    licensePrice: 500
+    itemType: 2
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Rare Box (4)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 4
+    licenseShopLevelRequired: 9
+    licensePrice: 500
+    itemType: 3
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Rare Box (8)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 12
+    licensePrice: 650
+    itemType: 3
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Epic Pack (32)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 32
+    licenseShopLevelRequired: 12
+    licensePrice: 800
+    itemType: 4
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Epic Pack (64)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 64
+    licenseShopLevelRequired: 15
+    licensePrice: 900
+    itemType: 4
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Epic Box (4)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 4
+    licenseShopLevelRequired: 16
+    licensePrice: 1200
+    itemType: 5
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Epic Box (8)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 19
+    licensePrice: 1500
+    itemType: 5
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Legend Pack (32)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 32
+    licenseShopLevelRequired: 20
+    licensePrice: 2000
+    itemType: 6
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Legend Pack (64)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 64
+    licenseShopLevelRequired: 26
+    licensePrice: 2500
+    itemType: 6
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Legend Box (4)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 4
+    licenseShopLevelRequired: 23
+    licensePrice: 3000
+    itemType: 7
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Legend Box (8)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 30
+    licensePrice: 3500
+    itemType: 7
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Deck Box Red (Sm)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 16
+    licenseShopLevelRequired: 5
+    licensePrice: 100
+    itemType: 24
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: Deck Box Red
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 16
+    licenseShopLevelRequired: 8
+    licensePrice: 200
+    itemType: 24
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: Deck Box Green (Sm)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 16
+    licenseShopLevelRequired: 5
+    licensePrice: 100
+    itemType: 25
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: Deck Box Green
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 16
+    licenseShopLevelRequired: 8
+    licensePrice: 200
+    itemType: 25
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: Deck Box Blue (Sm)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 16
+    licenseShopLevelRequired: 6
+    licensePrice: 100
+    itemType: 26
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: Deck Box Blue
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 16
+    licenseShopLevelRequired: 8
+    licensePrice: 200
+    itemType: 26
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: Deck Box Yellow (Sm)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 16
+    licenseShopLevelRequired: 6
+    licensePrice: 100
+    itemType: 27
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: Deck Box Yellow
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 16
+    licenseShopLevelRequired: 8
+    licensePrice: 200
+    itemType: 27
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: Destiny Common Pack (32)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 32
+    licenseShopLevelRequired: 25
+    licensePrice: 3000
+    itemType: 8
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Destiny Common Pack (64)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 64
+    licenseShopLevelRequired: 29
+    licensePrice: 3500
+    itemType: 8
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Destiny Common Box (4)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 4
+    licenseShopLevelRequired: 27
+    licensePrice: 4000
+    itemType: 9
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Destiny Common Box (8)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 31
+    licensePrice: 4500
+    itemType: 9
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Destiny Rare Pack (32)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 32
+    licenseShopLevelRequired: 30
+    licensePrice: 4500
+    itemType: 10
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Destiny Rare Pack (64)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 64
+    licenseShopLevelRequired: 35
+    licensePrice: 5000
+    itemType: 10
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Destiny Rare Box (4)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 4
+    licenseShopLevelRequired: 32
+    licensePrice: 5500
+    itemType: 11
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Destiny Rare Box (8)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 37
+    licensePrice: 6000
+    itemType: 11
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Destiny Epic Pack (32)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 32
+    licenseShopLevelRequired: 40
+    licensePrice: 5500
+    itemType: 12
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Destiny Epic Pack (64)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 64
+    licenseShopLevelRequired: 48
+    licensePrice: 6000
+    itemType: 12
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Destiny Epic Box (4)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 4
+    licenseShopLevelRequired: 45
+    licensePrice: 6500
+    itemType: 13
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Destiny Epic Box (8)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 55
+    licensePrice: 7000
+    itemType: 13
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Destiny Legend Pack (32)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 32
+    licenseShopLevelRequired: 50
+    licensePrice: 7500
+    itemType: 14
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Destiny Legend Pack (64)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 64
+    licenseShopLevelRequired: 65
+    licensePrice: 8000
+    itemType: 14
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Destiny Legend Box (4)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 4
+    licenseShopLevelRequired: 60
+    licensePrice: 9000
+    itemType: 15
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Destiny Legend Box (8)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 75
+    licensePrice: 10000
+    itemType: 15
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Cleanser (16)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 16
+    licenseShopLevelRequired: 2
+    licensePrice: 150
+    itemType: 23
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: Cleanser (32)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 32
+    licenseShopLevelRequired: 9
+    licensePrice: 300
+    itemType: 23
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: Collection Book
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 4
+    licenseShopLevelRequired: 11
+    licensePrice: 1000
+    itemType: 28
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: D20 Dice Red
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 16
+    licenseShopLevelRequired: 3
+    licensePrice: 50
+    itemType: 29
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: D20 Dice Blue
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 16
+    licenseShopLevelRequired: 3
+    licensePrice: 50
+    itemType: 30
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: D20 Dice Black
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 16
+    licenseShopLevelRequired: 4
+    licensePrice: 50
+    itemType: 31
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: D20 Dice White
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 16
+    licenseShopLevelRequired: 4
+    licensePrice: 50
+    itemType: 32
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: PiggyA Plushie
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 6
+    licensePrice: 500
+    itemType: 33
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: GolemA Plushie
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 8
+    licensePrice: 700
+    itemType: 34
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: StarfishA Plushie
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 10
+    licensePrice: 900
+    itemType: 35
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: BatA Plushie
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 12
+    licensePrice: 1200
+    itemType: 36
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: ToonZ Plushie
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 12
+    licensePrice: 1200
+    itemType: 53
+    prologueShow: 0
+    isHideItemUntilUnlocked: 1
+  - name: Burpig Figurine
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 15
+    licensePrice: 2500
+    itemType: 39
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Inferhog Figurine
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 30
+    licensePrice: 5000
+    itemType: 40
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Blazoar Plushie
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 55
+    licensePrice: 10000
+    itemType: 41
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Decimite Figurine
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 18
+    licensePrice: 2500
+    itemType: 42
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Meganite Figurine
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 34
+    licensePrice: 5000
+    itemType: 43
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Giganite Statue
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 70
+    licensePrice: 15000
+    itemType: 44
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Trickstar Figurine
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 20
+    licensePrice: 2500
+    itemType: 45
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Princestar Figurine
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 42
+    licensePrice: 5000
+    itemType: 46
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Kingstar Plushie
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 65
+    licensePrice: 10000
+    itemType: 47
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Lunight Figurine
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 24
+    licensePrice: 2500
+    itemType: 48
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Vampicant Figurine
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 50
+    licensePrice: 5000
+    itemType: 49
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Dracunix Figurine
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 75
+    licensePrice: 15000
+    itemType: 50
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Drilceros Action Figure
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 77
+    licensePrice: 15000
+    itemType: 51
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Bonfiox Plushie
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 28
+    licensePrice: 3500
+    itemType: 52
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Premium Collection Book
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 50
+    licensePrice: 10000
+    itemType: 54
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Fire Battle Deck
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 9
+    licensePrice: 1000
+    itemType: 55
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Earth Battle Deck
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 14
+    licensePrice: 1000
+    itemType: 56
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Water Battle Deck
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 17
+    licensePrice: 1000
+    itemType: 57
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Wind Battle Deck
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 22
+    licensePrice: 1000
+    itemType: 58
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Fire Destiny Deck
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 33
+    licensePrice: 5000
+    itemType: 59
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Earth Destiny Deck
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 45
+    licensePrice: 5000
+    itemType: 60
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Water Destiny Deck
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 39
+    licensePrice: 5000
+    itemType: 61
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Wind Destiny Deck
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 50
+    licensePrice: 5000
+    itemType: 62
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Card Sleeves (Clear)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 32
+    licenseShopLevelRequired: 2
+    licensePrice: 50
+    itemType: 63
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Card Sleeves (Tetramon)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 10
+    licensePrice: 500
+    itemType: 64
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Card Sleeves (Fire)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 14
+    licensePrice: 800
+    itemType: 65
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Card Sleeves (Earth)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 20
+    licensePrice: 800
+    itemType: 66
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Card Sleeves (Water)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 25
+    licensePrice: 800
+    itemType: 67
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Card Sleeves (Wind)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 30
+    licensePrice: 800
+    itemType: 68
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (Clamigo)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 13
+    licensePrice: 1000
+    itemType: 69
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (Duel)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 21
+    licensePrice: 2000
+    itemType: 70
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (Drilceros)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 7
+    licensePrice: 500
+    itemType: 71
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (Drakon)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 36
+    licensePrice: 3000
+    itemType: 72
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (The Four Dragons)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 35
+    licensePrice: 3000
+    itemType: 73
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (Dracunix)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 26
+    licensePrice: 2000
+    itemType: 74
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (Wispo)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 16
+    licensePrice: 2000
+    itemType: 75
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (GigatronX Evo)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 38
+    licensePrice: 3000
+    itemType: 76
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (Tetramon)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 60
+    licensePrice: 7500
+    itemType: 77
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (Kyrone)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 19
+    licensePrice: 1500
+    itemType: 78
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (Fire)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 43
+    licensePrice: 5000
+    itemType: 79
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (Earth)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 47
+    licensePrice: 5000
+    itemType: 80
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (Wind)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 55
+    licensePrice: 5000
+    itemType: 81
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (Water)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 52
+    licensePrice: 5000
+    itemType: 82
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (Lunight)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 16
+    licensePrice: 1500
+    itemType: 83
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Necromansters
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 17
+    licensePrice: 1000
+    itemType: 84
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Mafia Works
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 11
+    licensePrice: 500
+    itemType: 86
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Claim!
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 24
+    licensePrice: 1500
+    itemType: 85
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: System Gate #1
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 5
+    licensePrice: 200
+    itemType: 87
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: System Gate #2
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 7
+    licensePrice: 300
+    itemType: 88
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Comic 1
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 13
+    licensePrice: 900
+    itemType: 95
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Comic 2
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 21
+    licensePrice: 1500
+    itemType: 96
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Comic 3
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 29
+    licensePrice: 2100
+    itemType: 97
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Comic 4
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 36
+    licensePrice: 2700
+    itemType: 98
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Comic 5
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 41
+    licensePrice: 3500
+    itemType: 99
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Comic 6
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 46
+    licensePrice: 4500
+    itemType: 100
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Comic 7
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 53
+    licensePrice: 6000
+    itemType: 101
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Comic 8
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 56
+    licensePrice: 8000
+    itemType: 102
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Comic 9
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 59
+    licensePrice: 10000
+    itemType: 103
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Comic 10
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 64
+    licensePrice: 12000
+    itemType: 104
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Comic 11
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 69
+    licensePrice: 14000
+    itemType: 105
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Comic 12
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 72
+    licensePrice: 16000
+    itemType: 106
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Comic 13
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 76
+    licensePrice: 18000
+    itemType: 107
+    prologueShow: 0
+    isHideItemUntilUnlocked: 1
+  - name: Comic 14
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 79
+    licensePrice: 20000
+    itemType: 108
+    prologueShow: 0
+    isHideItemUntilUnlocked: 1
+  - name: Playmat (Dracunix)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 63
+    licensePrice: 10000
+    itemType: 109
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (GigatronX)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 68
+    licensePrice: 12000
+    itemType: 110
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (Katengu Black)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 74
+    licensePrice: 15000
+    itemType: 111
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat (Katengu White)
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 77
+    licensePrice: 15000
+    itemType: 112
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Magnetic Holder
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 19
+    licensePrice: 2000
+    itemType: 113
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Card Preserver
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 28
+    licensePrice: 2500
+    itemType: 114
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Pocket Pages
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 39
+    licensePrice: 5000
+    itemType: 115
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Card Holder
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 44
+    licensePrice: 5000
+    itemType: 116
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Toploader
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 16
+    licenseShopLevelRequired: 23
+    licensePrice: 2500
+    itemType: 117
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Penny Sleeves
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 10
+    licensePrice: 800
+    itemType: 118
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat Gray
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 31
+    licensePrice: 3000
+    itemType: 119
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat Green
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 32
+    licensePrice: 3000
+    itemType: 120
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat Purple
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 33
+    licensePrice: 3000
+    itemType: 121
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Playmat Yellow
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 34
+    licensePrice: 3000
+    itemType: 122
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Collectors Album
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 8
+    licenseShopLevelRequired: 49
+    licensePrice: 8000
+    itemType: 123
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Tower Deckbox
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 16
+    licenseShopLevelRequired: 14
+    licensePrice: 1500
+    itemType: 124
+    prologueShow: 1
+    isHideItemUntilUnlocked: 0
+  - name: EVO Blazoar Statue
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 1
+    licenseShopLevelRequired: 80
+    licensePrice: 20000
+    itemType: 125
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: EVO Kingstar Statue
+    isBigBox: 1
+    ignoreDoubleImage: 1
+    index: 0
+    amount: 1
+    licenseShopLevelRequired: 80
+    licensePrice: 20000
+    itemType: 126
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Ascension Pack (32)
+    isBigBox: 0
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 32
+    licenseShopLevelRequired: 70
+    licensePrice: 10000
+    itemType: 129
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  - name: Ascension Pack (64)
+    isBigBox: 1
+    ignoreDoubleImage: 0
+    index: 0
+    amount: 64
+    licenseShopLevelRequired: 85
+    licensePrice: 12000
+    itemType: 129
+    prologueShow: 0
+    isHideItemUntilUnlocked: 0
+  m_GameEventDataList:
+  - name: Standard
+    format: 0
+    unlockPlayCountRequired: 0
+    hostEventCost: 0
+    baseFee: 7
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1.05
+    positivePriceChangeType: 5
+    negativePriceChangeType: 5
+  - name: Pauper
+    format: 1
+    unlockPlayCountRequired: 50
+    hostEventCost: 50
+    baseFee: 8
+    marketPriceMinPercent: 0.95
+    marketPriceMaxPercent: 1
+    positivePriceChangeType: 0
+    negativePriceChangeType: 4
+  - name: Fire Cup
+    format: 2
+    unlockPlayCountRequired: 100
+    hostEventCost: 70
+    baseFee: 10
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1.1
+    positivePriceChangeType: 6
+    negativePriceChangeType: 7
+  - name: Earth Cup
+    format: 3
+    unlockPlayCountRequired: 150
+    hostEventCost: 70
+    baseFee: 10
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1.1
+    positivePriceChangeType: 7
+    negativePriceChangeType: 8
+  - name: Water Cup
+    format: 4
+    unlockPlayCountRequired: 200
+    hostEventCost: 70
+    baseFee: 10
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1.1
+    positivePriceChangeType: 8
+    negativePriceChangeType: 9
+  - name: Wind Cup
+    format: 5
+    unlockPlayCountRequired: 250
+    hostEventCost: 70
+    baseFee: 10
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1.1
+    positivePriceChangeType: 9
+    negativePriceChangeType: 6
+  - name: Vintage
+    format: 6
+    unlockPlayCountRequired: 500
+    hostEventCost: 200
+    baseFee: 15
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1.1
+    positivePriceChangeType: 11
+    negativePriceChangeType: 16
+  - name: Silver Legacy
+    format: 7
+    unlockPlayCountRequired: 750
+    hostEventCost: 250
+    baseFee: 18
+    marketPriceMinPercent: 1
+    marketPriceMaxPercent: 1.1
+    positivePriceChangeType: 12
+    negativePriceChangeType: 16
+  - name: Golden Star
+    format: 8
+    unlockPlayCountRequired: 1000
+    hostEventCost: 300
+    baseFee: 22
+    marketPriceMinPercent: 0.95
+    marketPriceMaxPercent: 1.1
+    positivePriceChangeType: 13
+    negativePriceChangeType: 16
+  - name: EX Battle
+    format: 9
+    unlockPlayCountRequired: 1500
+    hostEventCost: 400
+    baseFee: 28
+    marketPriceMinPercent: 0.95
+    marketPriceMaxPercent: 1.1
+    positivePriceChangeType: 14
+    negativePriceChangeType: 16
+  - name: Full Expansion
+    format: 10
+    unlockPlayCountRequired: 2500
+    hostEventCost: 500
+    baseFee: 35
+    marketPriceMinPercent: 0.95
+    marketPriceMaxPercent: 1.1
+    positivePriceChangeType: 15
+    negativePriceChangeType: 16
+  - name: Holo Heaven
+    format: 11
+    unlockPlayCountRequired: 5000
+    hostEventCost: 700
+    baseFee: 45
+    marketPriceMinPercent: 0.95
+    marketPriceMaxPercent: 1.1
+    positivePriceChangeType: 17
+    negativePriceChangeType: 19
+  m_CollectionPackImageSpriteList:
+  - colelctionPackType: 0
+    fullSprite: {fileID: 21300000, guid: 021542bfe5677d94eb0ae0efb57d87ce, type: 2}
+    topSprite: {fileID: 0}
+    bottomSprite: {fileID: 0}
+  - colelctionPackType: 1
+    fullSprite: {fileID: 21300000, guid: 16872d660d4ffaa4baad11e166e7fb54, type: 2}
+    topSprite: {fileID: 0}
+    bottomSprite: {fileID: 0}
+  - colelctionPackType: 2
+    fullSprite: {fileID: 21300000, guid: 20c1d857b7483fd4a86cdfab9928a2f0, type: 2}
+    topSprite: {fileID: 0}
+    bottomSprite: {fileID: 0}
+  - colelctionPackType: 7
+    fullSprite: {fileID: 21300000, guid: 647573adccf0d924cacb85bf4308a1db, type: 2}
+    topSprite: {fileID: 0}
+    bottomSprite: {fileID: 0}
+  - colelctionPackType: 4
+    fullSprite: {fileID: 21300000, guid: d83317afff48eed43aeb17d613ba82f5, type: 2}
+    topSprite: {fileID: 0}
+    bottomSprite: {fileID: 0}
+  - colelctionPackType: 5
+    fullSprite: {fileID: 21300000, guid: 5c9e100df74248d408aac7e075b45cdd, type: 2}
+    topSprite: {fileID: 0}
+    bottomSprite: {fileID: 0}
+  - colelctionPackType: 6
+    fullSprite: {fileID: 21300000, guid: 31199867f0c6a894ca69e7983c1b3409, type: 2}
+    topSprite: {fileID: 0}
+    bottomSprite: {fileID: 0}
+  - colelctionPackType: 7
+    fullSprite: {fileID: 21300000, guid: dd55bdd91ceb20f46afe3be40758e3bd, type: 2}
+    topSprite: {fileID: 0}
+    bottomSprite: {fileID: 0}
+  - colelctionPackType: 8
+    fullSprite: {fileID: 21300000, guid: ac512f454ca6a7d4c9116caf96acfbb3, type: 2}
+    topSprite: {fileID: 0}
+    bottomSprite: {fileID: 0}
+  - colelctionPackType: 9
+    fullSprite: {fileID: 0}
+    topSprite: {fileID: 0}
+    bottomSprite: {fileID: 0}
+  - colelctionPackType: 10
+    fullSprite: {fileID: 0}
+    topSprite: {fileID: 0}
+    bottomSprite: {fileID: 0}
+  - colelctionPackType: 11
+    fullSprite: {fileID: 0}
+    topSprite: {fileID: 0}
+    bottomSprite: {fileID: 0}
+  - colelctionPackType: 12
+    fullSprite: {fileID: 0}
+    topSprite: {fileID: 0}
+    bottomSprite: {fileID: 0}
+  - colelctionPackType: 13
+    fullSprite: {fileID: 0}
+    topSprite: {fileID: 0}
+    bottomSprite: {fileID: 0}
+  - colelctionPackType: 14
+    fullSprite: {fileID: 0}
+    topSprite: {fileID: 0}
+    bottomSprite: {fileID: 0}
+  - colelctionPackType: 15
+    fullSprite: {fileID: 21300000, guid: 377e9d06ed76afd4584f07d07142c834, type: 3}
+    topSprite: {fileID: 0}
+    bottomSprite: {fileID: 0}
+  m_ShelfUnlockCostMultiplier: 2
+  m_ShelfUpgradeCostMultiplier: 3
+  m_IdealQuestSequenceList:
+  m_AncientArtifactSpriteList:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  m_MaleCustomerIconList:
+  - {fileID: 21300000, guid: 74c3600f8d91f5545bcd1db81e1f1ed0, type: 3}
+  - {fileID: 21300000, guid: c7a0ea2c946f9924fbe4459b114af475, type: 3}
+  - {fileID: 21300000, guid: f68498c219dd7444b92e19e8d00c1018, type: 3}
+  - {fileID: 21300000, guid: 69f33e3cfa9a8104ba34501ec79d801c, type: 2}
+  - {fileID: 21300000, guid: f5ccf15a219bebd4581aff0ffc23fb5e, type: 3}
+  - {fileID: 21300000, guid: 78e22925ac5e16d44a7945dfc0d0651e, type: 2}
+  - {fileID: 21300000, guid: 2360272e64ea847419050a2e6926eb12, type: 2}
+  - {fileID: 21300000, guid: f3acadeddaa460648bce5a62a0d1e095, type: 3}
+  - {fileID: 21300000, guid: 0f9c813375bb99a4bbea68b1fb2631c1, type: 2}
+  - {fileID: 21300000, guid: f4b416362bee2044fbd4da52bc0b894a, type: 3}
+  - {fileID: 21300000, guid: 79a585e7e5a7c39469b80c49ba5ad5b4, type: 3}
+  - {fileID: 21300000, guid: 132eaead3eb347e41bc41bdf25054851, type: 3}
+  - {fileID: 21300000, guid: fc48bf6ac9f93484d9c14340cd8a1bf6, type: 3}
+  - {fileID: 21300000, guid: 86e867e37a99bcb4787a5f9f03dfcc3b, type: 3}
+  - {fileID: 21300000, guid: 2598f71145fef334da77bd7d6339535b, type: 3}
+  - {fileID: 21300000, guid: d56ef4bd2c7bf7147819cabb31eafa53, type: 3}
+  - {fileID: 21300000, guid: 2a4f102d68609cf4194127c7ee2932e8, type: 3}
+  - {fileID: 21300000, guid: a9de0266c12e1f24ebf03709700e752f, type: 3}
+  - {fileID: 21300000, guid: 290c106c1b43aa1478cdae0541b5e262, type: 3}
+  - {fileID: 21300000, guid: f045458a8bf0d2c4db97431761f4afc4, type: 3}
+  - {fileID: 21300000, guid: d28d72fdb07504a46887f6700c24b076, type: 3}
+  - {fileID: 21300000, guid: 6d36a31ddf60e9b4fb510e97c9ad06a7, type: 3}
+  - {fileID: 21300000, guid: 3e30ae4994a8dfa4c9824f98f5ccefdc, type: 3}
+  - {fileID: 21300000, guid: df40ae1e5830cdd40bb1c0525b3e7e33, type: 3}
+  - {fileID: 21300000, guid: ea1d96be15cca77409bf93b69a9ac5ef, type: 2}
+  - {fileID: 21300000, guid: af93fc96f972a6040873c943470c35d2, type: 3}
+  - {fileID: 21300000, guid: b989f2909d8a14b419c24b7cf6a7dfbc, type: 2}
+  - {fileID: 21300000, guid: 1aea5e038c15301498671397ebadf69f, type: 3}
+  - {fileID: 21300000, guid: a5cf939fc3cab9642ad6e4beb02cbbff, type: 3}
+  - {fileID: 21300000, guid: ee498ea16258dc941b3a3cf4f7fcd892, type: 2}
+  - {fileID: 21300000, guid: 8f5a481472b339244850839ff6520bb0, type: 3}
+  - {fileID: 21300000, guid: a0efa96a78531ad468d11cff4fb1ff81, type: 3}
+  - {fileID: 21300000, guid: cc200e91560547b4086ca3cc0cf1d4c2, type: 2}
+  - {fileID: 21300000, guid: 0a7ec10528f185040b573ce51f072b4f, type: 3}
+  - {fileID: 21300000, guid: 138348334e7b67146b91ad6eaeff6b5a, type: 3}
+  - {fileID: 21300000, guid: d3afc8d2ef1be1342b777dc78980a502, type: 3}
+  - {fileID: 21300000, guid: 7abf5206d01d14b40a3a0e733844a20c, type: 3}
+  - {fileID: 21300000, guid: 01ef995a0615d8e43a990169c792b755, type: 3}
+  - {fileID: 21300000, guid: edb8f403c7d205a488315bf6f4d5ee8d, type: 3}
+  - {fileID: 21300000, guid: fac940756e3e702468e433da34d19fdc, type: 3}
+  - {fileID: 21300000, guid: 17f84aa7d47401b469fe5608334e0d4b, type: 3}
+  - {fileID: 21300000, guid: 0ff40c7c1b797fe46a5b53b42b243f21, type: 3}
+  - {fileID: 21300000, guid: 5a4b2416b5403ac4ea49e1a8ca1618aa, type: 3}
+  - {fileID: 21300000, guid: cb4d7418d9dd26d4a9bc58274e12fe02, type: 3}
+  - {fileID: 21300000, guid: e67825aa8c9980a49a0194c679cacb9b, type: 3}
+  - {fileID: 21300000, guid: d03247ae9d3760b4a96871395b4e8de4, type: 3}
+  m_FemaleCustomerIconList:
+  - {fileID: 21300000, guid: 19e2abb810f91724ab862e1573a1b033, type: 3}
+  - {fileID: 21300000, guid: 5b284a13c923d2e4ba18f97c30a6ba61, type: 2}
+  - {fileID: 21300000, guid: 851b892e760b4a94eb4dc42649e132fd, type: 3}
+  - {fileID: 21300000, guid: 2cfe05ae6c9cd6e4bb71ec89ae0cde04, type: 3}
+  - {fileID: 21300000, guid: 3c54da76d094af94e9874e5c11fb12a8, type: 3}
+  - {fileID: 21300000, guid: 789ab00b79d6d5546823806c3ad987f0, type: 3}
+  - {fileID: 21300000, guid: 3cff1bdeaa3779b4f81735c3783b9de3, type: 2}
+  - {fileID: 21300000, guid: b69798b222965f944b7234ad6327b246, type: 3}
+  - {fileID: 21300000, guid: cb225b9da493e584cad22d5eb0d4dbd7, type: 3}
+  - {fileID: 21300000, guid: 5d8150c817f8a5c4ba8095f3128e6025, type: 3}
+  - {fileID: 21300000, guid: 63923cd0c4f6a9840ba4d7acc379a3c0, type: 3}
+  - {fileID: 21300000, guid: f9109cb1114d9604c88b95a5f3bd431d, type: 3}
+  - {fileID: 21300000, guid: c2b7f20b0f14b37418be17e04aaae15c, type: 3}
+  - {fileID: 21300000, guid: 4240939143e8c554b9081f6aac9efd62, type: 3}
+  - {fileID: 21300000, guid: 903a8b0203745b94895b8728b9b87508, type: 3}
+  - {fileID: 21300000, guid: ed4e1b3f6064b0848874bea8e1fac1f8, type: 3}
+  - {fileID: 21300000, guid: 85be87cebf1355b4e8aa7671787b09d3, type: 3}
+  - {fileID: 21300000, guid: 739abd60b2356334594f3e96d3ede6d3, type: 3}
+  - {fileID: 21300000, guid: ae35272faa3253647bb3598911b02101, type: 3}
+  - {fileID: 21300000, guid: 63119bfc2f73b3e41aa1e531d5b4df0c, type: 3}
+  - {fileID: 21300000, guid: d0a81e193fc85d84b99e5df5aef403ef, type: 3}
+  m_PlayerIcon: {fileID: 21300000, guid: 32364511773ae0443994a84dde8dbacc, type: 3}

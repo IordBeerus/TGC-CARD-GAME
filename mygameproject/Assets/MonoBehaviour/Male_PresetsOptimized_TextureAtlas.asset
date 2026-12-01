@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2068ce2b9ac218ac7cda3e5ae62aa84e, type: 3}
+  m_Name: Male_PresetsOptimized_TextureAtlas
+  m_EditorClassIdentifier:
+  skinSourceTextures:
+  - {fileID: 2800000, guid: 3fcee4c29e62ab840901b8fc24abba3f, type: 3}
+  - {fileID: 2800000, guid: 51687d633bf112d4fbbd696af07746bf, type: 3}
+  - {fileID: 2800000, guid: a53f3d50edff9d244852c2ae96749daf, type: 3}
+  beardSourceTextures:
+  - {fileID: 2800000, guid: b96e381b01b033a46b49f6a26ed9c6dd, type: 3}
+  - {fileID: 2800000, guid: d8337714180692049b77af9aa4b99550, type: 3}
+  - {fileID: 2800000, guid: 37c3b49c36d4ef8469e5c2f409974ff0, type: 3}
+  - {fileID: 2800000, guid: d7a315c2f6a63ef459ea84bbefdd4b75, type: 3}
+  eyebrowSourceTextures:
+  - {fileID: 2800000, guid: 821ed7f453af25a4e8c2c5e273551d6c, type: 3}
+  - {fileID: 2800000, guid: 2b138d87e2a01054799f03afeccae67b, type: 3}
+  - {fileID: 2800000, guid: 1cc33e44ab2762b41881f1c9b92a7bd8, type: 3}
+  - {fileID: 2800000, guid: f9f1f5fd7f4793f48a7a5ec5cd2bad8a, type: 3}
+  - {fileID: 2800000, guid: 99a79d0150ce7e0499a2383a42dc4f71, type: 3}
+  hairSourceTextures:
+  - {fileID: 2800000, guid: 7d0f6bf692f786945a761910ec0c6131, type: 3}
+  - {fileID: 2800000, guid: 56b51451f7288034dbe9947896be5227, type: 3}
+  - {fileID: 2800000, guid: 0595ec0a631db6743b07d13197a4dc33, type: 3}
+  - {fileID: 2800000, guid: 4b08dfb661fc61440857c92e8c3e833c, type: 3}
+  - {fileID: 2800000, guid: e91e22603ecfcd54f90bc599dbace35b, type: 3}
+  - {fileID: 2800000, guid: f6a8c6d6d205a554db7da46ad1b67c98, type: 3}
+  - {fileID: 2800000, guid: 3473bbfc767fda145b9c06f32cbb2992, type: 3}
+  - {fileID: 2800000, guid: 1ecc5a1725c79fc4baf20ea5a7c697e3, type: 3}

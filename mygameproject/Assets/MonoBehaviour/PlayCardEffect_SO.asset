@@ -1,0 +1,4346 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e4a6d266af722a9e4e752e5f1e23092, type: 3}
+  m_Name: PlayCardEffect_SO
+  m_EditorClassIdentifier:
+  m_PlayEffectDataList:
+  - name: PiggyA
+    monsterType: 1
+    playEffectQueueDataList:
+    - playEffectType: 10
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0a000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: PiggyB
+    monsterType: 2
+    playEffectQueueDataList:
+    - playEffectType: 10
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0f000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: PiggyC
+    monsterType: 3
+    playEffectQueueDataList:
+    - playEffectType: 10
+      playEffectTypeSecondary: 3
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0500000001000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: PiggyD
+    monsterType: 4
+    playEffectQueueDataList:
+    - playEffectType: 10
+      playEffectTypeSecondary: 3
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0a00000001000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FoxA
+    monsterType: 5
+    playEffectQueueDataList:
+    - playEffectType: 5
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 1
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 3
+      playEffectTypeSecondary: 2
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0100000001000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FoxB
+    monsterType: 6
+    playEffectQueueDataList:
+    - playEffectType: 5
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 1
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    - playEffectType: 3
+      playEffectTypeSecondary: 2
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0100000001000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FoxC
+    monsterType: 7
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 1
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 1
+      searchLookAtCount: 4
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 2
+      specificMonsterTypeList:
+  - name: FoxD
+    monsterType: 8
+    playEffectQueueDataList:
+    - playEffectType: 11
+      playEffectTypeSecondary: 1
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0800000001000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: GolemA
+    monsterType: 9
+    playEffectQueueDataList:
+    - playEffectType: 17
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 05000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: GolemB
+    monsterType: 10
+    playEffectQueueDataList:
+    - playEffectType: 17
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0f000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: GolemC
+    monsterType: 11
+    playEffectQueueDataList:
+    - playEffectType: 17
+      playEffectTypeSecondary: 3
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0a00000001000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: GolemD
+    monsterType: 12
+    playEffectQueueDataList:
+    - playEffectType: 17
+      playEffectTypeSecondary: 3
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0a00000001000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: TreeA
+    monsterType: 13
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 2
+      searchPickCount: 1
+      searchLookAtCount: 5
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 1
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 5
+      specificMonsterTypeList:
+  - name: TreeB
+    monsterType: 14
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 1
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 1
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList:
+  - name: TreeC
+    monsterType: 15
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 2
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 1
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList:
+  - name: TreeD
+    monsterType: 16
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 1
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList:
+  - name: StarfishA
+    monsterType: 17
+    playEffectQueueDataList:
+    - playEffectType: 3
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: StarfishB
+    monsterType: 18
+    playEffectQueueDataList:
+    - playEffectType: 3
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    - playEffectType: 5
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: StarfishC
+    monsterType: 19
+    playEffectQueueDataList:
+    - playEffectType: 3
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: StarfishD
+    monsterType: 20
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 2
+      searchLookAtCount: 5
+      mustFufillCount: 1
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 6
+      specificMonsterTypeList:
+  - name: ShellyA
+    monsterType: 21
+    playEffectQueueDataList:
+    - playEffectType: 2
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 1
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList:
+  - name: ShellyB
+    monsterType: 22
+    playEffectQueueDataList:
+    - playEffectType: 2
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 1
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList:
+  - name: ShellyC
+    monsterType: 23
+    playEffectQueueDataList:
+    - playEffectType: 2
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 1
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList:
+  - name: ShellyD
+    monsterType: 24
+    playEffectQueueDataList:
+    - playEffectType: 2
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 2
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 1
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList:
+  - name: BugA
+    monsterType: 25
+    playEffectQueueDataList:
+    - playEffectType: 8
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: BugB
+    monsterType: 26
+    playEffectQueueDataList:
+    - playEffectType: 8
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: BugC
+    monsterType: 27
+    playEffectQueueDataList:
+    - playEffectType: 8
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 03000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: BugD
+    monsterType: 28
+    playEffectQueueDataList:
+    - playEffectType: 8
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 04000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: BatA
+    monsterType: 29
+    playEffectQueueDataList:
+    - playEffectType: 8
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 25
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: BatB
+    monsterType: 30
+    playEffectQueueDataList:
+    - playEffectType: 8
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    - playEffectType: 25
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: BatC
+    monsterType: 31
+    playEffectQueueDataList:
+    - playEffectType: 8
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 1
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    - playEffectType: 28
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: BatD
+    monsterType: 32
+    playEffectQueueDataList:
+    - playEffectType: 8
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 1
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    - playEffectType: 28
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: Skull
+    monsterType: 33
+    playEffectQueueDataList:
+    - playEffectType: 29
+      playEffectTypeSecondary: 7
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0600000006000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: Beetle
+    monsterType: 34
+    playEffectQueueDataList:
+    - playEffectType: 18
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 11
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0f000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: Bear
+    monsterType: 35
+    playEffectQueueDataList:
+    - playEffectType: 9
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 1
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 05000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: Jellyfish
+    monsterType: 36
+    playEffectQueueDataList:
+    - playEffectType: 7
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 3
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 06000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: Wisp
+    monsterType: 37
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 2
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 1
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 5
+      remainingCardQueueType: -1
+      specificMonsterTypeList:
+  - name: Mummy
+    monsterType: 38
+    playEffectQueueDataList:
+    - playEffectType: 19
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FlowerA
+    monsterType: 39
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 1
+      searchLookAtCount: 3
+      mustFufillCount: 1
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 6
+      specificMonsterTypeList:
+  - name: FlowerB
+    monsterType: 40
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 1
+      searchLookAtCount: 5
+      mustFufillCount: 1
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 6
+      specificMonsterTypeList:
+  - name: FlowerC
+    monsterType: 41
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 1
+      searchLookAtCount: 7
+      mustFufillCount: 1
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 6
+      specificMonsterTypeList:
+  - name: FlowerD
+    monsterType: 42
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 2
+      searchLookAtCount: 7
+      mustFufillCount: 1
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 6
+      specificMonsterTypeList:
+  - name: WeirdBird
+    monsterType: 43
+    playEffectQueueDataList:
+    - playEffectType: 8
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 1
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 03000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FireSpirit
+    monsterType: 44
+    playEffectQueueDataList:
+    - playEffectType: 8
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    - playEffectType: 26
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: Angez
+    monsterType: 45
+    playEffectQueueDataList:
+    - playEffectType: 2
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 4
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 1
+      isSearchingDiscardPile: 1
+      selectedCardQueueType: 5
+      remainingCardQueueType: -1
+      specificMonsterTypeList:
+  - name: Moskit
+    monsterType: 46
+    playEffectQueueDataList:
+    - playEffectType: 2
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 27
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 1
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 1
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList:
+  - name: HydraA
+    monsterType: 47
+    playEffectQueueDataList:
+    - playEffectType: 21
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: HydraB
+    monsterType: 48
+    playEffectQueueDataList:
+    - playEffectType: 21
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: HydraC
+    monsterType: 49
+    playEffectQueueDataList:
+    - playEffectType: 21
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 03000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: HydraD
+    monsterType: 50
+    playEffectQueueDataList:
+    - playEffectType: 21
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 04000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: DragonFire
+    monsterType: 51
+    playEffectQueueDataList:
+    - playEffectType: 29
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0f000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: DragonEarth
+    monsterType: 52
+    playEffectQueueDataList:
+    - playEffectType: 30
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0f000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: DragonWater
+    monsterType: 53
+    playEffectQueueDataList:
+    - playEffectType: 31
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0f000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: DragonThunder
+    monsterType: 54
+    playEffectQueueDataList:
+    - playEffectType: 32
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0f000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: Turtle
+    monsterType: 55
+    playEffectQueueDataList:
+    - playEffectType: 17
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0f000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FireWolfA
+    monsterType: 56
+    playEffectQueueDataList:
+    - playEffectType: 5
+      playEffectTypeSecondary: 0
+      isOptional: 1
+      failIfNotEnoughCard: 1
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 10
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 14000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FireWolfB
+    monsterType: 57
+    playEffectQueueDataList:
+    - playEffectType: 5
+      playEffectTypeSecondary: 0
+      isOptional: 1
+      failIfNotEnoughCard: 1
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 10
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 19000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FireWolfC
+    monsterType: 58
+    playEffectQueueDataList:
+    - playEffectType: 5
+      playEffectTypeSecondary: 0
+      isOptional: 1
+      failIfNotEnoughCard: 1
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 10
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 1e000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FireWolfD
+    monsterType: 59
+    playEffectQueueDataList:
+    - playEffectType: 7
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 1
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    - playEffectType: 10
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 46000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FishA
+    monsterType: 60
+    playEffectQueueDataList:
+    - playEffectType: 13
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 05000000
+      delayStartTime: 0
+    - playEffectType: 13
+      playEffectTypeSecondary: 13
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0500000005000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FishB
+    monsterType: 61
+    playEffectQueueDataList:
+    - playEffectType: 13
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0a000000
+      delayStartTime: 0
+    - playEffectType: 13
+      playEffectTypeSecondary: 13
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0a0000000a000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FishC
+    monsterType: 62
+    playEffectQueueDataList:
+    - playEffectType: 13
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0f000000
+      delayStartTime: 0
+    - playEffectType: 13
+      playEffectTypeSecondary: 13
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0f00000014000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FishD
+    monsterType: 63
+    playEffectQueueDataList:
+    - playEffectType: 13
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 14000000
+      delayStartTime: 0
+    - playEffectType: 13
+      playEffectTypeSecondary: 13
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 1e0000001e000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: Batrang
+    monsterType: 64
+    playEffectQueueDataList:
+    - playEffectType: 2
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    - playEffectType: 5
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 2
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 1
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList:
+  - name: Dusko
+    monsterType: 65
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 4
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 1
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 2
+      remainingCardQueueType: -1
+      specificMonsterTypeList:
+  - name: Wolgin
+    monsterType: 66
+    playEffectQueueDataList:
+    - playEffectType: 2
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 27
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 2
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 1
+      selectedCardQueueType: 6
+      remainingCardQueueType: -1
+      specificMonsterTypeList:
+  - name: Jacktern
+    monsterType: 67
+    playEffectQueueDataList:
+    - playEffectType: 5
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 20
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: TronA
+    monsterType: 68
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 3
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 1
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList: 4500000046000000
+  - name: TronB
+    monsterType: 69
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 3
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 1
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList: 4600000047000000
+  - name: TronC
+    monsterType: 70
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 3
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 1
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList: 4400000047000000
+  - name: TronD
+    monsterType: 71
+    playEffectQueueDataList:
+    - playEffectType: 33
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 1
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 03000000
+      delayStartTime: 0
+    - playEffectType: 10
+      playEffectTypeSecondary: 15
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 46000000
+      delayStartTime: 0.3
+    effectMonsterTypeList: 440000004500000046000000
+    searchData:
+      resolveCardCondition: 3
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 1
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList: 4400000047000000
+  - name: LobsterA
+    monsterType: 72
+    playEffectQueueDataList:
+    - playEffectType: 23
+      playEffectTypeSecondary: 0
+      isOptional: 1
+      failIfNotEnoughCard: 1
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 1
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList: 49000000
+    searchData:
+      resolveCardCondition: 3
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 1
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList: 49000000
+  - name: LobsterB
+    monsterType: 73
+    playEffectQueueDataList:
+    - playEffectType: 23
+      playEffectTypeSecondary: 0
+      isOptional: 1
+      failIfNotEnoughCard: 1
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 1
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList: 4a000000
+    searchData:
+      resolveCardCondition: 3
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 1
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList: 4a000000
+  - name: LobsterC
+    monsterType: 74
+    playEffectQueueDataList:
+    - playEffectType: 23
+      playEffectTypeSecondary: 0
+      isOptional: 1
+      failIfNotEnoughCard: 1
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 1
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList: 4b000000
+    searchData:
+      resolveCardCondition: 3
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 1
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList: 4b000000
+  - name: LobsterD
+    monsterType: 75
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 3
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 1
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList: 48000000490000004a000000
+  - name: FireBirdA
+    monsterType: 76
+    playEffectQueueDataList:
+    - playEffectType: 3
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 11
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 05000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FireBirdB
+    monsterType: 77
+    playEffectQueueDataList:
+    - playEffectType: 3
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 11
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0a000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FireBirdC
+    monsterType: 78
+    playEffectQueueDataList:
+    - playEffectType: 3
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 11
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 14000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: SerpentA
+    monsterType: 79
+    playEffectQueueDataList:
+    - playEffectType: 31
+      playEffectTypeSecondary: 10
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 03000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: SerpentB
+    monsterType: 80
+    playEffectQueueDataList:
+    - playEffectType: 31
+      playEffectTypeSecondary: 10
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 05000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: SerpentC
+    monsterType: 81
+    playEffectQueueDataList:
+    - playEffectType: 31
+      playEffectTypeSecondary: 10
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0f000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: CloudA
+    monsterType: 82
+    playEffectQueueDataList:
+    - playEffectType: 4
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 1
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 05000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: CloudB
+    monsterType: 83
+    playEffectQueueDataList:
+    - playEffectType: 9
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 1
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 00000000
+      delayStartTime: 0
+    - playEffectType: 3
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 03000000
+      delayStartTime: 0
+    - playEffectType: 3
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 05000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: CloudC
+    monsterType: 84
+    playEffectQueueDataList:
+    - playEffectType: 9
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 1
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 00000000
+      delayStartTime: 0
+    - playEffectType: 3
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    - playEffectType: 3
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 05000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: EmeraldA
+    monsterType: 85
+    playEffectQueueDataList:
+    - playEffectType: 17
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 05000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: EmeraldB
+    monsterType: 86
+    playEffectQueueDataList:
+    - playEffectType: 17
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0f000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: EmeraldC
+    monsterType: 87
+    playEffectQueueDataList:
+    - playEffectType: 17
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 19000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: Litspire
+    monsterType: 88
+    playEffectQueueDataList:
+    - playEffectType: 3
+      playEffectTypeSecondary: 3
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0100000001000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: Voltrex
+    monsterType: 89
+    playEffectQueueDataList:
+    - playEffectType: 5
+      playEffectTypeSecondary: 3
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0100000001000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: CrabA
+    monsterType: 90
+    playEffectQueueDataList:
+    - playEffectType: 24
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: CrabB
+    monsterType: 91
+    playEffectQueueDataList:
+    - playEffectType: 34
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0100000005000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: Flambrolly
+    monsterType: 92
+    playEffectQueueDataList:
+    - playEffectType: 22
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0100000005000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: Lumie
+    monsterType: 93
+    playEffectQueueDataList:
+    - playEffectType: 5
+      playEffectTypeSecondary: 0
+      isOptional: 1
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    - playEffectType: 3
+      playEffectTypeSecondary: 2
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0100000001000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: SeedBugA
+    monsterType: 94
+    playEffectQueueDataList:
+    - playEffectType: 30
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0a000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: SeedBugB
+    monsterType: 95
+    playEffectQueueDataList:
+    - playEffectType: 30
+      playEffectTypeSecondary: 3
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0500000001000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: SeedBugC
+    monsterType: 96
+    playEffectQueueDataList:
+    - playEffectType: 30
+      playEffectTypeSecondary: 3
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0a00000001000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: NinjaBirdA
+    monsterType: 97
+    playEffectQueueDataList:
+    - playEffectType: 10
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 05000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: NinjaBirdB
+    monsterType: 98
+    playEffectQueueDataList:
+    - playEffectType: 10
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0a000000
+      delayStartTime: 0
+    - playEffectType: 10
+      playEffectTypeSecondary: 16
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0a000000
+      delayStartTime: 0
+    effectMonsterTypeList: 63000000
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: NinjaBirdC
+    monsterType: 99
+    playEffectQueueDataList:
+    - playEffectType: 14
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0a000000
+      delayStartTime: 0
+    - playEffectType: 14
+      playEffectTypeSecondary: 16
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 1e000000
+      delayStartTime: 0
+    effectMonsterTypeList: 6200000064000000
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: NinjaBirdD
+    monsterType: 100
+    playEffectQueueDataList:
+    - playEffectType: 10
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 14000000
+      delayStartTime: 0
+    - playEffectType: 10
+      playEffectTypeSecondary: 16
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 32000000
+      delayStartTime: 0
+    effectMonsterTypeList: 63000000
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: NinjaCrowC
+    monsterType: 101
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 1
+      searchLookAtCount: 5
+      mustFufillCount: 1
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 1
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 5
+      remainingCardQueueType: 2
+      specificMonsterTypeList:
+  - name: NinjaCrowD
+    monsterType: 102
+    playEffectQueueDataList:
+    - playEffectType: 16
+      playEffectTypeSecondary: 13
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 010000000f000000
+      delayStartTime: 0
+    - playEffectType: 15
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 1
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: MuffinA
+    monsterType: 103
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 3
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 1
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 1
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList:
+  - name: MuffinB
+    monsterType: 104
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 3
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 2
+      searchPickCount: 1
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 1
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 1
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList:
+  - name: MuffinC
+    monsterType: 105
+    playEffectQueueDataList:
+    - playEffectType: 1
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 3
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 1
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 02000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 2
+      searchLookAtCount: 99
+      mustFufillCount: 1
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 1
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: -1
+      specificMonsterTypeList:
+  - name: SharkFishA
+    monsterType: 106
+    playEffectQueueDataList:
+    - playEffectType: 31
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0a000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: SharkFishB
+    monsterType: 107
+    playEffectQueueDataList:
+    - playEffectType: 31
+      playEffectTypeSecondary: 3
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0500000001000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: SharkFishC
+    monsterType: 108
+    playEffectQueueDataList:
+    - playEffectType: 31
+      playEffectTypeSecondary: 3
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0a00000001000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FireGeckoA
+    monsterType: 109
+    playEffectQueueDataList:
+    - playEffectType: 29
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 00000000
+      delayStartTime: 0
+    - playEffectType: 24
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FireGeckoB
+    monsterType: 110
+    playEffectQueueDataList:
+    - playEffectType: 29
+      playEffectTypeSecondary: 19
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0100000001000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: Terradrakon
+    monsterType: 111
+    playEffectQueueDataList:
+    - playEffectType: 12
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 05000000
+      delayStartTime: 0
+    - playEffectType: 12
+      playEffectTypeSecondary: 18
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 1
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0f00000001000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FireChickenA
+    monsterType: 112
+    playEffectQueueDataList:
+    - playEffectType: 10
+      playEffectTypeSecondary: 9
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0500000001000000
+      delayStartTime: 0
+    effectMonsterTypeList: 7000000071000000
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: FireChickenB
+    monsterType: 113
+    playEffectQueueDataList:
+    - playEffectType: 10
+      playEffectTypeSecondary: 9
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0a00000001000000
+      delayStartTime: 0
+    effectMonsterTypeList: 7000000071000000
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: SeahorseA
+    monsterType: 114
+    playEffectQueueDataList:
+    - playEffectType: 31
+      playEffectTypeSecondary: 5
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0000000001000000
+      delayStartTime: 0.3
+    - playEffectType: 3
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: SeahorseB
+    monsterType: 115
+    playEffectQueueDataList:
+    - playEffectType: 31
+      playEffectTypeSecondary: 5
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0300000001000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: SeahorseC
+    monsterType: 116
+    playEffectQueueDataList:
+    - playEffectType: 31
+      playEffectTypeSecondary: 5
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0400000001000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: SeahorseD
+    monsterType: 117
+    playEffectQueueDataList:
+    - playEffectType: 3
+      playEffectTypeSecondary: 0
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 01000000
+      delayStartTime: 0
+    - playEffectType: 31
+      playEffectTypeSecondary: 5
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0500000001000000
+      delayStartTime: 0.3
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: SlimeA
+    monsterType: 118
+    playEffectQueueDataList:
+    - playEffectType: 10
+      playEffectTypeSecondary: 8
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0300000005000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: SlimeB
+    monsterType: 119
+    playEffectQueueDataList:
+    - playEffectType: 10
+      playEffectTypeSecondary: 8
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0300000004000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: SlimeC
+    monsterType: 120
+    playEffectQueueDataList:
+    - playEffectType: 10
+      playEffectTypeSecondary: 8
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0300000003000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  - name: SlimeD
+    monsterType: 121
+    playEffectQueueDataList:
+    - playEffectType: 10
+      playEffectTypeSecondary: 8
+      isOptional: 0
+      failIfNotEnoughCard: 0
+      onlyRunIfPreviousQueueSuccess: 0
+      onlyRunIfPreviousQueueFailed: 0
+      isTargetEnemy: 0
+      isTargetBoth: 0
+      skipPlayEffectIfSecondaryFufill: 0
+      countList: 0300000002000000
+      delayStartTime: 0
+    effectMonsterTypeList:
+    searchData:
+      resolveCardCondition: 0
+      searchPickCount: 0
+      searchLookAtCount: 0
+      mustFufillCount: 0
+      isRevealCard: 0
+      shuffleDeckFirst: 0
+      shuffleDeckAfterRemaining: 0
+      shuffleDeckEnd: 0
+      isSearchingDiscardPile: 0
+      selectedCardQueueType: 0
+      remainingCardQueueType: 0
+      specificMonsterTypeList:
+  m_PlayCardDeckDataList:
+  - deckName: Mill Deck
+    monsterTypeList: 190000001900000019000000190000001a0000001a0000001a0000001a0000001b0000001b0000001b0000001c0000001c0000000d0000000d0000000d0000007600000076000000760000007600000077000000770000007700000078000000780000007900000079000000670000006700000067000000670000006800000068000000680000006800000069000000690000006500000065000000590000005900000043000000430000002b0000002b0000002b0000002b000000240000002400000024000000
+    cardDataList:
+    - expansionType: 0
+      monsterType: 0
+      borderType: 0
+      isFoil: 0
+      isDestiny: 0
+      isChampionCard: 0
+      isNew: 0
+      cardGrade: 0
+      gradedCardIndex: 0
+    mainWinConMonsterTypeList: 2b000000190000001a0000001b0000001c000000670000006800000069000000
+    earlyWinConMonsterTypeList: 6700000068000000190000001a0000001b0000001c000000
+    lateWinConMonsterTypeList: 5900000076000000770000007800000079000000
+    searcherMonsterTypeList: 430000000d00000067000000680000006900000024000000
+    waitGuardianCardMonsterTypeList: 59000000
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 77000000780000007900000043000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b0000005900000043000000
+  - deckName: Balanced
+    monsterTypeList: 0d0000000d0000000d0000000d0000000e0000000e0000000e0000000e0000000f0000000f0000000f000000100000001000000011000000110000001100000011000000120000001200000012000000130000001300000014000000140000000100000001000000010000000100000002000000020000000200000002000000030000000300000003000000040000000400000005000000050000000500000005000000060000000600000006000000070000000700000007000000080000000800000008000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 0100000002000000030000000400000005000000060000000700000008000000
+    earlyWinConMonsterTypeList: 0500000006000000
+    lateWinConMonsterTypeList: 01000000020000000300000004000000
+    searcherMonsterTypeList: 0d0000000e0000000f0000001000000011000000120000001300000014000000
+    waitGuardianCardMonsterTypeList: 0300000004000000
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList:
+    disruptionMonsterTypeList:
+  - deckName: Freeze Shield
+    monsterTypeList: 2f0000002f0000002f0000002f000000300000003000000030000000300000003100000031000000310000003100000032000000320000006700000067000000670000006700000068000000680000006800000069000000690000000d0000000d0000000d0000000d000000110000001100000011000000120000001200000012000000130000001300000014000000140000004f0000004f0000004f0000004f000000500000005000000050000000510000005100000025000000250000002500000025000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 4f00000050000000510000002f000000300000003100000032000000
+    earlyWinConMonsterTypeList: 4f00000050000000510000002f000000300000003100000032000000
+    lateWinConMonsterTypeList: 4f00000050000000510000002f000000300000003100000032000000
+    searcherMonsterTypeList: 0d0000001100000012000000130000001400000067000000680000006900000025000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList: 2f000000300000003100000032000000
+    freezeCounterCardMonsterTypeList: 5000000051000000
+    lastPlayCardMonsterTypeList: 25000000
+    disruptionMonsterTypeList:
+  - deckName: LegendDragons
+    monsterTypeList: 3300000033000000330000003300000034000000340000003400000034000000350000003500000035000000350000003600000036000000360000003600000067000000670000006700000067000000680000006800000068000000680000004c0000004c0000004c0000004c0000004d0000004d0000004d0000004e0000004e0000004e0000006d0000006d0000006d0000006d0000006e0000006e0000006e0000006e0000000d0000000d0000000d0000002e0000002e000000220000002300000023000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 350000003600000034000000330000006d0000006e000000
+    earlyWinConMonsterTypeList: 330000003400000035000000360000006d0000006e000000
+    lateWinConMonsterTypeList: 33000000340000003500000036000000
+    searcherMonsterTypeList: 230000000d0000004c0000004d0000004e000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 2200000023000000
+    disruptionMonsterTypeList: 23000000
+  - deckName: HandDisrupt
+    monsterTypeList: 5200000052000000520000005200000053000000530000005300000053000000540000005400000054000000540000005900000059000000590000005900000065000000650000006500000065000000660000006600000066000000660000002700000027000000270000002700000028000000280000002800000029000000290000002a0000002a0000004c0000004c0000004c0000004c0000004d0000004d0000004d0000004d0000004e0000004e0000005a0000005a0000005a0000005b0000005b000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 5300000054000000590000006500000066000000
+    earlyWinConMonsterTypeList: 5a0000005b0000006500000052000000
+    lateWinConMonsterTypeList: 5300000054000000590000006500000066000000
+    searcherMonsterTypeList: 4c0000004d0000004e0000002700000028000000290000002a000000
+    waitGuardianCardMonsterTypeList: 59000000
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 5300000054000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: DiscardSearchBatShelly
+    monsterTypeList: 1d0000001d0000001d0000001d0000001e0000001e0000001e0000001e0000001f0000001f0000001f0000002000000020000000210000002100000021000000210000002c0000002c0000002c0000002c00000065000000650000006500000066000000660000004000000040000000400000004000000015000000150000001500000016000000160000001600000017000000170000001800000041000000410000002400000024000000240000002b0000002b0000002b0000002e0000002e0000002e000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 2c0000001d0000001e0000001f000000200000006500000066000000
+    earlyWinConMonsterTypeList: 1d0000001e0000001f000000200000002c0000002b000000
+    lateWinConMonsterTypeList: 40000000650000006600000021000000
+    searcherMonsterTypeList: 240000004000000041000000150000001600000017000000180000002e000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 21000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: DiscardSearchBatFox
+    monsterTypeList: 1d0000001d0000001d0000001d0000001e0000001e0000001e0000001e0000001f0000001f0000001f0000002000000020000000210000002100000021000000210000000500000005000000050000000500000065000000650000006500000066000000660000004000000040000000400000004000000006000000060000000600000006000000070000000700000007000000070000000800000008000000080000004100000024000000240000002b0000002b0000002b0000002e0000002e0000002e000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 1d0000001e000000050000000600000007000000080000001f00000020000000
+    earlyWinConMonsterTypeList: 2b000000050000000600000007000000080000001d0000001e0000001f00000020000000
+    lateWinConMonsterTypeList: 40000000650000006600000021000000
+    searcherMonsterTypeList: 2400000040000000410000002e000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 2100000008000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: Shield
+    monsterTypeList: 090000000900000009000000090000000a0000000a0000000a0000000a0000000b0000000b0000000b0000000c0000000c0000005500000055000000550000005500000056000000560000005600000056000000570000005700000057000000370000003700000037000000370000006f0000006f0000006f0000006f000000590000005900000059000000590000000d0000000d0000000d0000000d0000000e0000000e0000000e0000000f0000000f00000025000000250000002e0000002e0000002e000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 0c0000000b0000006f000000090000000a00000055000000560000005700000037000000
+    earlyWinConMonsterTypeList: 6f000000090000000a00000055000000560000005700000037000000
+    lateWinConMonsterTypeList: 090000000a000000370000005500000056000000570000006f0000000b0000000c00000059000000
+    searcherMonsterTypeList: 2e000000250000000d0000000e0000000f000000
+    waitGuardianCardMonsterTypeList: 0b0000000c000000
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 6f00000025000000
+    disruptionMonsterTypeList: 59000000
+  - deckName: BalancedWithBeetle
+    monsterTypeList: 0d0000000d0000000d0000000d0000000e0000000e0000000e0000000e0000000f0000000f0000000f000000100000001000000011000000110000001100000011000000120000001200000012000000130000001300000014000000010000000100000001000000010000000200000002000000020000000200000003000000030000000300000004000000040000000500000005000000050000000500000006000000060000000600000007000000070000000700000008000000080000002200000022000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 0100000002000000030000000400000005000000060000000700000008000000
+    earlyWinConMonsterTypeList: 0500000006000000
+    lateWinConMonsterTypeList: 01000000020000000300000004000000
+    searcherMonsterTypeList: 0d0000000e0000000f0000001000000011000000120000001300000014000000
+    waitGuardianCardMonsterTypeList: 0300000004000000
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 2200000008000000
+    disruptionMonsterTypeList:
+  - deckName: Aggro
+    monsterTypeList: 010000000100000001000000010000000200000002000000020000000300000003000000040000000400000070000000700000007000000070000000710000007100000071000000710000004c0000004c0000004c0000004c0000004d0000004d0000004d0000004d0000004e0000004e0000004e000000340000003400000034000000340000006d0000006d0000006d0000006d0000006e0000006e0000006e0000006e00000022000000220000002e0000002e0000002e000000230000002300000023000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 01000000700000004c0000004d0000004e00000034000000
+    earlyWinConMonsterTypeList: 700000006d0000006e000000340000004c0000004d0000004e000000
+    lateWinConMonsterTypeList: 70000000710000004c0000004d0000004e000000340000000100000002000000030000000400000022000000
+    searcherMonsterTypeList: 2e00000023000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 22000000
+    disruptionMonsterTypeList: 23000000
+  - deckName: BalancedV2
+    monsterTypeList: 0d0000000d0000000d0000000d0000000e0000000e0000000e0000000e0000000f0000000f0000000f0000001000000010000000400000004000000040000000400000005d0000005d0000005d0000005d0000002e0000002e0000002e0000000100000001000000010000000100000002000000020000000200000002000000030000000300000003000000040000000400000005000000050000000500000005000000060000000600000006000000070000000700000007000000080000000800000008000000
+    cardDataList:
+    - expansionType: 0
+      monsterType: 0
+      borderType: 0
+      isFoil: 0
+      isDestiny: 0
+      isChampionCard: 0
+      isNew: 0
+      cardGrade: 0
+      gradedCardIndex: 0
+    mainWinConMonsterTypeList: 0100000002000000030000000400000005000000060000000700000008000000
+    earlyWinConMonsterTypeList: 08000000070000000600000005000000
+    lateWinConMonsterTypeList: 0800000004000000030000000200000001000000
+    searcherMonsterTypeList: 2e0000005d000000400000000d0000000e0000000f00000010000000
+    waitGuardianCardMonsterTypeList: 0300000004000000
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList:
+    disruptionMonsterTypeList:
+  - deckName: QuickEvo
+    monsterTypeList: 48000000480000004800000048000000490000004900000049000000490000004a0000004a0000004a0000004a0000004b0000004b0000004b0000004b0000006d0000006d0000006d0000006d0000006e0000006e0000006e0000006e0000002100000021000000210000002100000024000000240000002400000024000000110000001100000011000000110000001200000012000000120000001200000013000000130000001300000014000000140000003600000036000000360000003600000022000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 3600000048000000490000004a0000004b0000006d0000006e000000
+    earlyWinConMonsterTypeList: 3600000048000000490000004a0000004b0000006d0000006e000000
+    lateWinConMonsterTypeList: 6d0000006e0000002100000048000000490000004a0000004b00000036000000
+    searcherMonsterTypeList: 2400000011000000120000001300000014000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList:
+    disruptionMonsterTypeList:
+  - deckName: MummyEvoDisrupt_12
+    monsterTypeList: 260000002600000026000000260000006700000067000000670000006700000068000000680000006800000069000000690000004c0000004c0000004c0000004c0000004d0000004d0000004d0000004e000000340000003400000034000000340000006a0000006a0000006a0000006a0000006b0000006b0000006b0000006c0000006c0000006c0000001100000011000000110000001100000012000000120000000d0000000d000000430000004300000043000000430000002e0000002e0000002e000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 6a000000260000004c0000004d0000004e00000034000000
+    earlyWinConMonsterTypeList: 4c0000004d0000004e00000034000000
+    lateWinConMonsterTypeList: 6a0000006b0000006c00000034000000
+    searcherMonsterTypeList: 2e00000011000000120000000d000000670000006800000069000000
+    waitGuardianCardMonsterTypeList: 6b0000006c000000
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 2600000043000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: Freeze V2
+    monsterTypeList: 2f0000002f0000002f0000002f0000003000000030000000300000003000000031000000310000003100000031000000320000003200000067000000670000006700000067000000680000006800000068000000680000000d0000000d0000000d0000000d0000004c0000004c0000004c0000004c0000004d0000004d0000004d000000330000003300000033000000330000004f0000004f0000004f0000004f000000500000005000000050000000510000005100000025000000250000002500000025000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 330000004f00000050000000510000002f000000300000003100000032000000
+    earlyWinConMonsterTypeList: 330000004f00000050000000510000002f000000300000003100000032000000
+    lateWinConMonsterTypeList: 330000004f00000050000000510000002f000000300000003100000032000000
+    searcherMonsterTypeList: 0d0000004c0000004d000000670000006800000025000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList: 2f000000300000003100000032000000
+    freezeCounterCardMonsterTypeList: 5000000051000000
+    lastPlayCardMonsterTypeList: 25000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: Tron
+    monsterTypeList: 44000000440000004400000044000000450000004500000045000000450000004600000046000000460000004600000047000000470000004700000047000000400000004000000040000000400000002e0000002e0000002e0000002e000000110000001100000011000000110000001200000012000000120000001200000013000000130000001300000014000000140000004c0000004c0000004c0000004c0000004d0000004d00000067000000670000006700000067000000680000006800000068000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 47000000
+    earlyWinConMonsterTypeList: 470000004c0000004d000000
+    lateWinConMonsterTypeList: 47000000
+    searcherMonsterTypeList: 2e00000040000000670000006800000011000000120000001300000014000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList:
+    disruptionMonsterTypeList:
+  - deckName: Beakai
+    monsterTypeList: 61000000610000006100000061000000620000006200000062000000620000006300000063000000630000006300000064000000640000006400000064000000400000004000000040000000400000002e0000002e0000002e0000002e0000001100000011000000110000001100000012000000120000001200000012000000130000001300000013000000140000001400000065000000650000006500000065000000660000006600000067000000670000006700000067000000680000006800000068000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 650000006600000061000000620000006300000064000000
+    earlyWinConMonsterTypeList: 6500000061000000620000006300000064000000
+    lateWinConMonsterTypeList: 66000000610000006200000064000000
+    searcherMonsterTypeList: 2e00000040000000670000006800000011000000120000001300000014000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 65000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: BeakaiV2
+    monsterTypeList: 61000000610000006100000061000000620000006200000062000000620000006300000063000000630000006300000064000000640000006400000064000000400000004000000040000000400000002e0000002e0000002e0000002e000000110000001100000011000000110000001200000012000000120000001200000013000000130000001300000014000000140000002b0000002b0000002b0000002b000000340000003400000067000000670000006700000067000000680000006800000068000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 3400000061000000620000006300000064000000
+    earlyWinConMonsterTypeList: 61000000620000006300000064000000
+    lateWinConMonsterTypeList: 34000000610000006200000064000000
+    searcherMonsterTypeList: 2b000000670000006800000011000000120000001300000014000000400000002e000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList:
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: SeahorseDraw_17
+    monsterTypeList: 7200000072000000720000007200000073000000730000007300000073000000740000007400000074000000740000007500000075000000750000004c0000004c0000004c0000004c0000004d0000004d0000004d0000004d0000004e0000004e0000004e000000370000003700000037000000370000005200000052000000520000005200000053000000530000005300000054000000580000005800000058000000580000005d0000005d0000005d0000005d0000002d0000002d0000002d0000002d000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 37000000720000007300000074000000750000004c0000004d000000
+    earlyWinConMonsterTypeList: 72000000730000004c0000004d0000004e000000
+    lateWinConMonsterTypeList: 530000003700000072000000730000007400000075000000
+    searcherMonsterTypeList: 52000000580000005d0000002d000000
+    waitGuardianCardMonsterTypeList: 58000000
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 2d000000
+    disruptionMonsterTypeList:
+  - deckName: FireWolf
+    monsterTypeList: 38000000380000003800000038000000390000003900000039000000390000003a0000003a0000003a0000003a0000003b0000003b0000003b0000003b00000037000000370000003700000037000000420000004200000042000000420000005200000052000000520000005200000053000000530000005300000053000000540000005400000054000000580000005800000058000000580000002d0000002d0000002d0000002d00000023000000230000002300000035000000350000003500000035000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 38000000390000003a0000003b0000004200000037000000
+    earlyWinConMonsterTypeList: 380000003700000035000000390000003a0000003b000000
+    lateWinConMonsterTypeList: 4200000038000000390000003a0000003b000000
+    searcherMonsterTypeList: 230000002d00000054000000530000005200000058000000
+    waitGuardianCardMonsterTypeList: 58000000
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 3b0000002d00000023000000
+    disruptionMonsterTypeList:
+  - deckName: SharkDiscard
+    monsterTypeList: 1d0000001d0000001d0000001d0000001e0000001e0000001e0000001e0000001f0000001f0000001f0000002000000020000000200000002b0000002b0000002b0000002b00000037000000370000003700000037000000420000004200000042000000420000002c0000002c0000002c0000002c0000002c0000003c0000003c0000003c0000003c0000003d0000003d0000003d0000003d0000003e0000003e0000003e0000003e0000003f0000003f0000002100000021000000240000002400000024000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 2b0000003c0000003d0000001d0000001e0000001f000000200000004200000037000000
+    earlyWinConMonsterTypeList: 2b0000001d0000001e0000001f000000200000002c00000037000000
+    lateWinConMonsterTypeList: 37000000420000003c0000003d0000003e0000003f00000021000000
+    searcherMonsterTypeList: 24000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 24000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: SharkDiscardV2
+    monsterTypeList: 1d0000001d0000001d0000001d0000001e0000001e0000001e0000001e0000001f0000001f0000001f0000001f00000020000000200000002b0000002b0000002b0000002b00000037000000370000003700000037000000400000004000000040000000400000002c0000002c0000002c0000002e0000002e0000003c0000003c0000003c0000003c0000003d0000003d0000003d0000003d0000003e0000003e0000003e0000003e0000003f0000003f0000002100000021000000240000002400000024000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 2b0000003c0000003d0000001d0000001e0000001f0000002000000037000000
+    earlyWinConMonsterTypeList: 2b0000001d0000001e0000001f000000200000002c00000037000000
+    lateWinConMonsterTypeList: 370000003c0000003d0000003e0000003f00000021000000
+    searcherMonsterTypeList: 2e0000002400000040000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 24000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: Disrupt
+    monsterTypeList: 220000002200000022000000220000002100000021000000210000002100000023000000230000002300000023000000260000002600000026000000260000002b0000002b0000002b0000002b00000037000000370000003700000037000000520000005200000052000000520000005300000053000000530000005300000054000000540000005900000059000000590000005c0000005c0000005c0000005e0000005e0000005e0000005e0000005f0000005f0000005f0000005f0000006000000060000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 2b0000003700000026000000210000005900000054000000
+    earlyWinConMonsterTypeList: 2b0000003700000026000000
+    lateWinConMonsterTypeList: 21000000590000006000000054000000
+    searcherMonsterTypeList:
+    waitGuardianCardMonsterTypeList: 5f0000006000000059000000
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 2100000023000000520000005300000054000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: Discard Recur
+    monsterTypeList: 1d0000001d0000001d0000001d0000001e0000001e0000001e0000001e0000001f0000001f0000001f000000200000002000000040000000400000004000000015000000150000001500000015000000160000001600000016000000160000001700000017000000170000001800000018000000410000004100000041000000410000004200000042000000420000002b0000002b0000002b0000002b00000033000000440000004400000044000000450000004500000046000000460000004700000047000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 1d0000001e0000001f0000002000000047000000330000002b000000
+    earlyWinConMonsterTypeList: 1d0000001e0000001f0000002000000047000000
+    lateWinConMonsterTypeList: 4700000020000000
+    searcherMonsterTypeList: 410000001500000016000000170000001800000040000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 2b000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: DracunixFlower
+    monsterTypeList: 1d0000001d0000001d0000001d0000001e0000001e0000001e0000001e0000001f0000001f0000001f00000020000000200000002300000023000000240000002700000027000000270000002700000028000000280000002800000029000000290000002a0000004000000040000000400000004c0000004c0000004c0000004c0000004d0000004d0000004d0000004d0000004e0000004e0000004e0000005a0000005a0000005a0000005b0000005b0000005b00000015000000150000001500000015000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 4c0000004d0000004e0000001d0000001e0000001f00000020000000
+    earlyWinConMonsterTypeList: 4c0000004d0000004e0000001d0000001e0000001f00000020000000
+    lateWinConMonsterTypeList: 4c0000004d0000004e000000200000001f0000001e0000001d0000005b0000005a000000
+    searcherMonsterTypeList: 2700000028000000290000002a00000015000000400000002300000024000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 2300000024000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: LateAttack
+    monsterTypeList: 230000002300000027000000270000002700000027000000280000002800000028000000280000002900000029000000290000002a0000002a0000004c0000004c0000004c0000004c0000004d0000004d0000004d0000004d0000004e0000004e0000004e00000036000000360000005e0000005e0000005e0000005e0000005f0000005f0000005f0000005f0000006000000060000000600000006a0000006a0000006a0000006a0000006b0000006b0000006b0000006b0000006c0000006c0000006c000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 4c0000004d0000004e0000001d0000001e0000001f00000020000000
+    earlyWinConMonsterTypeList: 4c0000004d0000004e00000036000000
+    lateWinConMonsterTypeList: 4c0000004d0000004e000000360000005e0000005f000000600000006a0000006b0000006c000000
+    searcherMonsterTypeList: 2700000028000000290000002a00000023000000
+    waitGuardianCardMonsterTypeList: 5f000000600000006b0000006c000000
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 23000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: LateAttack_25
+    monsterTypeList: 2300000023000000230000005a0000005a0000005a0000005a0000005b0000005b0000005b0000005b00000001000000010000000100000001000000020000000200000002000000020000000300000003000000030000000400000004000000360000003600000036000000360000005e0000005e0000005e0000005e0000005f0000005f0000005f0000005f0000006000000060000000600000006a0000006a0000006a0000006a0000006b0000006b0000006b0000006b0000006c0000006c0000006c000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 5f000000600000006b0000006c000000030000000400000036000000
+    earlyWinConMonsterTypeList: 0100000002000000360000005a0000005b000000
+    lateWinConMonsterTypeList: 360000005f000000600000006b0000006c0000000300000004000000
+    searcherMonsterTypeList: 23000000
+    waitGuardianCardMonsterTypeList: 5f000000600000006b0000006c0000000300000004000000
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 23000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: LateAttack_26
+    monsterTypeList: 250000002500000025000000400000004000000040000000400000005800000058000000580000005800000001000000010000000100000001000000020000000200000002000000020000000300000003000000030000000400000004000000360000003600000036000000360000005e0000005e0000005e0000005e0000005f0000005f0000005f0000005f0000006000000060000000600000006a0000006a0000006a0000006a0000006b0000006b0000006b0000006b0000006c0000006c0000006c000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 5f000000600000006b0000006c000000030000000400000036000000
+    earlyWinConMonsterTypeList: 010000000200000036000000
+    lateWinConMonsterTypeList: 360000005f000000600000006b0000006c0000000300000004000000
+    searcherMonsterTypeList: 4000000025000000
+    waitGuardianCardMonsterTypeList: 5f000000600000006b0000006c000000030000000400000058000000
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 23000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: Freeze V3
+    monsterTypeList: 2f0000002f0000002f0000002f0000003000000030000000300000003000000031000000310000003100000031000000320000003200000027000000270000002700000027000000280000002800000028000000280000002900000029000000290000002a0000004c0000004c0000004c0000004c0000004d0000004d0000004d000000330000003300000033000000330000004f0000004f0000004f0000004f000000500000005000000050000000510000005100000025000000250000002500000025000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 330000004f00000050000000510000002f000000300000003100000032000000
+    earlyWinConMonsterTypeList: 330000004f00000050000000510000002f0000003000000031000000320000002700000028000000
+    lateWinConMonsterTypeList: 330000004f00000050000000510000002f000000300000003100000032000000
+    searcherMonsterTypeList: 4c0000004d0000002700000028000000290000002a00000025000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList: 2f000000300000003100000032000000
+    freezeCounterCardMonsterTypeList: 5000000051000000
+    lastPlayCardMonsterTypeList: 25000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: Aggro_V2
+    monsterTypeList: 48000000480000004800000048000000490000004900000049000000490000004a0000004a0000004a0000004a0000004b0000004b0000004b00000070000000700000007000000070000000710000007100000071000000710000004c0000004c0000004c0000004c0000004d0000004d0000004d0000004d0000004e0000004e0000004e0000006d0000006d0000006d0000006d0000006e0000006e0000006e0000006e00000022000000220000002e0000002e0000002e000000230000002300000023000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 01000000700000004c0000004d0000004e0000004b000000
+    earlyWinConMonsterTypeList: 700000006d0000006e0000004c0000004d0000004e00000048000000490000004a0000004b000000
+    lateWinConMonsterTypeList: 70000000710000004c0000004d0000004e0000004b0000000100000002000000030000000400000022000000
+    searcherMonsterTypeList: 2e00000023000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList:
+    disruptionMonsterTypeList: 23000000
+  - deckName: Aggro_V3
+    monsterTypeList: 48000000480000004800000048000000490000004900000049000000490000004a0000004a0000004a0000004a0000004b0000004b0000004b00000070000000700000007000000070000000710000007100000071000000710000004c0000004c0000004c0000004c0000004d0000004d0000004d0000004d0000004e0000004e0000004e0000006d0000006d0000006d0000006d0000006e0000006e0000006e0000006e0000003500000035000000350000003500000036000000360000002300000023000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 01000000700000004c0000004d0000004e0000004b0000003500000036000000
+    earlyWinConMonsterTypeList: 700000006d0000006e0000004c0000004d0000004e00000048000000490000004a0000004b0000003500000036000000
+    lateWinConMonsterTypeList: 70000000710000004c0000004d0000004e0000004b00000001000000020000000300000004000000220000003500000036000000
+    searcherMonsterTypeList: 2e00000023000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList:
+    disruptionMonsterTypeList: 23000000
+  - deckName: Tron_V2
+    monsterTypeList: 440000004400000044000000440000004500000045000000450000004500000046000000460000004600000046000000470000004700000047000000470000004000000040000000400000004000000027000000270000002700000027000000110000001100000011000000110000001200000012000000120000001200000013000000130000001300000014000000140000004c0000004c0000004c0000004c0000004d0000004d00000067000000670000006700000067000000680000006800000068000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 47000000
+    earlyWinConMonsterTypeList: 4c0000004d0000002700000011000000
+    lateWinConMonsterTypeList: 47000000
+    searcherMonsterTypeList: 2700000040000000670000006800000011000000120000001300000014000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList:
+    disruptionMonsterTypeList:
+  - deckName: QuickEvo_V2
+    monsterTypeList: 48000000480000004800000048000000490000004900000049000000490000004a0000004a0000004a0000004a0000004b0000004b0000004b0000004b000000190000001900000019000000190000001a0000001a0000001a0000001a0000001b0000001b0000001b0000001c0000001c0000001c0000002100000021000000110000001100000011000000110000001200000012000000120000001200000013000000130000001300000014000000140000003600000036000000360000003600000024000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 360000004a0000004b0000001b0000001c000000
+    earlyWinConMonsterTypeList: 3600000048000000490000004a0000004b0000001b0000001c000000
+    lateWinConMonsterTypeList: 4a0000004b0000003600000021000000
+    searcherMonsterTypeList: 2400000011000000120000001300000014000000
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList:
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: Freeze V3
+    monsterTypeList: 2f0000002f0000002f0000002f000000300000003000000030000000300000003100000031000000310000003100000032000000320000006700000067000000670000006700000068000000680000006800000068000000590000005900000059000000590000004c0000004c0000004c0000004c0000004d0000004d0000004d000000330000003300000033000000330000004f0000004f0000004f0000004f000000500000005000000050000000510000005100000025000000250000002500000025000000
+    cardDataList: []
+    mainWinConMonsterTypeList: 4f00000050000000510000002f000000300000003100000032000000
+    earlyWinConMonsterTypeList: 4f00000050000000510000002f00000030000000310000003200000033000000
+    lateWinConMonsterTypeList: 4f00000050000000510000002f0000003000000031000000320000003300000059000000
+    searcherMonsterTypeList: 4c0000004d000000670000006800000025000000
+    waitGuardianCardMonsterTypeList: 59000000
+    waitFreezeCounterCardMonsterTypeList: 2f000000300000003100000032000000
+    freezeCounterCardMonsterTypeList: 5000000051000000
+    lastPlayCardMonsterTypeList: 25000000
+    disruptionMonsterTypeList: 59000000
+  - deckName: Mill Deck_33
+    monsterTypeList: 190000001900000019000000190000001a0000001a0000001a0000001a0000001b0000001b0000001b0000001c0000001c00000076000000760000007600000076000000770000007700000077000000780000007800000079000000790000006700000067000000670000006700000068000000680000006800000068000000690000006900000065000000650000006500000065000000660000006600000066000000590000005900000059000000590000002b0000002b0000002b0000002b00000024000000
+    cardDataList:
+    - expansionType: 0
+      monsterType: 0
+      borderType: 0
+      isFoil: 0
+      isDestiny: 0
+      isChampionCard: 0
+      isNew: 0
+      cardGrade: 0
+      gradedCardIndex: 0
+    mainWinConMonsterTypeList: 2b000000190000001a0000001b0000001c000000670000006800000069000000
+    earlyWinConMonsterTypeList: 6700000068000000190000001a0000001b0000001c000000
+    lateWinConMonsterTypeList: 590000007600000077000000780000007900000066000000
+    searcherMonsterTypeList: 67000000680000006900000065000000
+    waitGuardianCardMonsterTypeList: 59000000
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList: 770000007800000079000000
+    disruptionMonsterTypeList: 190000001a0000001b0000001c0000002b00000059000000430000002300000053000000540000001f000000200000005b00000066000000
+  - deckName: Empty
+    monsterTypeList:
+    cardDataList: []
+    mainWinConMonsterTypeList:
+    earlyWinConMonsterTypeList:
+    lateWinConMonsterTypeList:
+    searcherMonsterTypeList:
+    waitGuardianCardMonsterTypeList:
+    waitFreezeCounterCardMonsterTypeList:
+    freezeCounterCardMonsterTypeList:
+    lastPlayCardMonsterTypeList:
+    disruptionMonsterTypeList:

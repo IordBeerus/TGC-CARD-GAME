@@ -1,0 +1,7067 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5dae3d9ac617a6725ba3a4e07db6375, type: 3}
+  m_Name: Female_Presets
+  m_EditorClassIdentifier:
+  Presets:
+  - CharacterName: Female0
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Bob_01
+    - Eyebrows_01
+    ApparelNames:
+    - Crop_Top_02
+    - Jeans_Blue_01
+    - Sneaker_02
+    - None
+    ApparelMaterials: 00000000000000000000000000000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: 574739FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: 574739FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.5
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_01
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Flat_White_sRGB
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: 834141FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: 6A97A4FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: BE0000FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+  - CharacterName: Female1
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: 0.8688061
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0.091839395
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0.6213133
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: -0.15760541
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: 0.26763952
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: -0.616204
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: -0.29935426
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: 0.35102177
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: 0.025833726
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: 0.5086287
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: 0.509447
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: -0.8096204
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: 0.39189458
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: body_fat
+      stringValue:
+      floatValue: 0.5671149
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Afro_Curl_01
+    - Eyebrows_02
+    ApparelNames:
+    - Vest
+    - Skirt_Gray
+    - High_Heels_01
+    - None
+    ApparelMaterials: 00000000000000000200000000000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: 423020FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: 423020FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.5
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: Height
+      stringValue:
+      floatValue: 1.0025834
+      materialIndex: -1
+      meshTag:
+    - propertyName: Width
+      stringValue:
+      floatValue: 1.1
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_02
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Flat_White_sRGB
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: 834141FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: 6A97A4FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: BE0000FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+  - CharacterName: Female2
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 0.6186614
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: 0.76874924
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: -1.565935
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: -0.5987085
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: 0.26763952
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: -0.616204
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: -0.29935426
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: 0.46775675
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: -0.12425172
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: -0.4327649
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: -0.7512536
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: 0.042510152
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: -1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: body_fat
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Wavey_01
+    - Eyebrows_04
+    ApparelNames:
+    - TShirt_01
+    - Jeans_Black_01
+    - Sneaker_01
+    - Aviator_Glasses
+    ApparelMaterials: 03000000010000000300000000000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: 423020FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: 423020FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0.37950662
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.18731892
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0.3128009
+      materialIndex: -1
+      meshTag:
+    - propertyName: Height
+      stringValue:
+      floatValue: 1.0209273
+      materialIndex: -1
+      meshTag:
+    - propertyName: Width
+      stringValue:
+      floatValue: 1.0576153
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_02
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Flat_White_sRGB
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: 580000FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: 461C1CFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: 461515FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+  - CharacterName: Female3
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 0.25178313
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: -0.84885335
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: -0.13177323
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: -0.5987085
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: 0.3093307
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: -0.24098676
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: -0.20763469
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: 0.0091573
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: -0.17428184
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: -0.20763308
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: 0.62618124
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: -0.7512536
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: 0.042510152
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: -0.6662333
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: -0.5578373
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0.38784444
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: body_fat
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Short_Middle_Part_01
+    - Eyebrows_03
+    ApparelNames:
+    - Hoodie_01
+    - Jogging_Pants_01
+    - Sneaker_02
+    - Wristwatch_01
+    ApparelMaterials: 04000000010000000300000000000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: 65483FFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: 65483FFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0.104347125
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.22860044
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 0.84227395
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0.3128009
+      materialIndex: -1
+      meshTag:
+    - propertyName: Height
+      stringValue:
+      floatValue: 0.99091005
+      materialIndex: -1
+      meshTag:
+    - propertyName: Width
+      stringValue:
+      floatValue: 0.99424523
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_03
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Flat_White_sRGB
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: 604C4CFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: 1C463CFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: 461515FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+  - CharacterName: Female4
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 0.6520157
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: -1.0489705
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: 0.15172601
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: -0.48197353
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: -2
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0.84644306
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 0.061836936
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: 0.3093307
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: -0.24098676
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: -0.20763469
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: 0.0091573
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: 0.1509062
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: -0.040871978
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: -0.30769247
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: -0.44110394
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: 0.08420038
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: 0.14926791
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: 0.63451946
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: -0.28267783
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: 0.12589157
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0.42037737
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0.5712836
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: body_fat
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Ponytail_02
+    - Eyebrows_02
+    ApparelNames:
+    - Leather_Jacket
+    - Jeans_Black_01
+    - Sneaker_01
+    - None
+    ApparelMaterials: 00000000000000000000000000000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: 724C2BFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: 724C2BFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0.104347125
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.078513384
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: Height
+      stringValue:
+      floatValue: 1.0009159
+      materialIndex: -1
+      meshTag:
+    - propertyName: Width
+      stringValue:
+      floatValue: 0.9892423
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_01
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Flat_White_sRGB
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: 602121FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: 4D8BBFFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: 461515FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+  - CharacterName: Female5
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 0.20175385
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: -1.1323527
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: -0.40775025
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: 0.06834555
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: 0.55195713
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: -0.7154435
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0.84644306
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 0.061836936
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: 0.3093307
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: -0.24098676
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: -0.20763469
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: 0.0091573
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: 0.025833726
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: -0.21597207
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: -0.049209416
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: -0.18262005
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: -0.35935998
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: 0.63451946
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: -1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: -0.1659444
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0.42037737
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0.5712836
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: body_fat
+      stringValue:
+      floatValue: 0.04598002
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Short_Fringe_01
+    - Eyebrows_01
+    ApparelNames:
+    - Hoodie_01
+    - Jogging_Pants_01
+    - Sneaker_01
+    - None
+    ApparelMaterials: 01000000010000000100000000000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: 984360FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: 984360FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0.045980427
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.12854189
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 0.020965373
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0.10017843
+      materialIndex: -1
+      meshTag:
+    - propertyName: Height
+      stringValue:
+      floatValue: 1.0134231
+      materialIndex: -1
+      meshTag:
+    - propertyName: Width
+      stringValue:
+      floatValue: 0.9475515
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_01
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Flat_White_sRGB
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: A59898FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: D4E2AFFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: 754444FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+  - CharacterName: Female6
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 0.76874924
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: -1.015616
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: -0.59952843
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: -0.7154435
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: 0.36851645
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: 0.05166745
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0.50457865
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0.1994167
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: -0.29935426
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: 0.26763952
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: -0.616204
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: -0.29935426
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: 0.35102177
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: 0.025833726
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 0.7547235
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: -0.14926797
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: 0.4994707
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: 0.06752479
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: 0.059185743
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: -0.08256227
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0.55877703
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: body_fat
+      stringValue:
+      floatValue: 0.5671149
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Bob_01
+    - Eyebrows_05
+    ApparelNames:
+    - Crop_Top_01
+    - Jeans_Baggy_Black
+    - Sneaker_01
+    - None
+    ApparelMaterials: 02000000000000000000000000000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: 46311EFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: 46311EFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.52501464
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 0.12519225
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 0.8631191
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0.4170278
+      materialIndex: -1
+      meshTag:
+    - propertyName: Height
+      stringValue:
+      floatValue: 1.0034173
+      materialIndex: -1
+      meshTag:
+    - propertyName: Width
+      stringValue:
+      floatValue: 0.9567235
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_02
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Make_Up_04
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: 834F4FFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: 4C535EFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: B30000FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+  - CharacterName: Female7
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 0.76874924
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: -1.015616
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: -0.59952843
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: -0.7154435
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: 0.36851645
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: 0.05166745
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0.50457865
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0.1994167
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: -0.582852
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: 0.33434534
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: -0.09923869
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: -0.29935426
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: 0.1675818
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: -0.057546794
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: 0.41772664
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0.08033876
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 0.08155596
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 0.7672308
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: -0.699587
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: -0.14926797
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: -0.28431678
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: 0.06752479
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: 0.6678715
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: -0.0075182915
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0.55877703
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: body_fat
+      stringValue:
+      floatValue: 0.27111024
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Afro_Short_01
+    - Eyebrows_03
+    ApparelNames:
+    - Denim_Jacket_Blue
+    - Jeans_Black_01
+    - Sneaker_02
+    - Aviator_Glasses
+    ApparelMaterials: 00000000010000000100000000000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: 49250DFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: 49250DFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0.0334727
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.52501464
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0.6379893
+      materialIndex: -1
+      meshTag:
+    - propertyName: Height
+      stringValue:
+      floatValue: 0.981738
+      materialIndex: -1
+      meshTag:
+    - propertyName: Width
+      stringValue:
+      floatValue: 0.98007035
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_02
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Make_Up_02
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: 834F4FFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: 8A96AAFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: B35151FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+  - CharacterName: Female8
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 0.21843028
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: 0.10169673
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0.67968
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0.6379893
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 6.938894E-18
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: body_fat
+      stringValue:
+      floatValue: 0.15854512
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Long_01
+    - Eyebrows_01
+    ApparelNames:
+    - Corduroy_Jacket_Brown
+    - Jeans_Baggy_Black
+    - Boots_01
+    - None
+    ApparelMaterials: 00000000000000000000000000000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: 261125FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: 261125FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.5
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: Width
+      stringValue:
+      floatValue: 1.00842
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_01
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Make_Up_03
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: 834141FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: 6A97A4FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: BE0000FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+  - CharacterName: Female9
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 0.21843028
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: 0.10169673
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: -0.3243689
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: -0.40775025
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 0.5254242
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 0.26612163
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: -0.6578951
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: -0.7496155
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: 0.50780797
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: 0.28431678
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: -0.20763469
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: 0.5844902
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0.7630617
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: body_fat
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Wavey_01
+    - Eyebrows_01
+    ApparelNames:
+    - Shirt_01
+    - Jeans_Black_01
+    - High_Heels_01
+    - Wristwatch_01
+    ApparelMaterials: 02000000010000000100000000000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: 6F2315FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: 6F2315FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0.25860292
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.5
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 0.7797378
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: Width
+      stringValue:
+      floatValue: 0.95505583
+      materialIndex: -1
+      meshTag:
+    - propertyName: Height
+      stringValue:
+      floatValue: 1.0709562
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_03
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Make_Up_02
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: 4E2727FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: 7A87ABFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: BE0000FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+  - CharacterName: Female10
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 1.4024503
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: -0.39859295
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: 0.5177845
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: -1.716023
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: -0.5153264
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: -0.91555905
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: -0.582852
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: -0.8580115
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: -0.51614624
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: 0.10087693
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: 0.08420038
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: -0.6578951
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: -0.7496155
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: 0.50780797
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: 0.28431678
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: -0.20763469
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: 0.5844902
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0.7630617
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: body_fat
+      stringValue:
+      floatValue: 0.10851624
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Bob_01
+    - Eyebrows_02
+    ApparelNames:
+    - Crop_Top_01
+    - Jeans_Blue_01
+    - Sandals_01
+    - None
+    ApparelMaterials: 05000000000000000100000000000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: 4C736FFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: 4C736FFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0.1460378
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.3578416
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 0.49624085
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0.18772848
+      materialIndex: -1
+      meshTag:
+    - propertyName: Width
+      stringValue:
+      floatValue: 0.9192018
+      materialIndex: -1
+      meshTag:
+    - propertyName: Height
+      stringValue:
+      floatValue: 0.9967467
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_01
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Make_Up_04
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: 4E3737FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: A1B3E2FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: 9B0000FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+  - CharacterName: Worker6
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 0.785424
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: -0.06506586
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: 0.94303095
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: 0.21843028
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: 0.468575
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: -2
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: 0.1509062
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: 0.050848365
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: -0.7913058
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: 0.059185743
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 0.40081093
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 0.20300634
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0.39618266
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: -0.70792437
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: 0.09253943
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: 0.19259727
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: -0.3827356
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: -0.64121866
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: 0.10757685
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: -0.3243689
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: -0.20763469
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: 0.5844902
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0.7630617
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: body_fat
+      stringValue:
+      floatValue: 0.1418691
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Long_Fringe_02
+    - Eyebrows_01
+    ApparelNames:
+    - Sweater_01
+    - Jeans_Baggy_Blue
+    - Sandals_01
+    - None
+    ApparelMaterials: 03000000000000000100000000000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: C66868FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: C66868FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0.6880182
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.49542135
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 0.3628298
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0.49207133
+      materialIndex: -1
+      meshTag:
+    - propertyName: Width
+      stringValue:
+      floatValue: 0.93004125
+      materialIndex: -1
+      meshTag:
+    - propertyName: Height
+      stringValue:
+      floatValue: 0.9900761
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_01
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Make_Up_04
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: FFD08BFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: DC7328FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: 953939FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+  - CharacterName: Female11
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 0.78967214
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: -1.2109871
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: -0.23917603
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: -1.0419182
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: -0.42199624
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: -1.4645922
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0.028877959
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0.5706154
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 0.034187812
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: -0.81683147
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: -0.22459108
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: -0.3237105
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: 0.61992264
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 0.5254242
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 0.26612163
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: -1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: 0.38074744
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: -0.3240503
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: -0.3237105
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: -0.7496155
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: 0.50780797
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: 0.28431678
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: 0.52163935
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: 0.5844902
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0.7630617
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: body_fat
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Bob_01
+    - Eyebrows_02
+    ApparelNames:
+    - Hoodie_01
+    - Jogging_Pants_01
+    - Sneaker_01
+    - Glasses_01
+    ApparelMaterials: 03000000030000000200000000000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: 6F3F3FFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: 6F3F3FFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0.69741803
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.5
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 0.32405537
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 0.5917495
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0.59879416
+      materialIndex: -1
+      meshTag:
+    - propertyName: Width
+      stringValue:
+      floatValue: 0.9381488
+      materialIndex: -1
+      meshTag:
+    - propertyName: Height
+      stringValue:
+      floatValue: 1.0113053
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_01
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Make_Up_02
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: 735039FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: 4963ABFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: 7E4040FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+  - CharacterName: Female12
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 1.184169
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: -0.78831303
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: -0.22508669
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: 0.536067
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: 1.1278117
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: -0.67560136
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0.0030648552
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0.060560163
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0.045125097
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 0.88762146
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 0.0036283983
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: -0.81683147
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: -0.22459108
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: -0.3237105
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: 0.61992264
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 0.5254242
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 0.26612163
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: 0.5075493
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: 0.38074744
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: -0.3240503
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 0.009203026
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0.04805259
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0.17488042
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 0.767864
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: 0.6907084
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: 0.19758832
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: 0.02783811
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: 0.014428258
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0.018454088
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 0.57766014
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: 0.35256875
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: -1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0.12646745
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0.6692397
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: body_fat
+      stringValue:
+      floatValue: 0.33109966
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Ponytail_01
+    - Eyebrows_01
+    ApparelNames:
+    - Corduroy_Jacket_Navy
+    - Jeans_Black_01
+    - Sandals_01
+    - Aviator_Glasses
+    ApparelMaterials: 00000000010000000100000000000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: 4F2C20FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: 4F2C20FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0.17611918
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.5
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 0.32405537
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 0.38745627
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0.2888324
+      materialIndex: -1
+      meshTag:
+    - propertyName: Width
+      stringValue:
+      floatValue: 0.9789002
+      materialIndex: -1
+      meshTag:
+    - propertyName: Height
+      stringValue:
+      floatValue: 0.9662199
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_01
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Make_Up_04
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: 735039FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: 4963ABFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: 8A3232FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+  - CharacterName: Female13
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 1.1401644
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: -0.7239331
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: -1.565935
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: -0.5987085
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: -0.45723468
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: -0.42162842
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: -0.616204
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: -0.29935426
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: -0.0006493926
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: 0.30666745
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: 0.13105798
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: 0.37691164
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: 0.31544805
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: -0.7512536
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: 0.32422853
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: -0.49235678
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: 0.21008217
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0.4843093
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: body_fat
+      stringValue:
+      floatValue: 0.1769922
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Wavey_01
+    - Eyebrows_01
+    ApparelNames:
+    - Sleeveless_01
+    - Jeans_Black_01
+    - Sneaker_01
+    - None
+    ApparelMaterials: 04000000010000000000000000000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: 4C331DFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: 4C331DFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0.37950662
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.33130044
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 0.475529
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0.23626058
+      materialIndex: -1
+      meshTag:
+    - propertyName: Height
+      stringValue:
+      floatValue: 1.0030082
+      materialIndex: -1
+      meshTag:
+    - propertyName: Width
+      stringValue:
+      floatValue: 0.9951058
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_01
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Make_Up_01
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: 5A0000FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: 722E2EFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: 461515FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+  - CharacterName: Female14
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 0.2182138
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: -1.1076407
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: -1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: 0.7801645
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: 0.49040842
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: 0.09528637
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0.50457865
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0.1994167
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: -1
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: -0.46162516
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: -0.616204
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: -0.29935426
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: -0.101625144
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: 0.09593582
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: -0.46148354
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 0.26764184
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0.7323582
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: -0.13674724
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: 0.09154546
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: 0.14552784
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: -0.49235678
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: -0.34747887
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: -0.08256227
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0.55877703
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: body_fat
+      stringValue:
+      floatValue: 0.08918742
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Long_Fringe_02
+    - Eyebrows_03
+    ApparelNames:
+    - Corduroy_Jacket_Navy
+    - Jeans_Black_01
+    - High_Heels_01
+    - Aviator_Glasses
+    ApparelMaterials: 00000000010000000100000000000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: 46311EFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: 46311EFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.37520283
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 0.6467485
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 0.9465336
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0.33723614
+      materialIndex: -1
+      meshTag:
+    - propertyName: Height
+      stringValue:
+      floatValue: 1.0047643
+      materialIndex: -1
+      meshTag:
+    - propertyName: Width
+      stringValue:
+      floatValue: 1.0060813
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_02
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Make_Up_02
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: 874F4FFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: 4C535EFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: B30000FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+  - CharacterName: Female15
+    CharacterPrefab: Female_Combined_HP Variant
+    Blendshapes:
+    - propertyName: mod_jaw_height
+      stringValue:
+      floatValue: 0.5595238
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_jaw_width
+      stringValue:
+      floatValue: -0.39859295
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_underbite
+      stringValue:
+      floatValue: 0.5177845
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_size
+      stringValue:
+      floatValue: -0.08910406
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_width
+      stringValue:
+      floatValue: -0.14178705
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_chin_height
+      stringValue:
+      floatValue: -0.91555905
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_06
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_face_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_size
+      stringValue:
+      floatValue: -0.09723508
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_height
+      stringValue:
+      floatValue: -0.38699096
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_depth
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_eyes_narrow
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_04
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_eyes_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_size
+      stringValue:
+      floatValue: 0.4164238
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_height
+      stringValue:
+      floatValue: 0.10087693
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_mouth_depth
+      stringValue:
+      floatValue: 0.08420038
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_01
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_07
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_mouth_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_size
+      stringValue:
+      floatValue: -0.6578951
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_curve
+      stringValue:
+      floatValue: -0.7496155
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip
+      stringValue:
+      floatValue: 0.50780797
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_nose_tip_angle
+      stringValue:
+      floatValue: 0.28431678
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_01
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_nose_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_height
+      stringValue:
+      floatValue: -0.20763469
+      materialIndex: -1
+      meshTag:
+    - propertyName: mod_brow_depth
+      stringValue:
+      floatValue: 0.5844902
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_01
+      stringValue:
+      floatValue: 0.7630617
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_02
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_03
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_04
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_05
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_06
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_07
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_08
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: shp_brow_09
+      stringValue:
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: body_fat
+      stringValue:
+      floatValue: 0.42943135
+      materialIndex: -1
+      meshTag:
+    HairNames:
+    - Short_Fringe_01
+    - Eyebrows_03
+    ApparelNames:
+    - Shirt_01
+    - Jeans_Baggy_Black
+    - Ankle_Boots_01
+    - Glasses_01
+    ApparelMaterials: 01000000000000000100000001000000
+    HairColor:
+    - propertyName: _Hair_Color
+      stringValue: 59734EFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Hair_Color
+      stringValue: 59734EFF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    FloatProperties:
+    - propertyName: _Lipstick_Alpha
+      stringValue:
+      floatValue: 0.4557727
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Smoothness_Offset
+      stringValue:
+      floatValue: 0.3578416
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Freckles
+      stringValue:
+      floatValue: 0.2767285
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up_Alpha
+      stringValue:
+      floatValue: 1
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Wrinkles
+      stringValue:
+      floatValue: 0.040894672
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Skin_Tint_Alpha
+      stringValue:
+      floatValue: 0.297724
+      materialIndex: -1
+      meshTag:
+    - propertyName: Width
+      stringValue:
+      floatValue: 0.9340814
+      materialIndex: -1
+      meshTag:
+    - propertyName: Height
+      stringValue:
+      floatValue: 0.9967467
+      materialIndex: -1
+      meshTag:
+    TextureProperties:
+    - propertyName: _Skin_Texture
+      stringValue: T_Skin_01
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Make_Up
+      stringValue: T_Make_Up_01
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    ColorProperties:
+    - propertyName: _Skin_Tint
+      stringValue: 4E3737FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Eye_Color
+      stringValue: 4470E2FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:
+    - propertyName: _Lips_Tint
+      stringValue: 782900FF
+      floatValue: 0
+      materialIndex: -1
+      meshTag:

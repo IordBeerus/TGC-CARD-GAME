@@ -1,0 +1,240 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85f5ec5ed4b5268892732cbc45da3db4, type: 3}
+  m_Name: LowerBody_FOptimized
+  m_EditorClassIdentifier:
+  Items:
+  - Mesh: {fileID: 1709254077376921, guid: 80001142da46f8a409a767364a799437, type: 2}
+    Name: Underwear_01
+    DisplayName: Underwear
+    AddCopyPoseScript: 0
+    Mask: {fileID: 2800000, guid: 67cb4bb7dd5cab44989bfa7fb38ceac3, type: 3}
+    FootOffset:
+      HeightOffset: -1
+      FootRotation: 0
+      BallRotation: 0
+    Materials:
+    - Label: Black
+      MaterialDefinitions:
+      - MainTint: {r: 0.24528301, g: 0.24528301, b: 0.24528301, a: 0}
+        TintR: {r: 0, g: 0, b: 0, a: 0}
+        TintG: {r: 0, g: 0, b: 0, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+      - MainTint: {r: 0.24528301, g: 0.24528301, b: 0.24528301, a: 0}
+        TintR: {r: 0, g: 0, b: 0, a: 0}
+        TintG: {r: 0, g: 0, b: 0, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+      - MainTint: {r: 0.24528301, g: 0.24528301, b: 0.24528301, a: 0}
+        TintR: {r: 0, g: 0, b: 0, a: 0}
+        TintG: {r: 0, g: 0, b: 0, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+    - Label: White
+      MaterialDefinitions:
+      - MainTint: {r: 1, g: 1, b: 1, a: 0}
+        TintR: {r: 0, g: 0, b: 0, a: 0}
+        TintG: {r: 0, g: 0, b: 0, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+      - MainTint: {r: 1, g: 1, b: 1, a: 0}
+        TintR: {r: 0, g: 0, b: 0, a: 0}
+        TintG: {r: 0, g: 0, b: 0, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+      - MainTint: {r: 1, g: 1, b: 1, a: 0}
+        TintR: {r: 0, g: 0, b: 0, a: 0}
+        TintG: {r: 0, g: 0, b: 0, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+    - Label: Red
+      MaterialDefinitions:
+      - MainTint: {r: 0.5849056, g: 0.124154516, b: 0.124154516, a: 0}
+        TintR: {r: 0, g: 0, b: 0, a: 0}
+        TintG: {r: 0, g: 0, b: 0, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+      - MainTint: {r: 0.5849056, g: 0.124154516, b: 0.124154516, a: 0}
+        TintR: {r: 0, g: 0, b: 0, a: 0}
+        TintG: {r: 0, g: 0, b: 0, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+      - MainTint: {r: 0.5849056, g: 0.124154516, b: 0.124154516, a: 0}
+        TintR: {r: 0, g: 0, b: 0, a: 0}
+        TintG: {r: 0, g: 0, b: 0, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: 34a67af5b2ce3a34b9acfb543e27d78a, type: 2}
+    Name: Jogging_Pants_01
+    DisplayName: Jogging Pants
+    AddCopyPoseScript: 0
+    Mask: {fileID: 2800000, guid: 1bbf873148b1cf445bea0cf5cf8d7427, type: 3}
+    FootOffset:
+      HeightOffset: -1
+      FootRotation: 0
+      BallRotation: 0
+    Materials:
+    - Label: White
+      MaterialDefinitions:
+      - MainTint: {r: 0.8396226, g: 0.8396226, b: 0.8396226, a: 0}
+        TintR: {r: 0.46226418, g: 0.46226418, b: 0.46226418, a: 0}
+        TintG: {r: 0.31011927, g: 0.53562236, b: 0.6509434, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+    - Label: Black
+      MaterialDefinitions:
+      - MainTint: {r: 0.23584908, g: 0.23584908, b: 0.23584908, a: 0}
+        TintR: {r: 0.3679245, g: 0.3679245, b: 0.3679245, a: 0}
+        TintG: {r: 0.21698111, g: 0.21698111, b: 0.21698111, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+    - Label: Gray
+      MaterialDefinitions:
+      - MainTint: {r: 0.46226418, g: 0.46226418, b: 0.46226418, a: 0}
+        TintR: {r: 0.3207547, g: 0.3207547, b: 0.3207547, a: 0}
+        TintG: {r: 0.254717, g: 0.254717, b: 0.254717, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+    - Label: Blue
+      MaterialDefinitions:
+      - MainTint: {r: 0.19263972, g: 0.27606204, b: 0.3490566, a: 0}
+        TintR: {r: 0.8490566, g: 0.8490566, b: 0.8490566, a: 0}
+        TintG: {r: 0.2924528, g: 0.2924528, b: 0.2924528, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: c65ba156d8c16144d96ad07bbbcbcb8b, type: 2}
+    Name: Jeans_Blue_01
+    DisplayName: Blue Jeans
+    AddCopyPoseScript: 0
+    Mask: {fileID: 2800000, guid: 1bbf873148b1cf445bea0cf5cf8d7427, type: 3}
+    FootOffset:
+      HeightOffset: -1
+      FootRotation: 0
+      BallRotation: 0
+    Materials:
+    - Label: Regular
+      MaterialDefinitions:
+      - MainTint: {r: 1, g: 1, b: 1, a: 0}
+        TintR: {r: 1, g: 1, b: 1, a: 0}
+        TintG: {r: 1, g: 1, b: 1, a: 0}
+        TintB: {r: 1, g: 1, b: 1, a: 0}
+        Print: {fileID: 0}
+    - Label: Dark
+      MaterialDefinitions:
+      - MainTint: {r: 0.6392157, g: 0.7312888, b: 0.8, a: 0}
+        TintR: {r: 0, g: 0, b: 0, a: 0}
+        TintG: {r: 0, g: 0, b: 0, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: c65ba156d8c16144d96ad07bbbcbcb8b, type: 2}
+    Name: Jeans_Black_01
+    DisplayName: Jeans
+    AddCopyPoseScript: 0
+    Mask: {fileID: 2800000, guid: 1bbf873148b1cf445bea0cf5cf8d7427, type: 3}
+    FootOffset:
+      HeightOffset: -1
+      FootRotation: 0
+      BallRotation: 0
+    Materials:
+    - Label: Gray
+      MaterialDefinitions:
+      - MainTint: {r: 1, g: 1, b: 1, a: 0}
+        TintR: {r: 0, g: 0, b: 0, a: 0}
+        TintG: {r: 0, g: 0, b: 0, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+    - Label: Black
+      MaterialDefinitions:
+      - MainTint: {r: 0.7075472, g: 0.7075472, b: 0.7075472, a: 0}
+        TintR: {r: 0, g: 0, b: 0, a: 0}
+        TintG: {r: 0, g: 0, b: 0, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: ea66855b73949084ab3305761d8eadee, type: 2}
+    Name: Jeans_Baggy_Blue
+    DisplayName: Blue Baggy Jeans
+    AddCopyPoseScript: 0
+    Mask: {fileID: 2800000, guid: 1bbf873148b1cf445bea0cf5cf8d7427, type: 3}
+    FootOffset:
+      HeightOffset: -1
+      FootRotation: 0
+      BallRotation: 0
+    Materials:
+    - Label: Regular
+      MaterialDefinitions:
+      - MainTint: {r: 1, g: 1, b: 1, a: 0}
+        TintR: {r: 0, g: 0, b: 0, a: 0}
+        TintG: {r: 0, g: 0, b: 0, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+    - Label: Dark
+      MaterialDefinitions:
+      - MainTint: {r: 0.66162336, g: 0.7399676, b: 0.7924528, a: 0}
+        TintR: {r: 0, g: 0, b: 0, a: 0}
+        TintG: {r: 0, g: 0, b: 0, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: ea66855b73949084ab3305761d8eadee, type: 2}
+    Name: Jeans_Baggy_Black
+    DisplayName: Baggy Jeans
+    AddCopyPoseScript: 0
+    Mask: {fileID: 2800000, guid: 1bbf873148b1cf445bea0cf5cf8d7427, type: 3}
+    FootOffset:
+      HeightOffset: -1
+      FootRotation: 0
+      BallRotation: 0
+    Materials:
+    - Label: Gray
+      MaterialDefinitions:
+      - MainTint: {r: 1, g: 1, b: 1, a: 0}
+        TintR: {r: 0, g: 0, b: 0, a: 0}
+        TintG: {r: 0, g: 0, b: 0, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+    - Label: Black
+      MaterialDefinitions:
+      - MainTint: {r: 0.6509434, g: 0.6509434, b: 0.6509434, a: 0}
+        TintR: {r: 0, g: 0, b: 0, a: 0}
+        TintG: {r: 0, g: 0, b: 0, a: 0}
+        TintB: {r: 0, g: 0, b: 0, a: 0}
+        Print: {fileID: 0}
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: 785f013765b49ee40b11ec6dc451430b, type: 2}
+    Name: Skirt_Navy
+    DisplayName: Navy Skirt
+    AddCopyPoseScript: 0
+    Mask: {fileID: 2800000, guid: 2919e6d9cf0fb5640a663ae14922c8fd, type: 3}
+    FootOffset:
+      HeightOffset: -1
+      FootRotation: 0
+      BallRotation: 0
+    Materials: []
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: 785f013765b49ee40b11ec6dc451430b, type: 2}
+    Name: Skirt_Gray
+    DisplayName: Gray Skirt
+    AddCopyPoseScript: 0
+    Mask: {fileID: 2800000, guid: 2919e6d9cf0fb5640a663ae14922c8fd, type: 3}
+    FootOffset:
+      HeightOffset: -1
+      FootRotation: 0
+      BallRotation: 0
+    Materials: []
+    Icon: {fileID: 0}
+  MaskProperty: _LowerBodyMask
+  Label: Lower Body

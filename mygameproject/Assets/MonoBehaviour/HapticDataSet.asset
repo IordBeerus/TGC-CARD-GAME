@@ -1,0 +1,285 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 611e61f5d82ee382a1372565848e2658, type: 3}
+  m_Name: HapticDataSet
+  m_EditorClassIdentifier:
+  m_Entries:
+  - eventName: CheckoutRegisterOpen
+    speaker:
+      clip: {fileID: 8300000, guid: e0e7d48f1e899044280e743aba6f7054, type: 3}
+      ps4Volume: 0.9
+      ps5Volume: 0.4
+      pitch: 1
+      loop: 0
+      enable: 1
+    vibration:
+      clip: {fileID: 8300000, guid: b4c150902c694f14dadd689de8143f8d, type: 3}
+      switchClip: {fileID: 4900000, guid: 468b01587e15b1445b494840f6cbf7a1, type: 3}
+      motorEnvelopeClip: {fileID: 4900000, guid: 3616f8056dd9f9c449e124d24555f048, type: 3}
+      volume: 1
+      loop: 0
+      enable: 1
+  - eventName: CheckoutRegisterClose
+    speaker:
+      clip: {fileID: 8300000, guid: bca8df778d2d36547a46472ff295467a, type: 3}
+      ps4Volume: 0.6
+      ps5Volume: 0.5
+      pitch: 1
+      loop: 0
+      enable: 1
+    vibration:
+      clip: {fileID: 8300000, guid: b4c150902c694f14dadd689de8143f8d, type: 3}
+      switchClip: {fileID: 4900000, guid: 468b01587e15b1445b494840f6cbf7a1, type: 3}
+      motorEnvelopeClip: {fileID: 4900000, guid: 3616f8056dd9f9c449e124d24555f048, type: 3}
+      volume: 1
+      loop: 0
+      enable: 1
+  - eventName: ChangeMoney
+    speaker:
+      clip: {fileID: 8300000, guid: 7cec274ab68cf3148a0c860b0f2a78a8, type: 3}
+      ps4Volume: 0.9
+      ps5Volume: 1
+      pitch: 1
+      loop: 0
+      enable: 1
+    vibration:
+      clip: {fileID: 0}
+      switchClip: {fileID: 0}
+      motorEnvelopeClip: {fileID: 0}
+      volume: 0
+      loop: 0
+      enable: 0
+  - eventName: ScanItem
+    speaker:
+      clip: {fileID: 8300000, guid: 094112b97af9b374cb17ea4a0073549e, type: 3}
+      ps4Volume: 0.5
+      ps5Volume: 0.5
+      pitch: 1
+      loop: 0
+      enable: 1
+    vibration:
+      clip: {fileID: 0}
+      switchClip: {fileID: 0}
+      motorEnvelopeClip: {fileID: 0}
+      volume: 0
+      loop: 0
+      enable: 0
+  - eventName: TerminalButton
+    speaker:
+      clip: {fileID: 8300000, guid: a519923ec23801748a6f58cb6111de31, type: 3}
+      ps4Volume: 0.3
+      ps5Volume: 0.3
+      pitch: 1
+      loop: 0
+      enable: 1
+    vibration:
+      clip: {fileID: 0}
+      switchClip: {fileID: 0}
+      motorEnvelopeClip: {fileID: 0}
+      volume: 0
+      loop: 0
+      enable: 0
+  - eventName: CameraShutter
+    speaker:
+      clip: {fileID: 8300000, guid: a56e78797a257a24ea3fe38ac2ed8630, type: 3}
+      ps4Volume: 0.6
+      ps5Volume: 0.6
+      pitch: 1
+      loop: 0
+      enable: 1
+    vibration:
+      clip: {fileID: 0}
+      switchClip: {fileID: 0}
+      motorEnvelopeClip: {fileID: 0}
+      volume: 0
+      loop: 0
+      enable: 0
+  - eventName: PhoneButtonTap
+    speaker:
+      clip: {fileID: 8300000, guid: edeccbab99fda3040869487c615c921b, type: 3}
+      ps4Volume: 0.3
+      ps5Volume: 0.3
+      pitch: 1
+      loop: 0
+      enable: 1
+    vibration:
+      clip: {fileID: 0}
+      switchClip: {fileID: 0}
+      motorEnvelopeClip: {fileID: 0}
+      volume: 0
+      loop: 0
+      enable: 0
+  - eventName: PurchaseConfirm
+    speaker:
+      clip: {fileID: 8300000, guid: 2b637fc8bebf5ee478acda3fc75e1dae, type: 3}
+      ps4Volume: 1
+      ps5Volume: 0.8
+      pitch: 1
+      loop: 0
+      enable: 1
+    vibration:
+      clip: {fileID: 0}
+      switchClip: {fileID: 0}
+      motorEnvelopeClip: {fileID: 0}
+      volume: 0
+      loop: 0
+      enable: 0
+  - eventName: PhoneConfirm
+    speaker:
+      clip: {fileID: 8300000, guid: 15baa38ccc50270478de7fdc6b18ea77, type: 3}
+      ps4Volume: 1
+      ps5Volume: 1
+      pitch: 0.5
+      loop: 0
+      enable: 1
+    vibration:
+      clip: {fileID: 0}
+      switchClip: {fileID: 0}
+      motorEnvelopeClip: {fileID: 0}
+      volume: 0
+      loop: 0
+      enable: 0
+  - eventName: PhoneNavigate
+    speaker:
+      clip: {fileID: 8300000, guid: c7d1874d672cdf3469a44aa1dee4511d, type: 3}
+      ps4Volume: 1
+      ps5Volume: 1
+      pitch: 1
+      loop: 0
+      enable: 1
+    vibration:
+      clip: {fileID: 0}
+      switchClip: {fileID: 0}
+      motorEnvelopeClip: {fileID: 0}
+      volume: 0
+      loop: 0
+      enable: 0
+  - eventName: PhoneRaise
+    speaker:
+      clip: {fileID: 8300000, guid: b8185a9cb98e8dd48950826d26aa2078, type: 3}
+      ps4Volume: 0.8
+      ps5Volume: 0.7
+      pitch: 1
+      loop: 0
+      enable: 1
+    vibration:
+      clip: {fileID: 0}
+      switchClip: {fileID: 0}
+      motorEnvelopeClip: {fileID: 0}
+      volume: 0
+      loop: 0
+      enable: 0
+  - eventName: PhoneLower
+    speaker:
+      clip: {fileID: 8300000, guid: b8185a9cb98e8dd48950826d26aa2078, type: 3}
+      ps4Volume: 0.9
+      ps5Volume: 0.9
+      pitch: 0.8
+      loop: 0
+      enable: 1
+    vibration:
+      clip: {fileID: 0}
+      switchClip: {fileID: 0}
+      motorEnvelopeClip: {fileID: 0}
+      volume: 0
+      loop: 0
+      enable: 0
+  - eventName: CartAdd
+    speaker:
+      clip: {fileID: 8300000, guid: 094112b97af9b374cb17ea4a0073549e, type: 3}
+      ps4Volume: 0.5
+      ps5Volume: 0.5
+      pitch: 1.1
+      loop: 0
+      enable: 1
+    vibration:
+      clip: {fileID: 0}
+      switchClip: {fileID: 0}
+      motorEnvelopeClip: {fileID: 0}
+      volume: 0
+      loop: 0
+      enable: 0
+  - eventName: CartRemove
+    speaker:
+      clip: {fileID: 8300000, guid: 094112b97af9b374cb17ea4a0073549e, type: 3}
+      ps4Volume: 0.5
+      ps5Volume: 0.5
+      pitch: 0.75
+      loop: 0
+      enable: 1
+    vibration:
+      clip: {fileID: 0}
+      switchClip: {fileID: 0}
+      motorEnvelopeClip: {fileID: 0}
+      volume: 0
+      loop: 0
+      enable: 0
+  - eventName: Spray
+    speaker:
+      clip: {fileID: 8300000, guid: fd31a9f251100a84c930e66801c83c9a, type: 3}
+      ps4Volume: 0.7
+      ps5Volume: 0.6
+      pitch: 1
+      loop: 1
+      enable: 1
+    vibration:
+      clip: {fileID: 8300000, guid: b87e16528d5cf7d4c919ed51c7127420, type: 3}
+      switchClip: {fileID: 4900000, guid: 53b409ac88fff3f40a5ed1f0cf872b0a, type: 3}
+      motorEnvelopeClip: {fileID: 4900000, guid: 776600b9bc0fe5b48a1a1b09e40c6ff0, type: 3}
+      volume: 1
+      loop: 1
+      enable: 1
+  - eventName: OpenPack
+    speaker:
+      clip: {fileID: 0}
+      ps4Volume: 0
+      ps5Volume: 0
+      pitch: 1
+      loop: 0
+      enable: 0
+    vibration:
+      clip: {fileID: 8300000, guid: f6fcdc5a58051aa459e81e92be122f9f, type: 3}
+      switchClip: {fileID: 4900000, guid: 3c1be527402a20b4d99aa3f1b6ee60d7, type: 3}
+      motorEnvelopeClip: {fileID: 4900000, guid: fd20dde90ad745c479dbe08947e13437, type: 3}
+      volume: 1
+      loop: 0
+      enable: 1
+  - eventName: LevelUp
+    speaker:
+      clip: {fileID: 0}
+      ps4Volume: 0
+      ps5Volume: 0
+      pitch: 1
+      loop: 0
+      enable: 0
+    vibration:
+      clip: {fileID: 8300000, guid: 769c91c6f52ddbd4da157d7fde644a91, type: 3}
+      switchClip: {fileID: 4900000, guid: 05164508ce3d8814285c1f8f69a386f6, type: 3}
+      motorEnvelopeClip: {fileID: 4900000, guid: 41127a7a9120e0841826009a82a43658, type: 3}
+      volume: 1
+      loop: 0
+      enable: 1
+  - eventName: CardBundle
+    speaker:
+      clip: {fileID: 0}
+      ps4Volume: 0
+      ps5Volume: 0
+      pitch: 1
+      loop: 0
+      enable: 0
+    vibration:
+      clip: {fileID: 8300000, guid: f2d10225e56dba941b6a75fcf96d3036, type: 3}
+      switchClip: {fileID: 4900000, guid: 0915ab38f01e6044e82b951f9d919a34, type: 3}
+      motorEnvelopeClip: {fileID: 4900000, guid: a110b41f9491280438b11b230521c5a2, type: 3}
+      volume: 1
+      loop: 0
+      enable: 1

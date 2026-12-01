@@ -1,0 +1,4796 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc5c53f5d6d193879ace594918f2f846, type: 3}
+  m_Name: SO_ObjectDataList
+  m_EditorClassIdentifier:
+  m_ObjectDataList:
+  - name: Cash Counter
+    objectType: 0
+    spawnPrefab: {fileID: 114274303670636188, guid: 8393d3adcdf49044f904ed93e4f079e7, type: 2}
+    decoBonus: 0
+  - name: Trash Bin
+    objectType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 07edab38e1ee24544bdc143977d1c530, type: 2}
+    decoBonus: 0
+  - name: Personal Stash Box
+    objectType: 2
+    spawnPrefab: {fileID: 0}
+    decoBonus: 0
+  - name: Package Box Big
+    objectType: 3
+    spawnPrefab: {fileID: 114703247130969877, guid: e9bbd88530445a44a95d49321bdaaab4, type: 2}
+    decoBonus: 0
+  - name: Package Box Small
+    objectType: 4
+    spawnPrefab: {fileID: 114703247130969877, guid: 707bcfa1648d2504892bb037aea0bdbc, type: 2}
+    decoBonus: 0
+  - name: Package Box Shelf
+    objectType: 5
+    spawnPrefab: {fileID: 114784622213810434, guid: 2da5389f98b72004f998785ab0eb8b14, type: 2}
+    decoBonus: 0
+  - name: Shelf
+    objectType: 6
+    spawnPrefab: {fileID: 114032634330010259, guid: b5b2134752d2f5b4aa7086af61033060, type: 2}
+    decoBonus: 0
+  - name: Small Shelf
+    objectType: 7
+    spawnPrefab: {fileID: 114502220180702768, guid: 4d8b0ecc9f4af5f47bbd3e26bb6a5af8, type: 2}
+    decoBonus: 0
+  - name: Warehouse Shelf
+    objectType: 8
+    spawnPrefab: {fileID: 114154164252097822, guid: f324fdf415f2c414cb3cb6a7f8cdb95e, type: 2}
+    decoBonus: 0
+  - name: Card3d
+    objectType: 9
+    spawnPrefab: {fileID: 114703437598541787, guid: 4cd88cfc2fbe5a743815e8bf1391afd1, type: 2}
+    decoBonus: 0
+  - name: Card Table
+    objectType: 10
+    spawnPrefab: {fileID: 114220697728379336, guid: 67ab53961c4960d4b997ed853770a63e, type: 2}
+    decoBonus: 0.1
+  - name: Play Table
+    objectType: 11
+    spawnPrefab: {fileID: 114208575754630950, guid: a50a606c9aa2f0d468247990feeaf864, type: 2}
+    decoBonus: 0
+  - name: Small Metal Shelf
+    objectType: 12
+    spawnPrefab: {fileID: 114096947965704001, guid: 1f7ead386929ad346bbf1cee084e3c78, type: 2}
+    decoBonus: 0
+  - name: Personal Shelf A
+    objectType: 13
+    spawnPrefab: {fileID: 114780328708868907, guid: 4a9b3deed89b2a14abac57ad226277a7, type: 2}
+    decoBonus: 0
+  - name: Personal Shelf B
+    objectType: 14
+    spawnPrefab: {fileID: 114395231745846958, guid: 81e7fc583e186fb4fb26334f00393fcc, type: 2}
+    decoBonus: 0
+  - name: Personal Shelf C
+    objectType: 15
+    spawnPrefab: {fileID: 114762886975984406, guid: cc7d156fac22d0548b21d07119808d83, type: 2}
+    decoBonus: 0
+  - name: CabinetA
+    objectType: 20
+    spawnPrefab: {fileID: 114660454898600107, guid: 85d14a5b86c3d594c885803e96ebcbf2, type: 2}
+    decoBonus: 0
+  - name: LongShelf
+    objectType: 21
+    spawnPrefab: {fileID: 114218391540837044, guid: a017d863c66ca5f4b8ab2699e54697c8, type: 2}
+    decoBonus: 0
+  - name: Small Warehouse Shelf
+    objectType: 27
+    spawnPrefab: {fileID: 114280908438585384, guid: 74a3310906a18844e96fd64963b66eb4, type: 2}
+    decoBonus: 0
+  - name: Vintage Card Table
+    objectType: 23
+    spawnPrefab: {fileID: 114995682140751655, guid: 96b34e595be00d04ca94e61567df67a1, type: 2}
+    decoBonus: 0.15
+  - name: Display Card Table A
+    objectType: 24
+    spawnPrefab: {fileID: 114220697728379336, guid: 70bc07a4ff6811f418c85e2c5e47ca4a, type: 2}
+    decoBonus: 0.25
+  - name: Display Card Shelf A
+    objectType: 25
+    spawnPrefab: {fileID: 114386943702330414, guid: c9ff686b6ac26c848afbf8c7bfe32411, type: 2}
+    decoBonus: 0.25
+  - name: Display Card Shelf B
+    objectType: 26
+    spawnPrefab: {fileID: 114041608817324026, guid: 27700aaa44a25f3438ffad5718b0c80a, type: 2}
+    decoBonus: 0.25
+  - name: Workbench
+    objectType: 30
+    spawnPrefab: {fileID: 114492842699383957, guid: 6167ed0ddf27f85488b27bd7fc5b34c2, type: 2}
+    decoBonus: 0
+  - name: Auto Cleanser1
+    objectType: 31
+    spawnPrefab: {fileID: 114056905764334025, guid: 01c1c22857af6b349b13e89fb79234b4, type: 2}
+    decoBonus: 0
+  - name: Auto Cleanser2
+    objectType: 32
+    spawnPrefab: {fileID: 114887312969816373, guid: dde016d41c9d9a84d84141be8a955fa9, type: 2}
+    decoBonus: 0
+  - name: Auto Cleanser3
+    objectType: 33
+    spawnPrefab: {fileID: 114156371104904051, guid: f163f7b4805f8004a8618ce9a68b85cb, type: 2}
+    decoBonus: 0
+  - name: Auto Pack Opener 1
+    objectType: 34
+    spawnPrefab: {fileID: 114274303670636188, guid: 9f1630ad11f06124196bb1cd84f5adbe, type: 2}
+    decoBonus: 0
+  - name: Auto Pack Opener 2
+    objectType: 35
+    spawnPrefab: {fileID: 114274303670636188, guid: df238bc7bda7a794a9607a0758bbc784, type: 2}
+    decoBonus: 0
+  - name: Auto Pack Opener 3
+    objectType: 36
+    spawnPrefab: {fileID: 114274303670636188, guid: 666d665a5fedb0142a3ab99628563ff0, type: 2}
+    decoBonus: 0
+  - name: Play Table Black
+    objectType: 38
+    spawnPrefab: {fileID: 114208575754630950, guid: 1e76156903455194fa86625e653e15e7, type: 2}
+    decoBonus: 0.2
+  - name: Play Table White
+    objectType: 39
+    spawnPrefab: {fileID: 114208575754630950, guid: 66c89954a66ea5048badd6973eaa840a, type: 2}
+    decoBonus: 0.2
+  - name: Wall Display Case 1
+    objectType: 40
+    spawnPrefab: {fileID: 114386943702330414, guid: f53424e88bf96ff499b5e628ea637df7, type: 2}
+    decoBonus: 0.25
+  - name: Wall Display Case Small
+    objectType: 41
+    spawnPrefab: {fileID: 114572839542275309, guid: 4cf26650b788cc7429d92f5924c6b2b9, type: 2}
+    decoBonus: 0.25
+  - name: Wall Display Case Big
+    objectType: 42
+    spawnPrefab: {fileID: 114558735364151451, guid: 3bc4311eaa56eb24d98f8c449caa023a, type: 2}
+    decoBonus: 0.25
+  - name: Wall Display Case Big White
+    objectType: 43
+    spawnPrefab: {fileID: 114558735364151451, guid: b8470b38940d2a449a40aa46bb1b6493, type: 2}
+    decoBonus: 0.25
+  - name: CardDisplayElectronic
+    objectType: 44
+    spawnPrefab: {fileID: 114918264173551851, guid: febca145cae8d6749ba7f44f877c2043, type: 2}
+    decoBonus: 0.35
+  - name: CardDisplayElectronicBig
+    objectType: 45
+    spawnPrefab: {fileID: 114918264173551851, guid: 8dda489a432ae5641a2ba538a71444bc, type: 2}
+    decoBonus: 0.5
+  - name: CardDisplayElectronicSmall
+    objectType: 46
+    spawnPrefab: {fileID: 114918264173551851, guid: 97bb621272b89234ba0ecf4ea7818567, type: 2}
+    decoBonus: 0.2
+  - name: Wall Display Case 3X2
+    objectType: 47
+    spawnPrefab: {fileID: 114704330047573733, guid: d42c2f577091bee49866fcc3741cb514, type: 2}
+    decoBonus: 0.25
+  - name: Shelf 2X2
+    objectType: 48
+    spawnPrefab: {fileID: 114313944473557557, guid: 13738fa6c3bf7414fa65f5a068a7ada0, type: 2}
+    decoBonus: 0
+  - name: Bulk Donation Box
+    objectType: 49
+    spawnPrefab: {fileID: 114977247909169898, guid: b35bf4f9e6d257b4a95f4e98a7ce5ad1, type: 2}
+    decoBonus: 0
+  - name: Card Storage Shelf
+    objectType: 50
+    spawnPrefab: {fileID: 114652820779262545, guid: 1a1836e4fa0bd934abbb9e2e79764310, type: 2}
+    decoBonus: 0
+  - name: Corner Shelf
+    objectType: 51
+    spawnPrefab: {fileID: 114744957017332090, guid: 5b7a37c950ab8ea4aabca1e669ea1ff2, type: 2}
+    decoBonus: 0
+  - name: Box Shelf
+    objectType: 52
+    spawnPrefab: {fileID: 114571370476923618, guid: 620d23fae6dafd04587c5ff621ab0a36, type: 2}
+    decoBonus: 0
+  - name: Tetramon Shelf
+    objectType: 53
+    spawnPrefab: {fileID: 114376423261191172, guid: 674351ead172f884897645b5bf56bb7c, type: 2}
+    decoBonus: 1
+  - name: Empty Box Storage
+    objectType: 54
+    spawnPrefab: {fileID: 114594813517421274, guid: e9028dda02133a84a82502ab14b2970e, type: 2}
+    decoBonus: 0
+  - name: Tournament Prize Shelf
+    objectType: 55
+    spawnPrefab: {fileID: 114795116422358447, guid: dcbab8cc3042ec24ebac865ea137da7d, type: 2}
+    decoBonus: 0
+  - name: Play Table Blue
+    objectType: 56
+    spawnPrefab: {fileID: 114208575754630950, guid: 2967cdf52e880814dba3138e2a4ed469, type: 2}
+    decoBonus: 0
+  - name: Card Table Blue
+    objectType: 57
+    spawnPrefab: {fileID: 114220697728379336, guid: 23bc19835932cc74ebd9b3fd180bcfa7, type: 2}
+    decoBonus: 0
+  - name: Pack Opener Blue
+    objectType: 58
+    spawnPrefab: {fileID: 114274303670636188, guid: 656a2340d155c734a83206b3d7d7ab73, type: 2}
+    decoBonus: 0
+  - name: Play Table Green
+    objectType: 59
+    spawnPrefab: {fileID: 114208575754630950, guid: ae278b361c5bc164c9e0558a145a3444, type: 2}
+    decoBonus: 0
+  - name: Card Table Green
+    objectType: 60
+    spawnPrefab: {fileID: 114220697728379336, guid: 57148f83738c31949942ba5a9ef78be3, type: 2}
+    decoBonus: 0
+  - name: Pack Opener Green
+    objectType: 61
+    spawnPrefab: {fileID: 114274303670636188, guid: 177c4bf7ec24da94b8d07dd218c8a86d, type: 2}
+    decoBonus: 0
+  - name: Infinite Scent Machine
+    objectType: 62
+    spawnPrefab: {fileID: 114056905764334025, guid: ccb34078c578e3e4f98ad2917e6c9574, type: 2}
+    decoBonus: 0
+  m_FurniturePurchaseDataList:
+  - name: Small Cabinet
+    description: Put items on shelf to sell them to your customers. Store up to 3 types of item. Each compartment has volume of 48.
+    levelRequirement: 2
+    price: 150
+    objectType: 20
+    icon: {fileID: 21300000, guid: 0bfc08ff73121d540a0f6fc831f0665e, type: 2}
+  - name: Small Metal Rack
+    description: Put items on shelf to sell them to your customers. Store up to 5 types of item. Each compartment has volume of 32.
+    levelRequirement: 2
+    price: 200
+    objectType: 12
+    icon: {fileID: 21300000, guid: 09e2e077cd7f1f74d9a95194d811c6ea, type: 2}
+  - name: Play Table
+    description: Customers can play card game here, good way to earn extra income. Comes with 2 chairs.
+    levelRequirement: 2
+    price: 200
+    objectType: 11
+    icon: {fileID: 21300000, guid: 384af004ff334494a8a36f9c10bf9926, type: 2}
+  - name: Play Table Blue
+    description: Customers can play card game here, good way to earn extra income. Comes with 2 chairs.
+    levelRequirement: 2
+    price: 200
+    objectType: 56
+    icon: {fileID: 21300000, guid: 31ad220fae980a54e84a467345bea50a, type: 2}
+  - name: Play Table Green
+    description: Customers can play card game here, good way to earn extra income. Comes with 2 chairs.
+    levelRequirement: 2
+    price: 200
+    objectType: 59
+    icon: {fileID: 21300000, guid: 23127c614af2ee64eb314cf554437e4d, type: 2}
+  - name: 2X2 Cabinet
+    description: Put items on shelf to sell them to your customers. Store up to 4 types of item. Each compartment has volume of 48.
+    levelRequirement: 3
+    price: 300
+    objectType: 48
+    icon: {fileID: 21300000, guid: 44fa8bec53e574049b38b8ad555516ed, type: 2}
+  - name: Card Table
+    description: Put your card collection on this table to sell it to customers. This table has 10 card slots.
+    levelRequirement: 3
+    price: 400
+    objectType: 10
+    icon: {fileID: 21300000, guid: 4ae56fc36441e29448c0f93dab7873d1, type: 2}
+  - name: Card Table Blue
+    description: Put your card collection on this table to sell it to customers. This table has 10 card slots.
+    levelRequirement: 3
+    price: 400
+    objectType: 57
+    icon: {fileID: 21300000, guid: f9c6d589f2b2a7b45b2b5ae7c5893f4e, type: 2}
+  - name: Card Table Green
+    description: Put your card collection on this table to sell it to customers. This table has 10 card slots.
+    levelRequirement: 3
+    price: 400
+    objectType: 60
+    icon: {fileID: 21300000, guid: daaa63b5402c42545bf5d5ae2d116fc0, type: 2}
+  - name: Single Sided Shelf
+    description: Put items on shelf to sell them to your customers. Store up to 6 types of item. Each compartment has volume of 32.
+    levelRequirement: 4
+    price: 450
+    objectType: 7
+    icon: {fileID: 21300000, guid: 0cbb4501e54da6046a00203ad5ed1fe6, type: 2}
+  - name: Small Warehouse Shelf
+    description: Put packaging box on shelf to store your stocks. Store up to 4 types of item. Each compartment has volume of 64.
+    levelRequirement: 5
+    price: 500
+    objectType: 27
+    icon: {fileID: 21300000, guid: 198389ddc4ee0d34cba05132975b9ee8, type: 2}
+  - name: Auto Scent M100
+    description: Automatically sprays when bad odour is detected. Holds up to 2 Cleanser.
+    levelRequirement: 5
+    price: 500
+    objectType: 31
+    icon: {fileID: 21300000, guid: 13597d5a776a889418981a320c3768f3, type: 2}
+  - name: Infinite Scent Machine
+    description: Automatically clears bad odour in the nearby area. Never needs refilling.
+    levelRequirement: 5
+    price: 5000
+    objectType: 62
+    icon: {fileID: 21300000, guid: 512825eb94a5a034184ff6e11203e36f, type: 2}
+  - name: Small Personal Shelf
+    description: Shelf to store your personal items. Store up to 3 types of item. Each compartment has volume of 48.
+    levelRequirement: 5
+    price: 150
+    objectType: 13
+    icon: {fileID: 21300000, guid: e91d192f632de3b42883c198cc89c521, type: 2}
+  - name: Workbench
+    description: Bundle up your jank cards here, you can sell them as bulk on the shelf.
+    levelRequirement: 7
+    price: 1000
+    objectType: 30
+    icon: {fileID: 21300000, guid: 5c6814e901179be48a1f0e71c22e3af9, type: 2}
+  - name: Empty Box Storage
+    description: Store or take empty packaging box here. Holds up to 200 empty packaging boxes.
+    levelRequirement: 9
+    price: 750
+    objectType: 54
+    icon: {fileID: 21300000, guid: 20d731b808c39c442937a3451b154eb2, type: 3}
+  - name: Trash Bin
+    description: Throw anything in here to dispose of it.
+    levelRequirement: 10
+    price: 500
+    objectType: 1
+    icon: {fileID: 21300000, guid: a951818ab8f4a4b4eba07fc367ed9fac, type: 2}
+  - name: Small Card Display
+    description: Put your card collection on this shelf for display. This shelf has 8 card slots.
+    levelRequirement: 10
+    price: 400
+    objectType: 25
+    icon: {fileID: 21300000, guid: 7d1cb8265f4c4da45890c1879b83b444, type: 2}
+  - name: Double Sided Shelf
+    description: Put items on shelf to sell them to your customers. Store up to 16 types of item. Each compartment has volume of 32.
+    levelRequirement: 11
+    price: 1000
+    objectType: 6
+    icon: {fileID: 21300000, guid: 229cd474b10c1ac41b31ce90fef5b241, type: 2}
+  - name: Wall Display Case
+    description: Put your card collection on this shelf for display. This shelf has 4 card slots.
+    levelRequirement: 12
+    price: 500
+    objectType: 41
+    icon: {fileID: 21300000, guid: b4667c081b37cf545bd94e5f21b2c33b, type: 2}
+  - name: Big Warehouse Shelf
+    description: Put packaging box on shelf to store your stocks. Store up to 8 types of item. Each compartment has volume of 64.
+    levelRequirement: 13
+    price: 1000
+    objectType: 8
+    icon: {fileID: 21300000, guid: b45da15b3135b3244b4e9a8250d161b7, type: 2}
+  - name: Card Projector S
+    description: Putting a card in the device will magnify it on the digital screen.
+    levelRequirement: 15
+    price: 1000
+    objectType: 46
+    icon: {fileID: 21300000, guid: aa65d425dedec2842bcba26173642360, type: 2}
+  - name: Checkout Counter
+    description: Customers go here to pay for the items they want to buy, comes with cash register and credit card machine.
+    levelRequirement: 15
+    price: 1500
+    objectType: 0
+    icon: {fileID: 21300000, guid: 3b190a83ad7669a479b19a07436b1c3b, type: 2}
+  - name: Pack Machine S
+    description: Automatically opens card packs. Holds up to 32 packs at a time.
+    levelRequirement: 16
+    price: 3000
+    objectType: 34
+    icon: {fileID: 21300000, guid: 9c118cdfd2b16084e97ff8435170080b, type: 2}
+  - name: Auto Scent G500
+    description: Automatically sprays when bad odour is detected. Holds up to 4 Cleanser.
+    levelRequirement: 17
+    price: 1500
+    objectType: 32
+    icon: {fileID: 21300000, guid: c7fcbb99643504b4b84ecfe4b876c16b, type: 2}
+  - name: Bulk Donation Box
+    description: Put up to 10000 cards for customers to take for free and make them happy!
+    levelRequirement: 18
+    price: 1200
+    objectType: 49
+    icon: {fileID: 21300000, guid: 6637f4904e653a04c97529b8116f7a9f, type: 3}
+  - name: Card Storage Shelf
+    description: Put up to 10000 cards for workers to take and display them for sale.
+    levelRequirement: 20
+    price: 2000
+    objectType: 50
+    icon: {fileID: 21300000, guid: 2926f8f16ad084e4b882839d6cfd7162, type: 3}
+  - name: Card Display Table
+    description: Put your card collection on this table for display. This table has 10 card slots.
+    levelRequirement: 20
+    price: 1000
+    objectType: 24
+    icon: {fileID: 21300000, guid: 61f58acbe1d345848ae50e679e798f20, type: 2}
+  - name: Big Personal Shelf
+    description: Shelf to store your personal items. Store up to 8 types of item. Each compartment has volume of 48.
+    levelRequirement: 23
+    price: 1000
+    objectType: 14
+    icon: {fileID: 21300000, guid: b2a0af97b3b69bf4292d013e7a55a052, type: 2}
+  - name: Vintage Card Table
+    description: Put your card collection on this table to sell it to customers. This table has 12 card slots.
+    levelRequirement: 25
+    price: 2000
+    objectType: 23
+    icon: {fileID: 21300000, guid: c27036576fa25774d975c7b7185714f0, type: 2}
+  - name: Tournament Prize Shelf
+    description: Store the tournament's prize here. Store up to 8 cards and 8 types of item. Each compartment has volume of 32.
+    levelRequirement: 25
+    price: 5000
+    objectType: 55
+    icon: {fileID: 21300000, guid: a4dcb4d34885fef489bb289d4484e3a7, type: 3}
+  - name: Wall Display Case
+    description: Put your card collection on this shelf for display. This shelf has 6 card slots.
+    levelRequirement: 28
+    price: 700
+    objectType: 47
+    icon: {fileID: 21300000, guid: feeeabe2dacb95847b34734f36013cab, type: 2}
+  - name: Wall Display Case
+    description: Put your card collection on this shelf for display. This shelf has 8 card slots.
+    levelRequirement: 28
+    price: 1000
+    objectType: 40
+    icon: {fileID: 21300000, guid: 7665781e318ba074da39333ce6fa4c55, type: 2}
+  - name: Wide Shelf
+    description: Put items on shelf to sell them to your customers. Store up to 12 types of item. Each compartment has volume of 64.
+    levelRequirement: 30
+    price: 3000
+    objectType: 21
+    icon: {fileID: 21300000, guid: ae79fc9e67037c049aa453b3cbcc7c42, type: 2}
+  - name: Card Projector M
+    description: Putting a card in the device will magnify it on the digital screen.
+    levelRequirement: 30
+    price: 3000
+    objectType: 44
+    icon: {fileID: 21300000, guid: 849a79132bd05b74bb54a2a68e6ed0b0, type: 2}
+  - name: Pack Machine M
+    description: Automatically opens card packs. Holds up to 64 packs at a time.
+    levelRequirement: 32
+    price: 8000
+    objectType: 35
+    icon: {fileID: 21300000, guid: 4b0982ffff80fb9489c32f9e469a1150, type: 2}
+  - name: Pack Machine M Blue
+    description: Automatically opens card packs. Holds up to 64 packs at a time.
+    levelRequirement: 32
+    price: 8000
+    objectType: 58
+    icon: {fileID: 21300000, guid: 582e4b3f8216e6d4487d5e438d145502, type: 2}
+  - name: Pack Machine M Green
+    description: Automatically opens card packs. Holds up to 64 packs at a time.
+    levelRequirement: 32
+    price: 8000
+    objectType: 61
+    icon: {fileID: 21300000, guid: 678acf66b4d806e4c99ccfdc2b82c788, type: 2}
+  - name: Huge Personal Shelf
+    description: Shelf to store your personal items. Store up to 10 types of item. Each compartment has volume of 48.
+    levelRequirement: 35
+    price: 2500
+    objectType: 15
+    icon: {fileID: 21300000, guid: 6b4b55aef03907e478ff07432b7d6672, type: 2}
+  - name: Auto Scent T1000
+    description: Automatically sprays when bad odour is detected. Holds up to 7 Cleanser.
+    levelRequirement: 40
+    price: 4000
+    objectType: 33
+    icon: {fileID: 21300000, guid: 53b31e1e2735ea94f8f2916006f09c20, type: 2}
+  - name: Play Table
+    description: Customers can play card game here, good way to earn extra income. Comes with 2 chairs.
+    levelRequirement: 45
+    price: 2500
+    objectType: 38
+    icon: {fileID: 21300000, guid: a4991679e1b09bb4a9fcbdfbbeb9b470, type: 2}
+  - name: Play Table
+    description: Customers can play card game here, good way to earn extra income. Comes with 2 chairs.
+    levelRequirement: 45
+    price: 2500
+    objectType: 39
+    icon: {fileID: 21300000, guid: 7fc3f988785a0434ab2c0844bdc8d18d, type: 2}
+  - name: Big Card Display
+    description: Put your card collection on this shelf for display. This shelf has 20 card slots.
+    levelRequirement: 50
+    price: 5000
+    objectType: 26
+    icon: {fileID: 21300000, guid: 531849a606fd57f4f90c879040a993da, type: 2}
+  - name: Wall Display Case
+    description: Put your card collection on this shelf for display. This shelf has 36 card slots.
+    levelRequirement: 52
+    price: 5000
+    objectType: 42
+    icon: {fileID: 21300000, guid: 0fe22770fb795fd4e80f345a37623b5b, type: 2}
+  - name: Wall Display Case
+    description: Put your card collection on this shelf for display. This shelf has 36 card slots.
+    levelRequirement: 52
+    price: 5000
+    objectType: 43
+    icon: {fileID: 21300000, guid: 3b476e6a06213c548bab6df5df513faf, type: 2}
+  - name: Pack Machine L
+    description: Automatically opens card packs. Holds up to 128 packs at a time.
+    levelRequirement: 55
+    price: 20000
+    objectType: 36
+    icon: {fileID: 21300000, guid: 1ca8602881f1aec4faf98b725f547ced, type: 2}
+  - name: Card Projector L
+    description: Putting a card in the device will magnify it on the digital screen.
+    levelRequirement: 60
+    price: 8000
+    objectType: 45
+    icon: {fileID: 21300000, guid: 77b0ff4f7890a1a4bb00a1b3426bbdf9, type: 2}
+  - name: Corner Shelf
+    description: Put items on shelf to sell them to your customers. Store up to 8 types of item. Each compartment has volume of 96 or 144.
+    levelRequirement: 65
+    price: 5000
+    objectType: 51
+    icon: {fileID: 21300000, guid: ed3cfdef5e8371045aa885255d6f7ca4, type: 3}
+  - name: Box Shelf
+    description: Put items on shelf to sell them to your customers. Store up to 4 types of item. Each compartment has volume of 144.
+    levelRequirement: 65
+    price: 4000
+    objectType: 52
+    icon: {fileID: 21300000, guid: 1c8bf8f0be27fa14bbaebabba130e91d, type: 3}
+  - name: Tetramon Shelf
+    description: Put items on shelf to sell them to your customers. Store up to 24 types of item. Each compartment has volume of 20.
+    levelRequirement: 95
+    price: 15000
+    objectType: 53
+    icon: {fileID: 21300000, guid: 3da02b85e3c349c4bbab83edc274c0a2, type: 3}
+  m_DecoDataList:
+  - name: None
+    decoType: 0
+    spawnPrefab: {fileID: 0}
+  - name: Poster 1
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 5235776af0d2b2d45bd72b81cd108bbb, type: 2}
+  - name: Poster 2
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 26e0c9e381b59b344a54374fb5435acc, type: 2}
+  - name: Poster 3
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: f26039751b7a4b34892aa042c59adf69, type: 2}
+  - name: Poster 4
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 778717945335fe14383d9abb7a4e907e, type: 2}
+  - name: Poster 5
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: ecee626e69239c84381de55356ad10f2, type: 2}
+  - name: Poster 6
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 3dbff9146e8a07544a59023e2269bea7, type: 2}
+  - name: Poster 7
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: edcd5c1a9c06d9f4ca762b24bfd39110, type: 2}
+  - name: Poster 8
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 3106c64b055f284409943eed25f73a69, type: 2}
+  - name: Poster 9
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 11d09954899e6dc469b27b6e8a98906b, type: 2}
+  - name: Poster 10
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: b51eadf71257e4b4691c64157b2e075e, type: 2}
+  - name: Poster 11
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 4ab9ea28b2701ca4a9d6997313cffe55, type: 2}
+  - name: Poster 12
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: b5d488279b6345d4fb6e46c388be0c5a, type: 2}
+  - name: Poster 13
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 4e09d2f61c051c54d918fe415e4da7b9, type: 2}
+  - name: Poster 14
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: ef69e87b33fa34043ace54123b65b9fc, type: 2}
+  - name: Poster 15
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 73afc1c2868446b4b974869faac8d5d0, type: 2}
+  - name: Poster 16
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 0b5602d441a45574b97c120431de76dd, type: 2}
+  - name: Poster 17
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: dad9e7ec68114e0439e7f1874ef50855, type: 2}
+  - name: Poster 18
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 1d40f08b0be3e694bb3a58f63f858cb4, type: 2}
+  - name: Poster 19
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 14710600df9301c4fbceb0c463d46a98, type: 2}
+  - name: Poster 20
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 351697a074414a44dad2ce107c274a19, type: 2}
+  - name: Poster 21
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 950ea3fe2ea046b48983d3495f6f1e64, type: 2}
+  - name: Poster 22
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: fcd93399bd68d824cadfc7802a93b14b, type: 2}
+  - name: Poster 23
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 828915dc70d90e84abe12a0419f0aec6, type: 2}
+  - name: Poster 24
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: bdf3bca705253d64ba53f55ade9d45e3, type: 2}
+  - name: Poster 25
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 43771c6996685ba4b933815baefaeb75, type: 2}
+  - name: Poster 26
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 02ccd51a257499641b94c184458b8dde, type: 2}
+  - name: Poster 27
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 7a8703160a7923445b7a3c633f62538c, type: 2}
+  - name: Poster 28
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: e99f327a5a2c5a64bb85214d79d67cb2, type: 2}
+  - name: Poster 29
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 7b29d0de2e014124a9fda60e2bf7d119, type: 2}
+  - name: Poster 30
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 38b49b554fcac3c4d8ffb98bee9e54f5, type: 2}
+  - name: Poster 31
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: ce2315672b39925478bc9372458e915f, type: 2}
+  - name: Poster 32
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 6c87867bee18e3846b689097004c0d3d, type: 2}
+  - name: Poster 33
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: fea6012440514394f9cabd06842f1030, type: 2}
+  - name: Poster 34
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: d5162d51f20bf524580377ca2d43173d, type: 2}
+  - name: Poster 35
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 65d7383d73c7eb74a9cac106e2ce261e, type: 2}
+  - name: Poster 36
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 7e51a0f1d89795643a4192891be5397d, type: 2}
+  - name: Poster 37
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: d45081b6c28149e45be1c67862401167, type: 2}
+  - name: Poster 38
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 590fe643be9f0294f801714e8067c304, type: 2}
+  - name: Poster 39
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: aea3209b0e09ee04abb272b5dabd0359, type: 2}
+  - name: Poster 40
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: a95806fe18dc00e46874d2d7b0e0664e, type: 2}
+  - name: Poster 41
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 99aa16b2d7791774da7a49c9f3ac43ed, type: 2}
+  - name: Poster 42
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 759adbeecb20f7742a8ef998c3afac45, type: 2}
+  - name: Poster 43
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 7c91bf54e6cc078438641de3c7cbbe2d, type: 2}
+  - name: Poster 44
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 83d943bbd7195df44977092c0552a3d0, type: 2}
+  - name: Poster 45
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: c93937a252cb68541ab5d0b7a34fcf95, type: 2}
+  - name: Poster 46
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: ad3a7a642217dd94e94eae4cbc8416b1, type: 2}
+  - name: Poster 47
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 4d1b590ca03d44340a760ac76832a4e4, type: 2}
+  - name: Poster 48
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 41ee8a9c9880b0049a9190196a50052f, type: 2}
+  - name: Poster 49
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: c26adea1f269af44284a76bad10fa996, type: 2}
+  - name: Poster 50
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: d4308e11a2965324d83c046d66309758, type: 2}
+  - name: Poster 51
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: bfe8cd3398f9cc341b35d4cade0b610a, type: 2}
+  - name: Poster 52
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 8517f0c94c160ae46be11a518d78117b, type: 2}
+  - name: Poster 53
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: c4c17775dac532543b2152b9d2bfce59, type: 2}
+  - name: Poster 54
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: d23e557048715d840baadf11058855e8, type: 2}
+  - name: Poster 55
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 35e757ff12d65564b825971201cc3ddb, type: 2}
+  - name: Poster 56
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: d82a094b07910a94bb6704f9379347e4, type: 2}
+  - name: Poster 57
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 7409400f5fa651c4ea088d55e9015669, type: 2}
+  - name: Poster 58
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: da09ae9683c93b44f953ddffa4c3a3dd, type: 2}
+  - name: Poster 59
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 946f40dc5d58a144eaaa820dbaa0a138, type: 2}
+  - name: Poster 60
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 5304a8581ba930f4f818c1a33a37ea1c, type: 2}
+  - name: Poster 61
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: ed324a44d9d59394ab498e8a5e7bf6dd, type: 2}
+  - name: Poster 62
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: adb072cd7cb035b42876a0ca18532990, type: 2}
+  - name: Poster 63
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: e7ea8a2f6004ede41818e00744450457, type: 2}
+  - name: Poster 64
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 0b5ae237a36182347a9ca35344e42940, type: 2}
+  - name: Poster 65
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: ea0fd269d8bfeef409244d293a678a52, type: 2}
+  - name: Poster 66
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 0675eca7ff5e44c4f96e2145f8ece017, type: 2}
+  - name: Poster 67
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 4d7135fab9b649a4da4f3a5aeefbc86d, type: 2}
+  - name: Poster 68
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: f23c836c941fab84eaa6d50f270b8e59, type: 2}
+  - name: Poster 69
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: a6270ebafc8da2c47b5708ca162057cc, type: 2}
+  - name: Poster 70
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 46e1534bf0578814bad6d0e86e492a30, type: 2}
+  - name: Poster 71
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 42bbf36b867270547a90e758575ffc48, type: 2}
+  - name: Poster 72
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: f36ce2ee4ece45f45b07cc022aa48d0e, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114336590748365959, guid: e6dff277ed049864c88c0ded2366a092, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: b9f1bc766c5cdf748bc49825535229ed, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: 4918fe7ef08b57d469fe3933f4d060e3, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: dc073ac5815d8174eadc3454d9f41ea9, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114705390221481576, guid: 7f50338b17951a444bc41be80039e869, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: b9dd96fc86dde30418785c9617eef598, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: 961596ff28b2efd4bbcc30b3e64c7cd9, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114336590748365959, guid: 7c6a7f4222cd6e64b80324ac290960c8, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114336590748365959, guid: 5387034b9ae01bd43bed4a37845fe7a0, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114705390221481576, guid: fa55cb1128f99e241b17d97810f45183, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114336590748365959, guid: 5742b923755bb814089da4d4bd7a3f95, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114705390221481576, guid: bbe2248f8a0b6ef4cb8aac301e82c4ec, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114336590748365959, guid: 8d56992edabdc7446b40ae9b8971d19b, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: 80b07e76c1d4f2743b6b8e073b791023, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: 9c341407afd0f5d4c89181f78d03a027, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: cec17e934ea9f4844a00a7433a35d062, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114705390221481576, guid: 8fc6e49b35107c14992f261995165039, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: f535d760f44c2c44bb2933d96f9b0604, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114705390221481576, guid: 4355c97b84113b748b6443689eca519b, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: da6f9e8db1a831746bebddba1ac3a23a, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: 0a50950ca687b4c4295e0b8f3095ce06, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: 0f8d406f8e48458498bfb8add080b078, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: 35a0e7bf710bc884eae2a4454788f9c6, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114336590748365959, guid: d680f93cead768a449c6b573d2e56232, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114705390221481576, guid: 30947048a3c34fc4aa1f89fe68f798f0, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114705390221481576, guid: 635cdd7448a0c654e9049f4d4b8af5b0, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: 425c06e1c8ea06b4c98d403dc7f28958, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: 87bd2d52c0c61234c8ae8478520b27a5, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: 89f8157a37866ab44b9857b62ec91d02, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: 06c53bdf41b4c4141ad6a26cd2850a39, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: e51485c3c3650474e8b0849dab352049, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114705390221481576, guid: 11707805edc61774b977c22c18db34fa, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114705390221481576, guid: b9f714c5cbd004047b38f64d16fe7543, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: 87fa9d380cb04ac4b9f77d5eadca7290, type: 2}
+  - name: Statue
+    decoType: 2
+    spawnPrefab: {fileID: 114977153420339851, guid: 588684e444f0e694c827b98d5ff6fb0f, type: 2}
+  - name: ArrowSign
+    decoType: 3
+    spawnPrefab: {fileID: 114705390221481576, guid: 1d5da8e0f3b073341bc5564f3b07acf4, type: 2}
+  - name: ArrowSign
+    decoType: 3
+    spawnPrefab: {fileID: 114705390221481576, guid: c1cd8a93c3786ca4980750fc7694d003, type: 2}
+  - name: ArrowSign
+    decoType: 3
+    spawnPrefab: {fileID: 114705390221481576, guid: 75f56086624b7bd43a5aacad73c02f08, type: 2}
+  - name: ArrowSign
+    decoType: 3
+    spawnPrefab: {fileID: 114705390221481576, guid: dffbaf1cd5718fc4c9951012105286d7, type: 2}
+  - name: ArrowSign
+    decoType: 3
+    spawnPrefab: {fileID: 114705390221481576, guid: 9a6a3e5171859944b971b4b667bfd109, type: 2}
+  - name: ArrowSign
+    decoType: 3
+    spawnPrefab: {fileID: 114705390221481576, guid: 30f3e26988ced9849ad0f3625bf154f8, type: 2}
+  - name: ArrowSign
+    decoType: 3
+    spawnPrefab: {fileID: 114705390221481576, guid: 4bc4f0a099fbc914aaf4b526c73ce81b, type: 2}
+  - name: ArrowSign
+    decoType: 3
+    spawnPrefab: {fileID: 114705390221481576, guid: 9aa2e1bd77393014faa7a0481633ce89, type: 2}
+  - name: ArrowSign
+    decoType: 3
+    spawnPrefab: {fileID: 114705390221481576, guid: 971a3c5376b82e440b770f1b9b57bf8a, type: 2}
+  - name: ArrowSign
+    decoType: 3
+    spawnPrefab: {fileID: 114705390221481576, guid: 16bfe808ad4046945b360733e152f4cf, type: 2}
+  - name: ArrowSign
+    decoType: 3
+    spawnPrefab: {fileID: 114705390221481576, guid: 37467c3a7301aa14ba21c21f86446c15, type: 2}
+  - name: ArrowSign
+    decoType: 3
+    spawnPrefab: {fileID: 114705390221481576, guid: 33fe538794e743845bab6261a3108fb7, type: 2}
+  - name: ArrowSign
+    decoType: 3
+    spawnPrefab: {fileID: 114705390221481576, guid: 5c1d7a7fab11ab94fb9e23870e9029e3, type: 2}
+  - name: Plant
+    decoType: 4
+    spawnPrefab: {fileID: 114977153420339851, guid: 9979d32dd3bab3644b53f54313b7d8bd, type: 2}
+  - name: Plant
+    decoType: 4
+    spawnPrefab: {fileID: 114977153420339851, guid: be050f0d371268d4aa681d3d9a7167f0, type: 2}
+  - name: Plant
+    decoType: 4
+    spawnPrefab: {fileID: 114336590748365959, guid: 1a946d301ccb80b41b7cd38808b7ad40, type: 2}
+  - name: Plant
+    decoType: 4
+    spawnPrefab: {fileID: 114977153420339851, guid: 77a71716801ad824abcd87d09dededbe, type: 2}
+  - name: Plant
+    decoType: 4
+    spawnPrefab: {fileID: 114977153420339851, guid: e953c655adce71f40b5f57abcb1f97d5, type: 2}
+  - name: Plant
+    decoType: 4
+    spawnPrefab: {fileID: 114977153420339851, guid: a82888c086998d44caf581fbf2fbba5e, type: 2}
+  - name: Plant
+    decoType: 4
+    spawnPrefab: {fileID: 114977153420339851, guid: 55883218abcc9aa46922c717c8f08f6b, type: 2}
+  - name: Plant
+    decoType: 4
+    spawnPrefab: {fileID: 114977153420339851, guid: 2f51ace976c8a6a40ab3a0a39be957af, type: 2}
+  - name: Fan Art 1
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 3deaa35b7717d7e4d8bcab84c1d4082c, type: 2}
+  - name: Fan Art 2
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 2d0721b6cabb22e4283f4cf21222f6c1, type: 2}
+  - name: Fan Art 3
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 824c4d11b4fde344291f7566123798f5, type: 2}
+  - name: Fan Art 4
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: a1d8ccf708791bc4aab7ec25e141feea, type: 2}
+  - name: Fan Art 5
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: ebf1a24c696c7f24e887f7b1a0fb0605, type: 2}
+  - name: Fan Art 6
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: c66d838fba8b4144aa7833d35e6b69c9, type: 2}
+  - name: Fan Art 7
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 8bf296e3dae2baa4ca2c147743ef4e11, type: 2}
+  - name: Fan Art 8
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 3b17ecec2dba60741a88ae009d1ca3dc, type: 2}
+  - name: Fan Art 9
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 8b8dc39b1b41e364a8ae84df63ccb5af, type: 2}
+  - name: Fan Art 10
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 04e3a03c71e02ba4192ceca980272fb1, type: 2}
+  - name: Fan Art 11
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 987466f29f702914daa41551fd590e96, type: 2}
+  - name: Fan Art 12
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 8f11573cc7089c14e88778323875a4fd, type: 2}
+  - name: Fan Art 13
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 63fa8afda7335b14590744ee7827e39d, type: 2}
+  - name: Fan Art 14
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: b111640171d4b574c9722e60453c9601, type: 2}
+  - name: Fan Art 15
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 111bf85e10332dd4a85263ad873f32fd, type: 2}
+  - name: Fan Art 16
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: bcbab70f01566794aac7769358dbeffb, type: 2}
+  - name: Fan Art 17
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 3eed48b39a3c6ba478132a3e469baf39, type: 2}
+  - name: Fan Art 18
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 8327cfe187fc0fd48ba6a3634e644a33, type: 2}
+  - name: Fan Art 19
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: a92014714c3e76543aa8352fccc1fd32, type: 2}
+  - name: Fan Art 20
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: ff391bb675ebbff499e1d628a8d0971d, type: 2}
+  - name: Fan Art 21
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: d2b9c5e4569330e449f79b54b02737a5, type: 2}
+  - name: Fan Art 22
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: e637b95ffe48dc7469ab0a1c64bc80d0, type: 2}
+  - name: Fan Art 23
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 7264e13daadf0f942ab9c5439898634e, type: 2}
+  - name: Fan Art 24
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: bea221ddd3c6bd344a57df5f6a8d1c78, type: 2}
+  - name: Fan Art 25
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: ebb1c46707a21004dbd70ea03238992c, type: 2}
+  - name: Fan Art 26
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 2869f51cff571764eaadfd8a94e76edd, type: 2}
+  - name: Fan Art 27
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 6019482dc9646c7468174ddb6e242de7, type: 2}
+  - name: Fan Art 28
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: c761752eac9386c4cb611905eb8b72a5, type: 2}
+  - name: Fan Art 29
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: f1a6878bb4c025f4da5cb55339d76244, type: 2}
+  - name: Fan Art 30
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 2beac6bf28f007a43b70eb49532bce21, type: 2}
+  - name: Fan Art 31
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 6553d280af3052942a0b240fe4cac2cc, type: 2}
+  - name: Fan Art 32
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 5478432ec7b13b24d871e664fa20b018, type: 2}
+  - name: Fan Art 33
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: ebce75d02847d484fa30ecc8ce517843, type: 2}
+  - name: Fan Art 34
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: a86ce2632dd74654eafe2305fcbbf64c, type: 2}
+  - name: Fan Art 35
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: e6f262915b1041449ac965af4ffc46fa, type: 2}
+  - name: Fan Art 36
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 28cec27782fb04e4ca286f16f0b4ea93, type: 2}
+  - name: Fan Art 37
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: b3fc10690ac6785428ef3a030d4357aa, type: 2}
+  - name: Fan Art 38
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 34091c997a02c7c41b3fc6e33b7187a7, type: 2}
+  - name: Fan Art 39
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 3e29efe88f2d7fd4fb997dbb13d6816a, type: 2}
+  - name: Fan Art 40
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 761d245648be552408199f3cad7e5770, type: 2}
+  - name: Fan Art 41
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 4c0ec30be198148418f73a661c08f7a1, type: 2}
+  - name: Fan Art 42
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 9c6fa2c69b09a1b45b79947bd08c48f8, type: 2}
+  - name: Fan Art 43
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 2e2e712e2a0a4f640a9c07dac8bb62ff, type: 2}
+  - name: Fan Art 44
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 3cf0ef218cf4b3b4b8f13eb7f1f4cf7b, type: 2}
+  - name: Fan Art 45
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 24582fe452b7b4e488479074a2f71197, type: 2}
+  - name: Fan Art 46
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: a9b3359eb85e7a74c894eaddca7704e4, type: 2}
+  - name: Fan Art 47
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: dbbad8f61a5ad584db371eaaf34d2858, type: 2}
+  - name: Fan Art 48
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 42924d84b66cd31448453021854bc032, type: 2}
+  - name: Fan Art 49
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 318baa96ceafc544ba1f787f45687c97, type: 2}
+  - name: Fan Art 50
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 28f7ebff28b4b9246a5ba0abb91d85e0, type: 2}
+  - name: Fan Art 51
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: d23ef495896b04f47a9dc7507045a9d5, type: 2}
+  - name: Fan Art 52
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: c816bc4615d48e44c99f2ff18904b6ee, type: 2}
+  - name: Fan Art 53
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 548e9a5bce697da4fbefb6fbe64490e6, type: 2}
+  - name: Fan Art 54
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: afbcd7869ed9f3c4084ed9ba8fd8b67e, type: 2}
+  - name: Fan Art 55
+    decoType: 1
+    spawnPrefab: {fileID: 114977153420339851, guid: 6c5098ab72e38064c9c680f605eb4572, type: 2}
+  m_DecoPurchaseDataList:
+  - name: None
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 0
+    icon: {fileID: 0}
+  - name: Poster 1
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 1
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: a5a74feb07d8b864fac5b424c767ab9b, type: 3}
+  - name: Poster 2
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 2
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: 3450ff0abe57cba48bd5cbbd3a4902f7, type: 3}
+  - name: Poster 3
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 3
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: 53be5e7fa85a8784bb7fc25d5ce9e521, type: 3}
+  - name: Poster 4
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 4
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: 223de87311c082c4cb0d47f94d4e3ddb, type: 3}
+  - name: Poster 5
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 5
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: c665f2bb43781ef4284a0ae6b22d9456, type: 3}
+  - name: Poster 6
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 6
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: 1d6aa873c9ba41341b3e089f8244e23b, type: 3}
+  - name: Poster 7
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 7
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: cbfa0d06a55f32345a341227a9d06d39, type: 3}
+  - name: Poster 8
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 8
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: dcc30f61fa299994d8ec4225daac93e8, type: 3}
+  - name: Poster 9
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 9
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: da18383d3c3ad0a4e8f55e1a9cc757a3, type: 3}
+  - name: Poster 10
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 10
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: 43a3f9229bbeecb429e89d8a6e157c99, type: 3}
+  - name: Poster 11
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 11
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: d340591806794784b966e5ec746e7cd3, type: 3}
+  - name: Poster 12
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 12
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: 9b99aafd51f8f7b4a95f99fe9f783fae, type: 3}
+  - name: Poster 13
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 13
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: 87f7872bb9e77414099e0ac37f8f2dc6, type: 3}
+  - name: Poster 14
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 14
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: 8b62607b114c5a941902b28941ca7909, type: 3}
+  - name: Poster 15
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 15
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: 8a3b2401e63754b41ba7f9552568efca, type: 3}
+  - name: Poster 16
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 16
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 0e10450d70303f44a8c021167dc9836e, type: 3}
+  - name: Poster 17
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 17
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: d5bb58a8175e3bf4bb0d88f7765ea2fe, type: 3}
+  - name: Poster 18
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 18
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 991b000db3592674398b82bd628352fc, type: 3}
+  - name: Poster 19
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 19
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 31587b6f4822d964aaeb42c7782e6a6d, type: 3}
+  - name: Poster 20
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 20
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 51f5ebeaad85bf34391e43f4bc7e9e55, type: 3}
+  - name: Poster 21
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 21
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: de67e2d8076341548922e1a7cc7fa31c, type: 3}
+  - name: Poster 22
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 22
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: e4800ddaa49010843a8f92d698979897, type: 3}
+  - name: Poster 23
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 23
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 6e79d4f77348a4041888794f383220de, type: 3}
+  - name: Poster 24
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 24
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: 2a6cc1490f4525f4aaa882afe83c952b, type: 3}
+  - name: Poster 25
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 25
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: 5963927ed8dfdfd48b40d81e9c42b525, type: 3}
+  - name: Poster 26
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 26
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: 5b66643d0895de0409d2c8156648651d, type: 3}
+  - name: Poster 27
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 27
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: 18d9cd4aa0048334d94a23f3ed833988, type: 3}
+  - name: Poster 28
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 28
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: 7a132e02ca7ea3d4c8b56aeadd1b8ae2, type: 3}
+  - name: Poster 29
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 29
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: d6db13a36285c6742b60080279a5828e, type: 3}
+  - name: Poster 30
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 30
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: b45590692198b6743b6dea87dd2a25bd, type: 3}
+  - name: Poster 31
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 31
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: 8d9fbbc4770448a488aabef7a2003c31, type: 3}
+  - name: Poster 32
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 32
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: d243f92caa5fb56429f736751e9cf749, type: 3}
+  - name: Poster 33
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 33
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: 9471ea93e0ea0d74c814fe3d472aa018, type: 3}
+  - name: Poster 34
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 34
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: 72d933180f883554786c50ad69c5197e, type: 3}
+  - name: Poster 35
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 35
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: 8634409e479aff046bc2a90da4743066, type: 3}
+  - name: Poster 36
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 36
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: 858d0ac971962a542b9a3fb81b251fd9, type: 3}
+  - name: Poster 37
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 37
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: 2e959cc2efc26bf4ba7bf8f5a38d2554, type: 3}
+  - name: Poster 38
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 38
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: a73351becfc1c0c41a7191fbdc4c617f, type: 3}
+  - name: Poster 39
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 39
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: 05d737ad41c177241a951666eac8c27f, type: 3}
+  - name: Poster 40
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 40
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: e50bdbd5a5d2b3e41ab52416f5c44e11, type: 3}
+  - name: Poster 41
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 41
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: 580e724e44b2f5a4e9c3cb085c6d82c7, type: 3}
+  - name: Poster 42
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 42
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: bd2ba56d89ded6848a3e94edff34eaac, type: 3}
+  - name: Poster 43
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 43
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: 7d0d60a73535d8447ba7bb8f213ef415, type: 3}
+  - name: Poster 44
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 44
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: ba87a40bed4d9dc40ace30f2eb6b0343, type: 3}
+  - name: Poster 45
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 45
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: dba9ca5b2cff50e4ead0ae31c32c071c, type: 3}
+  - name: Poster 46
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 46
+    levelRequirement: 0
+    price: 150
+    icon: {fileID: 21300000, guid: dfa40d829df34064eb0fc2b7a6709df8, type: 3}
+  - name: Poster 47
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 47
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 78cca9d9ccf1a0c469d67d7f9b6b1ad2, type: 3}
+  - name: Poster 48
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 48
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: ae96386ffc0ba17449ae6d658b08cb7f, type: 3}
+  - name: Poster 49
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 49
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: df5926f65dce9634591a3eab3980d644, type: 3}
+  - name: Poster 50
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 50
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: d30e19cc121696c4181e97b87821b60a, type: 3}
+  - name: Poster 51
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 51
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: c00d4fe116892394c93688e854ac156e, type: 3}
+  - name: Poster 52
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 52
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: c5404ea99be59724daffb7cdbcf8a296, type: 3}
+  - name: Poster 53
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 53
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 5961acb649056a048bc72d0116f072e5, type: 3}
+  - name: Poster 54
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 54
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: a9ca17dc14fc7da419e8fe3bf3192dae, type: 3}
+  - name: Poster 55
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 55
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 2ad93a64ede64ee4a9e8e0f71a07e0a0, type: 3}
+  - name: Poster 56
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 56
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: a3b5dcc607cc461418a81accdcfafe0b, type: 3}
+  - name: Poster 57
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 57
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: cd2fbeadb8f7bca4a91dab166925ea1e, type: 3}
+  - name: Poster 58
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 58
+    levelRequirement: 0
+    price: 500
+    icon: {fileID: 21300000, guid: 8204097f1821f1f4ca567b35f8b33f0a, type: 3}
+  - name: Poster 59
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 59
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: 3d06f516bd4c13f4084a2fc1118be916, type: 3}
+  - name: Poster 60
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 60
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: 1a5e18aafb63fb84595c61c021b8699b, type: 3}
+  - name: Poster 61
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 61
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: d3857798a3857394f8493ba52cc5d45a, type: 3}
+  - name: Poster 62
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 62
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: f0141fdb7c69067409b8e7396b797250, type: 3}
+  - name: Poster 63
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 63
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: c2dbbf8e2445a4443a9860f6435fe059, type: 3}
+  - name: Poster 64
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 64
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: a75d67de6b1b0e34b95cc89e2a2a6067, type: 3}
+  - name: Poster 65
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 65
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: 70de58625f506d840be1f16d041b526c, type: 3}
+  - name: Poster 66
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 66
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: 200e334440e14cb4f888683b819e022b, type: 3}
+  - name: Poster 67
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 67
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: 807e77a699405bd439ec589e623db8a1, type: 3}
+  - name: Poster 68
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 68
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: de83bb311c4dd784fa6221939b691e3d, type: 3}
+  - name: Poster 69
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 69
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: 37a906833a75cef40b0fa2d01d51a5b0, type: 3}
+  - name: Poster 70
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 70
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: 781e40378aea8214abd954f46d5dbbef, type: 3}
+  - name: Poster 71
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 71
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: 9f1de88cdd25ba84791eeed501a0611c, type: 3}
+  - name: Poster 72
+    mainNameText: Poster YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 72
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: 247a881d508e96d44a6b5f06c920b847, type: 3}
+  - name: Dracunix Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Dracunix
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 10000
+    icon: {fileID: 21300000, guid: e686721c7b7ce564ea7fbe9d5c11ddbf, type: 2}
+  - name: Grizzaw Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Grizzaw
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 4500
+    icon: {fileID: 21300000, guid: 1492f60c0e75f404fa015870e9314779, type: 2}
+  - name: Grizzaw Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Grizzaw
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 5000
+    icon: {fileID: 21300000, guid: 64a59277e10fe5c4fbfadb8dcec52377, type: 2}
+  - name: Drilceros Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Drilceros
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 8000
+    icon: {fileID: 21300000, guid: 6503cdd0ee6e04f4b98975578942cabd, type: 2}
+  - name: Drilceros Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Drilceros
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 7500
+    icon: {fileID: 21300000, guid: 6982d0b1cc7055e4b8f144dbe8b7d8d9, type: 2}
+  - name: Wurmgle Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Wurmgle
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: 5739d65e8ff339e4b9051a055e4c179b, type: 2}
+  - name: Pupazz Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Pupazz
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: 5aa1dc52374b25644879b974298dbb54, type: 2}
+  - name: Mothini Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Mothini
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 2500
+    icon: {fileID: 21300000, guid: 50c9c37aaaf16fb43bae37f38eee91aa, type: 2}
+  - name: Royalama Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Royalama
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 5000
+    icon: {fileID: 21300000, guid: 2b9f1d6698b4c7f4080e495c241d271b, type: 2}
+  - name: Bogon Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Bogon
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 6000
+    icon: {fileID: 21300000, guid: a48d6be705e14fd429bc80eaac7979d4, type: 2}
+  - name: Drakon Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Drakon
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 12000
+    icon: {fileID: 21300000, guid: 068e313ac162a3b4592c3074d7ed3838, type: 2}
+  - name: Raizon Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Raizon
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 7500
+    icon: {fileID: 21300000, guid: 1bc0094f065aa4b4ba29dca2f3694664, type: 2}
+  - name: Hydron Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Hydron
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 9000
+    icon: {fileID: 21300000, guid: b26900c77891bb1419aad71bb72ca9c1, type: 2}
+  - name: Lupup Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Lupup
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 1200
+    icon: {fileID: 21300000, guid: 30ab7247f6aa44f489053dc5392403fd, type: 2}
+  - name: Luphire Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Luphire
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 1500
+    icon: {fileID: 21300000, guid: 1bf3b60f27b14bc48aac62663e24b70a, type: 2}
+  - name: Lucinder Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Lucinder
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 3000
+    icon: {fileID: 21300000, guid: be4460943d8892c4ea317b54d5d10f88, type: 2}
+  - name: Lucinder Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Lucinder
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 2500
+    icon: {fileID: 21300000, guid: 94ee256ab858ce147b47f24696d94edd, type: 2}
+  - name: Lucadence Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Lucadence
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 10000
+    icon: {fileID: 21300000, guid: 43dffa2b5028f6f4ab31b1032c98f8bc, type: 2}
+  - name: Kyuenbi Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Kyuenbi
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 7500
+    icon: {fileID: 21300000, guid: ddd38c0f8131a0b42a339bf3b88cce62, type: 2}
+  - name: Nanomite Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Nanomite
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 1200
+    icon: {fileID: 21300000, guid: 396a7192747366b43a741674b6c452fd, type: 2}
+  - name: Pigni Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Pigni
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: 11f7b67f2077dba408fce82b6580dd71, type: 2}
+  - name: Burpig Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Burpig
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 1000
+    icon: {fileID: 21300000, guid: ba9de10421f14294c9d6c75934137ed4, type: 2}
+  - name: Inferhog Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Inferhog
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 2500
+    icon: {fileID: 21300000, guid: ae2e3b5df8aebce4eaa9491e699219d9, type: 2}
+  - name: Blazoar Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Blazoar
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 6500
+    icon: {fileID: 21300000, guid: 5b4906e505eda3446a4f4023a4b4a5a3, type: 2}
+  - name: Blazoar Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Blazoar
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 6000
+    icon: {fileID: 21300000, guid: c73192c816c3a0746a87204594b147ca, type: 2}
+  - name: Fistronk Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Fistronk
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 4500
+    icon: {fileID: 21300000, guid: 7caafdf9ea969cc48b179de2415868c4, type: 2}
+  - name: Shiny Wurmgle Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Wurmgle
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 20000
+    icon: {fileID: 21300000, guid: 54b9c2226ece99946b8674361cdac2d3, type: 2}
+  - name: Shiny Nanomite Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Nanomite
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 20000
+    icon: {fileID: 21300000, guid: 21f36c722bdd94f40ac5e7aec39ce644, type: 2}
+  - name: Shiny Pigni Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Pigni
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 20000
+    icon: {fileID: 21300000, guid: 16f370c88da6e9c4890413f7b946fef4, type: 2}
+  - name: Shiny Minstar Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Minstar
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 20000
+    icon: {fileID: 21300000, guid: 7dab084c5bbe045499837c1bbee53050, type: 2}
+  - name: Minstar Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Minstar
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 750
+    icon: {fileID: 21300000, guid: 85d351f615af11b408edb9d17f00e9bc, type: 2}
+  - name: Kingstar Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Kingstar
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 3000
+    icon: {fileID: 21300000, guid: 10520ae07a490064c9a0dae456d8732e, type: 2}
+  - name: Mammotree Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Mammotree
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 5000
+    icon: {fileID: 21300000, guid: ec9bc5b101c92ab4ead24c5319d32f6f, type: 2}
+  - name: Wispo Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Wispo
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 1500
+    icon: {fileID: 21300000, guid: 4e93d5d28d719a049b3953f43bd1c74f, type: 2}
+  - name: Wispo Statue
+    mainNameText: XXX Statue
+    replaceNameXXXText: Wispo
+    replaceNameYYYText:
+    levelRequirement: 0
+    price: 1500
+    icon: {fileID: 21300000, guid: ea9b35e59c7a8374b93f3301e23f3fc6, type: 2}
+  - name: Arrow Sign
+    mainNameText: Arrow Sign YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 1
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: ab9bbe2817117a94195abe4281ed7962, type: 2}
+  - name: Arrow Sign
+    mainNameText: Arrow Sign YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 2
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: 477b0cbb3fbf41b49b137f61f7243ab2, type: 2}
+  - name: Arrow Sign
+    mainNameText: Arrow Sign YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 3
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: b16afb777db2960408fc2ac2ce6ab84b, type: 2}
+  - name: Arrow Sign
+    mainNameText: Arrow Sign YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 4
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: 5974a130bb74d4c4eb2f0619b7a0ca36, type: 2}
+  - name: Arrow Sign
+    mainNameText: Arrow Sign YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 5
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: 6cf2cfc440dee9d4384cd7000e6cde67, type: 2}
+  - name: Arrow Sign
+    mainNameText: Arrow Sign YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 6
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: 923123d63f8c1ba458a5d387db49ba59, type: 2}
+  - name: Arrow Sign
+    mainNameText: Arrow Sign YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 7
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: add82c395911b7c40aebfc287bce4fdc, type: 2}
+  - name: Arrow Sign
+    mainNameText: Arrow Sign YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 8
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: 637b89755a75ec74ab45f8af1ec59129, type: 2}
+  - name: Arrow Sign
+    mainNameText: Arrow Sign YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 9
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: 6fc55f0fd90dc344795a8b0c1cdbad97, type: 2}
+  - name: Arrow Sign
+    mainNameText: Arrow Sign YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 10
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: 6f24fcf4a830aa74495346ac6ce16091, type: 2}
+  - name: Arrow Sign
+    mainNameText: Arrow Sign YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 11
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: 4bc4f5bf08d4c3e46810984350a1c299, type: 2}
+  - name: Arrow Sign
+    mainNameText: Arrow Sign YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 12
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: e4feecdf86698c7438b5d0791b66a277, type: 2}
+  - name: Arrow Sign
+    mainNameText: Arrow Sign YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 13
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: ee278b1f2fafbea4b883d1cabcfc9bc3, type: 2}
+  - name: Plant
+    mainNameText: Plant YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 1
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: b8c8680eaa3102c41b28d6892c71d8f7, type: 2}
+  - name: Plant
+    mainNameText: Plant YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 2
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: 71eba1c9d549233438e94fdcacca32ac, type: 2}
+  - name: Plant
+    mainNameText: Plant YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 3
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: cfd2ebbdf7a11ff4185b9606f797bf91, type: 2}
+  - name: Plant
+    mainNameText: Plant YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 4
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: 4b56a5afe24bf8241ab2fbc7811ca61c, type: 2}
+  - name: Plant
+    mainNameText: Plant YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 5
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: f8d7fe56bb75e604882bda2240a9cca1, type: 2}
+  - name: Plant
+    mainNameText: Plant YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 6
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: 49f3821eb3fbb894b92e69dccf0315ce, type: 2}
+  - name: Plant
+    mainNameText: Plant YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 7
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: db45ac37b82d1874298f79de24745482, type: 2}
+  - name: Plant
+    mainNameText: Plant YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 8
+    levelRequirement: 0
+    price: 100
+    icon: {fileID: 21300000, guid: 2816e9ec5069e0840930c0fd7a8fa616, type: 2}
+  - name: Fan Art 1
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: .rukan.
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 4584dd6c579b8224ca9b34b36a23e8ff, type: 3}
+  - name: Fan Art 2
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: jennyny
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: b43cd12c52588ca4ab5579d18e55d0ff, type: 3}
+  - name: Fan Art 3
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: westpatch
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: e11eb1f0df9cf2b41997af38d8dc7b70, type: 3}
+  - name: Fan Art 4
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: clarq_11328
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: cbf8ea2b927559b4c827aa8515c5838d, type: 3}
+  - name: Fan Art 5
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: platinumarts
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: a0b1eb1e7ee6abc42a374ea76b017e7e, type: 3}
+  - name: Fan Art 6
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: ani43
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: c73cb10061976a64aa26f86d5607b9cb, type: 3}
+  - name: Fan Art 7
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: aakumii
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 7030515f4a428b549b372af5c0e0b323, type: 3}
+  - name: Fan Art 8
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: Noire_Taiyou
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: d4cef7a1c127f1646bfcc86fa104c404, type: 3}
+  - name: Fan Art 9
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: Cookie
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 7bc171d492097464489e8fdaa76df911, type: 3}
+  - name: Fan Art 10
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: LostPhantom360
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 671c4edf0f06fde4f9a9f1b40e87b78b, type: 3}
+  - name: Fan Art 11
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: cornsyrups
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 8d3c4d2ec7bd27f4d83ccc3ec974c306, type: 3}
+  - name: Fan Art 12
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: lowyna
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 8248d52fa6d5690439230d96b8460ca7, type: 3}
+  - name: Fan Art 13
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: make_me_riot
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 9d5f72e87258a5d468cd576575fe9def, type: 3}
+  - name: Fan Art 14
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: makespooky.
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 568f583a276653b43867181e8f1be0c9, type: 3}
+  - name: Fan Art 15
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: mademow
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: c1a65824acd8a67408f47d44e2c6510b, type: 3}
+  - name: Fan Art 16
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: BaronBranflakes
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: e4c96ded73e70494aa240e09dd6e6513, type: 3}
+  - name: Fan Art 17
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: kommandantrook
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 7e4ef8285bbf76246a2760a7010de503, type: 3}
+  - name: Fan Art 18
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: _krimson_
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 0dca8f59ef3ca4a45a705237749f0bd3, type: 3}
+  - name: Fan Art 19
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: RC
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 6cbadbc5693bdad45bc9ace44f274c13, type: 3}
+  - name: Fan Art 20
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: hodlrex
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 4ff3ac004549ffe4ab376b722706bade, type: 3}
+  - name: Fan Art 21
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: platinpaw
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 4cb2351fcb8c4324db45c7fb927b0b5a, type: 3}
+  - name: Fan Art 22
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: platinpaw
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: a147ad292b8b26847b51479e099fdfe0, type: 3}
+  - name: Fan Art 23
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: corralle
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 46fe631bfde2085409f6711430130373, type: 3}
+  - name: Fan Art 24
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: azeelio
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 28af62f885eeaf8419c2e3a03ba2a708, type: 3}
+  - name: Fan Art 25
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: calgarykiki
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 5e3ac5a23866ab046ad163e748e348b6, type: 3}
+  - name: Fan Art 26
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: Nesuji
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 8a5749eb01d2ba1449478f0d6a234316, type: 3}
+  - name: Fan Art 27
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: BuilderBro
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 6bb64f68cd97f9241bf270022f363fb0, type: 3}
+  - name: Fan Art 28
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: redhotguac
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 200cb5a3863a87d48a947a752d7e1e50, type: 3}
+  - name: Fan Art 29
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: baronvonpuff
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: acb72d0e53e2b8241987d2b019b6c1b6, type: 3}
+  - name: Fan Art 30
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: anunithemuss
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: f4e9b58e03b5f494dba7b67f664fe1d8, type: 3}
+  - name: Fan Art 31
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: scarlong
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 741d3f3d2fe7d3d40879cc36bd7fdb65, type: 3}
+  - name: Fan Art 32
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: fantasyfee
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 8b34202bf0ec7e64092a8b9d627075c0, type: 3}
+  - name: Fan Art 33
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: foxxyzed
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 79745e6f49898204c835588e49a3b92a, type: 3}
+  - name: Fan Art 34
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: Kayallith
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 86edf5a6fad26234ea89123a09fbb568, type: 3}
+  - name: Fan Art 35
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: aoihouseki
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 1be83c768a4996d4f8b8f11417769c40, type: 3}
+  - name: Fan Art 36
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: DHaze
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: b83b2cfa109a36a42b710591622a22b8, type: 3}
+  - name: Fan Art 37
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: mixiiepixxie
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: baeba84c8aac5754b871fab5a0862943, type: 3}
+  - name: Fan Art 38
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: ryuukoko
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: e90db34dc11ed2740a6b8e43af233311, type: 3}
+  - name: Fan Art 39
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: flareablaze
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: dfea87580df718c489b5e007ae72972e, type: 3}
+  - name: Fan Art 40
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: coletergeists
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 553f74cc65b57364cb3abef2859d61ac, type: 3}
+  - name: Fan Art 41
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: ickysmelly
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 0d9be9d24ff9c8d4299df24f714da3e6, type: 3}
+  - name: Fan Art 42
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: Cody C
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 978f3ad15a0ee1341af84b2da6534692, type: 3}
+  - name: Fan Art 43
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: thesmilingdrachen
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 55c38587dd67be54cb7cae3ad8c24393, type: 3}
+  - name: Fan Art 44
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: jamey_art_land
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: b3dbd6d2e2eabbd41aaadb26428b63d1, type: 3}
+  - name: Fan Art 45
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: bobski1001
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 1dbf5ff2307e07f44a411e94ab01cabb, type: 3}
+  - name: Fan Art 46
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: hodlrex
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: d5e19e19657d0b340aa0db034cbf905b, type: 3}
+  - name: Fan Art 47
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: derhexenmeister_tm
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: bad38942a6d6805469296ce304dd69e1, type: 3}
+  - name: Fan Art 48
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: Candlejack
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 877c7d34ff4fef841aa668733f690f6b, type: 3}
+  - name: Fan Art 49
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: levanaart
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 0bb2027568bf6124481b4b250f2f6a92, type: 3}
+  - name: Fan Art 50
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: loislame
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 53825656f911bac49a9e66db4426923f, type: 3}
+  - name: Fan Art 51
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: Gacz
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: dd9b88e07757dad479635e4fcb556877, type: 3}
+  - name: Fan Art 52
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: DS
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 643d3127fbe3e7343b267a05ff9f2ba5, type: 3}
+  - name: Fan Art 53
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: DS
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: cd7f265ed0051434f9f3e742b2168e9f, type: 3}
+  - name: Fan Art 54
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: DS
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: ae58c0ff3bd12fe41ac3847623d8418e, type: 3}
+  - name: Fan Art 55
+    mainNameText: Fan Art YYY
+    replaceNameXXXText:
+    replaceNameYYYText: DS
+    levelRequirement: 0
+    price: 300
+    icon: {fileID: 21300000, guid: 684bdfdc8f539124a82f4e1f0047846c, type: 3}
+  m_FloorDecoDataList:
+  - name: Floor 1
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 1
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 81c2509cfe80f0d4bbad1f6525fb8e8c, type: 3}
+    roughnessMap: {fileID: 2800000, guid: a39a2e959ce4b6f47802c57791af0887, type: 3}
+    normalMap: {fileID: 2800000, guid: 6de705c781b3012448166475addfdcde, type: 3}
+    color: {r: 1, g: 0.9708777, b: 0.8660377, a: 1}
+    smoothness: 0.184
+    icon: {fileID: 21300000, guid: 45f74d7ae2d8c4e4fa727624c425632d, type: 2}
+  - name: SquareTile
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 2
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 5d322505dae9ffc488fbd156bf7f1511, type: 3}
+    roughnessMap: {fileID: 2800000, guid: a39a2e959ce4b6f47802c57791af0887, type: 3}
+    normalMap: {fileID: 2800000, guid: 7f4eb547422473a4ca6ca6624794b415, type: 3}
+    color: {r: 0.8, g: 0.7647059, b: 0.7176471, a: 1}
+    smoothness: 0.184
+    icon: {fileID: 21300000, guid: 7712b80822e5dfd4298659c7e88d7683, type: 2}
+  - name: Asphalt
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 3
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 5616f2fcb32988f4eaab1529ca2d9fb0, type: 3}
+    roughnessMap: {fileID: 2800000, guid: ba89fa372b01c174b99dfcf54a6f29c3, type: 3}
+    normalMap: {fileID: 2800000, guid: 7893112e4526b4b4c80ac2708ef2d2ae, type: 3}
+    color: {r: 0.9372549, g: 0.9098039, b: 0.8235294, a: 1}
+    smoothness: 0.184
+    icon: {fileID: 21300000, guid: 1529f94741f074546961f1611c9832d3, type: 2}
+  - name: SmoothWood
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 4
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 915d63bb8639732489a2481f1e693c9b, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 915d63bb8639732489a2481f1e693c9b, type: 3}
+    normalMap: {fileID: 2800000, guid: 266f15f2f6eb22c47ad7b0dbd6c55609, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.184
+    icon: {fileID: 21300000, guid: fd42708b77f76e941a8666cb3bb32f21, type: 2}
+  - name: Wood_Board
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 5
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 36e71fbca3ecbfa4a938c26bc720aac2, type: 3}
+    roughnessMap: {fileID: 2800000, guid: e080b4dbe41d3ca48ba71a46c20e636b, type: 3}
+    normalMap: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: a42dd41e234cf884bbb8e2671ec9d225, type: 2}
+  - name: Wood_Planks
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 6
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 637aeb11253354644937aeb0198aec12, type: 3}
+    roughnessMap: {fileID: 2800000, guid: ddac02d996fed634cb2d210ac0ca93ca, type: 3}
+    normalMap: {fileID: 2800000, guid: 8d664b7cd4fbfe5429d851640afaa77e, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 031d88ef8b433014eb00a5b995d43eaf, type: 2}
+  - name: Wood_Panel_Thick
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 7
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: c8b0d3f22346aa0459b65299ad9a0776, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 907a393f110fdef46bdc56d33780f006, type: 3}
+    normalMap: {fileID: 2800000, guid: 363b2dd34cc8f304cbe3dd703f99461a, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: a13629038a81f3e44bd309f3125e57f9, type: 2}
+  - name: Wood_Panel_Thin
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 8
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: e84c63013430e47438a13e4df0365865, type: 3}
+    roughnessMap: {fileID: 2800000, guid: a56f6dc7f480659438914a6897a1234d, type: 3}
+    normalMap: {fileID: 2800000, guid: 0381e7268b005d64683bd568e716e5f7, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: ac730c948bdfccf459cb7e2ab5d0a533, type: 2}
+  - name: Marble_Square
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 9
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 8b8c4d3703c1ab94792cda958055f760, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 467ba4219f1f3464d8d7d88a1007cec3, type: 3}
+    normalMap: {fileID: 2800000, guid: ed9a0ec782b3cd549985df0f7a1107fa, type: 3}
+    color: {r: 1, g: 0.95686275, b: 0.85882354, a: 1}
+    smoothness: 0.8
+    icon: {fileID: 21300000, guid: a1aeb6f54bf93454bb5dc0b09630b2b5, type: 2}
+  - name: Carpet_Circular
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 10
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 6a66624b8aaeea146a9eec479acddcab, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 2f3eb123b4b8afa4b8523a3cd8034ded, type: 3}
+    normalMap: {fileID: 2800000, guid: 8d0f1a86f5e95b5499ddf0a4758f5c84, type: 3}
+    color: {r: 0.92156863, g: 0.9137255, b: 0.80784315, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 11e5735cde4d1f44a8fb126ca5a05c2e, type: 2}
+  - name: Carpet_Square
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 11
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: bd1c23db911779c44ac9aa05a86f2df8, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 19cd5c9273b417140a547766349366d6, type: 3}
+    normalMap: {fileID: 2800000, guid: d4a0ac7d62e83614cae49829f6d56d3e, type: 3}
+    color: {r: 0.92156863, g: 0.9137255, b: 0.80784315, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 9debe19d63496044fadcbfb625de0fd9, type: 2}
+  - name: Carpet_Zigzag
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 12
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: a523841ecb6df55408b042e3d8bec1ee, type: 3}
+    roughnessMap: {fileID: 2800000, guid: d6556e1a00f8e44459c548673f6b4731, type: 3}
+    normalMap: {fileID: 2800000, guid: 1ed2f20c40ce4994d83887035000d1f4, type: 3}
+    color: {r: 0.92156863, g: 0.9137255, b: 0.80784315, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: c61e537f36f19564eb3d00009656a7f4, type: 2}
+  - name: Tiles_Brick
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 13
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: bd669371cfcb5a14fbc8d872a0c3ca05, type: 3}
+    roughnessMap: {fileID: 2800000, guid: d43b2419284ddee4d8f54e0613c0592b, type: 3}
+    normalMap: {fileID: 2800000, guid: ced41f1cf6447484bb9112f981c7da31, type: 3}
+    color: {r: 1, g: 0.95686275, b: 0.85882354, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 2c05203c0d3e1a64dbd4d2fb0364855a, type: 2}
+  - name: Tiles_Diamond
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 14
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: ca78712e4a13ec44fb95385bb9b09479, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 051b68edb899a9343ab3799e5c438c2a, type: 3}
+    normalMap: {fileID: 2800000, guid: dd9508392d7b6c542a3bce78d2594c5e, type: 3}
+    color: {r: 1, g: 0.95686275, b: 0.85882354, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 07c0028c78b71ec45a410d4ee7bcc92a, type: 2}
+  - name: Tiles_Rectangle
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 15
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 6d8a2a35eb52a3f4f8c3d4d60d893c19, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 8e26ca7d6b114fb4a8b5db6d02ce829f, type: 3}
+    normalMap: {fileID: 2800000, guid: 39e4d5bef0a24cb4c9a2de43f4104702, type: 3}
+    color: {r: 1, g: 0.95686275, b: 0.85882354, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: e76dd70ea82c3b14986bcb4e643edc4f, type: 2}
+  - name: Tiles_Square
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 16
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 4b8c7be9ea11bc845aa4230ba50d59da, type: 3}
+    roughnessMap: {fileID: 2800000, guid: c0191bb3135ba484fb30b29dff44f9b4, type: 3}
+    normalMap: {fileID: 2800000, guid: a79405d45c47c5b42b426122e0fabb26, type: 3}
+    color: {r: 1, g: 0.95686275, b: 0.85882354, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: dac24d8d317fe794ca58e7ecba121f41, type: 2}
+  - name: Vinyl_Diamond_V1
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 17
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 3a42d697d6c75544e97acfa308da2a10, type: 3}
+    roughnessMap: {fileID: 2800000, guid: b2bd8c2a325ea9047abc7745b11879a1, type: 3}
+    normalMap: {fileID: 2800000, guid: 33d216031e2d03f4e830effebd380f95, type: 3}
+    color: {r: 1, g: 0.9529412, b: 0.88235295, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 1e4f58523987f464b91272c8b26c447f, type: 2}
+  - name: Vinyl_Diamond_V2
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 18
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 70982a0f5f3dcdf46bb4e62f89d46d1f, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 7109d8ee14095604bb51ecb1e0f36cb4, type: 3}
+    normalMap: {fileID: 2800000, guid: 50b6296685d24fe488276f68b5fcb54e, type: 3}
+    color: {r: 1, g: 0.9529412, b: 0.88235295, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: edd4fcfe697e00d45ba378c8cc018e7a, type: 2}
+  - name: Vinyl_Diamond_V3
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 19
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 483cb428139f2d748a05234bf5d889c5, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 283b883c7565de14e909ed32b85118bc, type: 3}
+    normalMap: {fileID: 2800000, guid: 472f968654d171643b5e7b3b89be0b49, type: 3}
+    color: {r: 1, g: 0.9529412, b: 0.88235295, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: b34f3f9b0769df3489251c6d050aefad, type: 2}
+  - name: Vinyl_Triangle_V1
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 20
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 2a02420d811c49348bdc9343adecac97, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 9401c3a3ea649164693b78375520b1cd, type: 3}
+    normalMap: {fileID: 2800000, guid: 050b55908b3f67842b2f2927212909f7, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 232d3fea797033b469af76027e1650c9, type: 2}
+  - name: Vinyl_Triangle_V2
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 21
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: d9137453a6ebcda4eaec0ed69662f72d, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 86280124731eae040b3ea981c2589644, type: 3}
+    normalMap: {fileID: 2800000, guid: e7ce049eb6a714a45b7199d253e3d0d2, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: cd90f692a2474644eb68331f763d35c8, type: 2}
+  - name: Vinyl_Triangle_V3
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 22
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 11b1891e147821b45af7a0b7a6f5db3a, type: 3}
+    roughnessMap: {fileID: 2800000, guid: d51f9b25b6096d243ada3e6fa09a3a9b, type: 3}
+    normalMap: {fileID: 2800000, guid: cbbfc6e1951c54f43ac61fe3527ec621, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 881e461b5d044594f88d8d6c545d21cb, type: 2}
+  - name: Vinyl_Triangle_V4
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 23
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: b4aabb9d40880cc4592fc1425d13a886, type: 3}
+    roughnessMap: {fileID: 2800000, guid: a1bdef8b1c6f9e54c819bc62a7d2bd16, type: 3}
+    normalMap: {fileID: 2800000, guid: 0959433cafa797c46a21170fda9ba321, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: b7b46c9bbe8e477439f1d3008d98e66e, type: 2}
+  - name: Tiles_Cement
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 24
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: be0fc0739dd98034cb71decc8e6da7b5, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 9f8b8ebec1b32694485dfe1a04f4ffd2, type: 3}
+    normalMap: {fileID: 2800000, guid: 4f4ac3b8aa660fe49abedc691abe2f19, type: 3}
+    color: {r: 1, g: 0.89411765, b: 0.78431374, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 6c8fe6023df678840b5daa7fefb7a5d7, type: 2}
+  - name: Tiles_Concrete
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 25
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: a15759a17a82b2541afa6a583336bda9, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 5078aeefa5f816840acc22e4c0136b21, type: 3}
+    normalMap: {fileID: 2800000, guid: 6cd4ba7f26b50be469eb360e89572e0b, type: 3}
+    color: {r: 1, g: 0.89411765, b: 0.78431374, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 581902b21060905428c4c8bda173cb9c, type: 2}
+  - name: Tiles_BrickStone
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 26
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 5eec4af236acb8c4ebf84372c2e9fc0f, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 2b6ce411124b26842a8163b1b73ef1cc, type: 3}
+    normalMap: {fileID: 2800000, guid: d0608d77624e8d3428653dcaf711fca7, type: 3}
+    color: {r: 1, g: 0.89411765, b: 0.78431374, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: aa21dcb53b111d8428c71a7d0059619f, type: 2}
+  - name: White_Brick
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 27
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 883b90b1479c2da458bd592fff3a4159, type: 3}
+    roughnessMap: {fileID: 2800000, guid: b8d629a5163d7b24fa1b8d5643b7cd23, type: 3}
+    normalMap: {fileID: 2800000, guid: d601dc1b5c738de43a9ec26a5220970a, type: 3}
+    color: {r: 1, g: 0.89411765, b: 0.78431374, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: fcc4dd0aad846814e9ae9eb73bf365e8, type: 2}
+  - name: Wood_Criss_Cross
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 28
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 48c584504298ba049aaa419268fd87d5, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 0d05757c50b55df4b96ccfe920802920, type: 3}
+    normalMap: {fileID: 2800000, guid: 6269e14be045d1740ae5a8017c2efe55, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 214a3cccf4c4e154bae3c49e880e9970, type: 2}
+  - name: Wood_Cube
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 29
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: f7da175df473d774b98e8f434eed2cf0, type: 3}
+    roughnessMap: {fileID: 2800000, guid: fc827b9103622ba4f9c43cfd60ea1865, type: 3}
+    normalMap: {fileID: 2800000, guid: 7da06b8efd0e8a247add57ff4e56be47, type: 3}
+    color: {r: 1, g: 0.89411765, b: 0.78431374, a: 1}
+    smoothness: 0.6
+    icon: {fileID: 21300000, guid: 27410f46243425f43994a3d9d142cbbd, type: 2}
+  - name: Wood_Zigzag
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 30
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 48b5c517fa8f63f4e8c2558ef153f7c3, type: 3}
+    roughnessMap: {fileID: 2800000, guid: e80f2fdd2beddd346924719cbc2663e8, type: 3}
+    normalMap: {fileID: 2800000, guid: 03a3753f4f8ffbb41bec905d3fa4dba1, type: 3}
+    color: {r: 1, g: 0.89411765, b: 0.78431374, a: 1}
+    smoothness: 0.6
+    icon: {fileID: 21300000, guid: afa47a7f73ef03f4d8b04d6da738e22d, type: 2}
+  - name: Terrazzo
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 31
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 109d59f6963bb74488a8764ea2a3bb55, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 00be71c5b9df5244da1e2a2b3933af85, type: 3}
+    normalMap: {fileID: 2800000, guid: 79b614552ea3f5345bdd76e5b5f3db05, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: a9b4b961168015e41bede558b6561126, type: 2}
+  - name: Terrazzo_V2
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 32
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 5f1c122b101e70040a2b30412da0a97e, type: 3}
+    roughnessMap: {fileID: 2800000, guid: afeb42133e1d1984fb5110274098ac49, type: 3}
+    normalMap: {fileID: 2800000, guid: 1829958be6739764587899da62eb3f4a, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: 076ea806913fd2448a1d772077cd4698, type: 2}
+  - name: Terrazzo_V3
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 33
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 01f002045aa3a8040bc353729ee07303, type: 3}
+    roughnessMap: {fileID: 2800000, guid: a2207b69543768b4e936eba56b8665b4, type: 3}
+    normalMap: {fileID: 2800000, guid: 2d3a4b86ea1fa634780c6a713f89d6c8, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: 536c1a00579da6743bad0ba02de5dd81, type: 2}
+  - name: Terrazzo_V4
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 34
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 6dd4cf51df2fb0d46827924ac357eafc, type: 3}
+    roughnessMap: {fileID: 2800000, guid: cac92807fcedfc041a1eaf795d14b204, type: 3}
+    normalMap: {fileID: 2800000, guid: 785983b07ab6a7f478bd3e77afac1040, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 1ba391441afa168419c4217d814c5ee1, type: 2}
+  - name: Marble_Wall
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 35
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 8a90afeedb680e041bb807f846dc1c3f, type: 3}
+    roughnessMap: {fileID: 2800000, guid: a13db338884065149bb6b43bc8f5c999, type: 3}
+    normalMap: {fileID: 2800000, guid: 3f03c544950f7e04ba2a841194aa06e5, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: 3fe4c6137edb4354ba9f9b738d3f1e5a, type: 2}
+  - name: Marble_Leaf
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 36
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: d753dd15c166e3740b86e74e63f1e0aa, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 91b72ee5f28d0fc4b8355f2075912fca, type: 3}
+    normalMap: {fileID: 2800000, guid: 1902e2757e2ef1e4daa095ede3fad161, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: 91a68c9e54eb3d440be652c7f32ee721, type: 2}
+  - name: Cushion_Pad
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 37
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 92ec383b3abec454ea2b3445114ffb4b, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 862164a4ce2cfdd46b510bdc7d315434, type: 3}
+    normalMap: {fileID: 2800000, guid: 0ecc4e4685479ba48a85c1cfcb825a21, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: 973a65cceb4582144b241ca444272752, type: 2}
+  - name: Tiles_Hexagon
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 38
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: a7e102afef888744fac386c1780899ca, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 7d6ed9b0c35f0ab4e9c430e105fc3392, type: 3}
+    normalMap: {fileID: 2800000, guid: a4d14423dd5f2e04f9389a4440afdcb2, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: 6722c13a0122cf148b2d3c1a4e8dfbd6, type: 2}
+  - name: Carpet_Square_V2
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 39
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: b75351783fb98f64494a2936eb3081e6, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 70363378ccf9be84a93fd5694681d6a1, type: 3}
+    normalMap: {fileID: 2800000, guid: 8f77a298233e796488a321f809373ce5, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: afa5bcbf67e04dd449588ca35640bef7, type: 2}
+  - name: Carpet_Vine
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 40
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 0c327adfb3a70dc4c84cdcaf0523949c, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 428c658d3b577274695935411316d5c0, type: 3}
+    normalMap: {fileID: 2800000, guid: 3c3b4ceec86e4fe4aa98724ba5251f37, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 7418b7ce3eaf2304d9be0d1c63d325ea, type: 2}
+  - name: Carpet_Web
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 41
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: b4b085c0b7494e94ba2c454b10293c6c, type: 3}
+    roughnessMap: {fileID: 2800000, guid: bc6b94518c0eb7a4791f2ed6c892d08c, type: 3}
+    normalMap: {fileID: 2800000, guid: 7f628aeacaed4c4428a67d35c564d3ba, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 61b1e9206bad34a4eb2473bb209fb4d1, type: 2}
+  - name: CarpetNylon_Circular
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 42
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 95a160f5b518371489bf799b9aca081d, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 35f2341f828c9554787bb46e673a8349, type: 3}
+    normalMap: {fileID: 2800000, guid: 0961182dc24d6e94d9363ca48c093bda, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 591217bcb867abe4d8b3071da390d5ab, type: 2}
+  - name: CarpetNylon_Cube
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 43
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: fec1d0d5388b00b469c3690620499f53, type: 3}
+    roughnessMap: {fileID: 2800000, guid: d09dcbb031b113446941384e80da95fa, type: 3}
+    normalMap: {fileID: 2800000, guid: fec1e8bd06898af46981165a248a7d00, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: ccc62aa04708b214e8a17fc1b658e27a, type: 2}
+  - name: CarpetNylon_Hexagon
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 44
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 83a84a6d726a2f84590a937d59e5e498, type: 3}
+    roughnessMap: {fileID: 2800000, guid: a132e299465bd3a45b5ff82ec73aeade, type: 3}
+    normalMap: {fileID: 2800000, guid: 75d6d4c9e8831334f99a1153f0cf5968, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 0eae6450e040cc945b0f6c9d270bf148, type: 2}
+  - name: CarpetNylon_Rectangle
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 45
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 4fee3038dc138e64b8a036cc72cfa003, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 5aea8c9fc3931f344bcc0d7e449828dc, type: 3}
+    normalMap: {fileID: 2800000, guid: 70a0051472f158d43b0505fa7c81b513, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 3c7cd5cdf6c247e4795710be19f59c22, type: 2}
+  - name: CarpetNylon_Rectangle_V2
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 46
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 08e70ceeaeebf4e4ca0a2194e5c34497, type: 3}
+    roughnessMap: {fileID: 2800000, guid: a1d3da5c83d42464aa9a1d32501f8202, type: 3}
+    normalMap: {fileID: 2800000, guid: 0779c9719dd1bbd419cbc25af6f85b62, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: e9c77baa52a4a2a4fb3f40ee48443611, type: 2}
+  - name: CarpetNylon_Snake
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 47
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 46915b6886736aa4ba3cb85b0619fd1d, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 5d66f699ff019af43b1bf49e661f9663, type: 3}
+    normalMap: {fileID: 2800000, guid: 162bbf24f0527e342a6597f41a1dddd6, type: 3}
+    color: {r: 1, g: 0.9490196, b: 0.8666667, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 2dc8511a92178364c87e417496585ccf, type: 2}
+  - name: CarpetNylon_SquareTriangle
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 48
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 3f50d3e409975d148b71fb4201b4b422, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 99cb1a4f41b2de44f890c206c6139a6e, type: 3}
+    normalMap: {fileID: 2800000, guid: c5d3d02a290a93340a97a7abb903cd49, type: 3}
+    color: {r: 1, g: 0.8901961, b: 0.7294118, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: cf24bc7c9f592944780acbb90fc17065, type: 2}
+  - name: CarpetNylon_TicTacToe
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 49
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: eecee05ada4967148aa2211f90bf0f1f, type: 3}
+    roughnessMap: {fileID: 2800000, guid: fdeba2e0721d45f43bfa63d25f6d94ae, type: 3}
+    normalMap: {fileID: 2800000, guid: 1b2c85443723e7b419795ebdbcc82d34, type: 3}
+    color: {r: 1, g: 0.8901961, b: 0.7294118, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 9d68fcdee28460f489b3b3b6fcddb97c, type: 2}
+  - name: CarpetNylon_Zigzag
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 50
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: ab1ef5c7ae8393d4f93425447457cfae, type: 3}
+    roughnessMap: {fileID: 2800000, guid: a5b86ccf6fa3a894a86e3128c43e76c0, type: 3}
+    normalMap: {fileID: 2800000, guid: 3ac6f4e33df66024fb3524bc38a25012, type: 3}
+    color: {r: 1, g: 0.8901961, b: 0.7294118, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 0230d83d26478a942a55ec24676b8586, type: 2}
+  - name: OrangeConcrete
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 51
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 5a1d24a02c6249a4ba0ef682eacbedf2, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 0.9843137, g: 0.9647059, b: 0.7254902, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 56224c615493f2a43a74566348e67ba4, type: 2}
+  - name: BlueConcrete
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 52
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 5cd1b03245b076444aa990cac81cfd2a, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 0.92941177, g: 0.92941177, b: 0.92941177, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: d963e7d5064137c40874c54e7399f7ae, type: 2}
+  - name: GreenConcrete
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 53
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 742b5a0b7d3c8bd4dab2c2c7eae47428, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 0.8117647, g: 0.74509805, b: 0.64705884, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 6a816e0cf25c1d8449b4f4b64b04bdea, type: 2}
+  - name: YellowConcrete
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 54
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 00907e4ad0331c048869c695626438fe, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 1, g: 0.8, b: 0.5647059, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: a249279765e63184685f13829ac93141, type: 2}
+  - name: PurpleConcrete
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 55
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: d1e5284856a866849a40061392b40a20, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 1, g: 0.9529412, b: 0.7882353, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 8678d131d842fc040bfd0b40942bb7a6, type: 2}
+  - name: RedConcrete
+    mainNameText: Floor YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 56
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 06ac7634aaf570043bc41e696298db5c, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 0.9292453, g: 0.9292453, b: 0.9292453, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 321263db541efe74799021800e3ed6c7, type: 2}
+  m_WallDecoDataList:
+  - name: Wall 1
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 1
+    price: 0
+    showBar: 1
+    mainTexture: {fileID: 2800000, guid: 74948da33e39b5142b5dca243b034e83, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 56e6fb3ac7124cd40a245b3bc2f10eab, type: 3}
+    normalMap: {fileID: 0}
+    color: {r: 0.5773585, g: 0.5105209, b: 0.38236377, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 9f07c1a1489b875458e25874990dbdc4, type: 2}
+  - name: Concrete
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 2
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 033d017d1f13ea14a82614f19456a2e4, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 322f6bcfe0e66624db86b5fe625e4e40, type: 3}
+    normalMap: {fileID: 2800000, guid: 1f7e12d6b2372874a821a10c0929542b, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 84cc98364d3445844b8a62de67463174, type: 2}
+  - name: Asphalt
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 3
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 5616f2fcb32988f4eaab1529ca2d9fb0, type: 3}
+    roughnessMap: {fileID: 2800000, guid: ba89fa372b01c174b99dfcf54a6f29c3, type: 3}
+    normalMap: {fileID: 2800000, guid: 7893112e4526b4b4c80ac2708ef2d2ae, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.184
+    icon: {fileID: 21300000, guid: 1529f94741f074546961f1611c9832d3, type: 2}
+  - name: SmoothWood
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 4
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 915d63bb8639732489a2481f1e693c9b, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 915d63bb8639732489a2481f1e693c9b, type: 3}
+    normalMap: {fileID: 2800000, guid: 266f15f2f6eb22c47ad7b0dbd6c55609, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.184
+    icon: {fileID: 21300000, guid: fd42708b77f76e941a8666cb3bb32f21, type: 2}
+  - name: Wood_Board
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 5
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 36e71fbca3ecbfa4a938c26bc720aac2, type: 3}
+    roughnessMap: {fileID: 2800000, guid: e080b4dbe41d3ca48ba71a46c20e636b, type: 3}
+    normalMap: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: a42dd41e234cf884bbb8e2671ec9d225, type: 2}
+  - name: Wood_Planks
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 6
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 637aeb11253354644937aeb0198aec12, type: 3}
+    roughnessMap: {fileID: 2800000, guid: ddac02d996fed634cb2d210ac0ca93ca, type: 3}
+    normalMap: {fileID: 2800000, guid: 8d664b7cd4fbfe5429d851640afaa77e, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: 031d88ef8b433014eb00a5b995d43eaf, type: 2}
+  - name: BrickWall
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 7
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: ae1ddac30cef5e9438af72f378378012, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 322f6bcfe0e66624db86b5fe625e4e40, type: 3}
+    normalMap: {fileID: 2800000, guid: 30a6e15d622eea04abf0dd0d9b60632c, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: d8be6e8d47e91414caab0987b8f54340, type: 2}
+  - name: Marble_Square
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 8
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 8b8c4d3703c1ab94792cda958055f760, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 467ba4219f1f3464d8d7d88a1007cec3, type: 3}
+    normalMap: {fileID: 2800000, guid: ed9a0ec782b3cd549985df0f7a1107fa, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: a1aeb6f54bf93454bb5dc0b09630b2b5, type: 2}
+  - name: Carpet_Circular
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 9
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 6a66624b8aaeea146a9eec479acddcab, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 2f3eb123b4b8afa4b8523a3cd8034ded, type: 3}
+    normalMap: {fileID: 2800000, guid: 8d0f1a86f5e95b5499ddf0a4758f5c84, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 11e5735cde4d1f44a8fb126ca5a05c2e, type: 2}
+  - name: Carpet_Square
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 10
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: bd1c23db911779c44ac9aa05a86f2df8, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 19cd5c9273b417140a547766349366d6, type: 3}
+    normalMap: {fileID: 2800000, guid: d4a0ac7d62e83614cae49829f6d56d3e, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 9debe19d63496044fadcbfb625de0fd9, type: 2}
+  - name: Carpet_Zigzag
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 11
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: a523841ecb6df55408b042e3d8bec1ee, type: 3}
+    roughnessMap: {fileID: 2800000, guid: d6556e1a00f8e44459c548673f6b4731, type: 3}
+    normalMap: {fileID: 2800000, guid: 1ed2f20c40ce4994d83887035000d1f4, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: c61e537f36f19564eb3d00009656a7f4, type: 2}
+  - name: Tiles_Brick
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 12
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: bd669371cfcb5a14fbc8d872a0c3ca05, type: 3}
+    roughnessMap: {fileID: 2800000, guid: d43b2419284ddee4d8f54e0613c0592b, type: 3}
+    normalMap: {fileID: 2800000, guid: ced41f1cf6447484bb9112f981c7da31, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 2c05203c0d3e1a64dbd4d2fb0364855a, type: 2}
+  - name: Tiles_Diamond
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 13
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: ca78712e4a13ec44fb95385bb9b09479, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 051b68edb899a9343ab3799e5c438c2a, type: 3}
+    normalMap: {fileID: 2800000, guid: dd9508392d7b6c542a3bce78d2594c5e, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 07c0028c78b71ec45a410d4ee7bcc92a, type: 2}
+  - name: Tiles_Rectangle
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 14
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 6d8a2a35eb52a3f4f8c3d4d60d893c19, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 8e26ca7d6b114fb4a8b5db6d02ce829f, type: 3}
+    normalMap: {fileID: 2800000, guid: 39e4d5bef0a24cb4c9a2de43f4104702, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: e76dd70ea82c3b14986bcb4e643edc4f, type: 2}
+  - name: Tiles_Square
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 15
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 4b8c7be9ea11bc845aa4230ba50d59da, type: 3}
+    roughnessMap: {fileID: 2800000, guid: c0191bb3135ba484fb30b29dff44f9b4, type: 3}
+    normalMap: {fileID: 2800000, guid: a79405d45c47c5b42b426122e0fabb26, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: dac24d8d317fe794ca58e7ecba121f41, type: 2}
+  - name: Vinyl_Diamond_V1
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 16
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 3a42d697d6c75544e97acfa308da2a10, type: 3}
+    roughnessMap: {fileID: 2800000, guid: b2bd8c2a325ea9047abc7745b11879a1, type: 3}
+    normalMap: {fileID: 2800000, guid: 33d216031e2d03f4e830effebd380f95, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 1e4f58523987f464b91272c8b26c447f, type: 2}
+  - name: Vinyl_Diamond_V2
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 17
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 70982a0f5f3dcdf46bb4e62f89d46d1f, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 7109d8ee14095604bb51ecb1e0f36cb4, type: 3}
+    normalMap: {fileID: 2800000, guid: 50b6296685d24fe488276f68b5fcb54e, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: edd4fcfe697e00d45ba378c8cc018e7a, type: 2}
+  - name: Vinyl_Diamond_V3
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 18
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 483cb428139f2d748a05234bf5d889c5, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 283b883c7565de14e909ed32b85118bc, type: 3}
+    normalMap: {fileID: 2800000, guid: 472f968654d171643b5e7b3b89be0b49, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: b34f3f9b0769df3489251c6d050aefad, type: 2}
+  - name: Vinyl_Triangle_V1
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 19
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 2a02420d811c49348bdc9343adecac97, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 9401c3a3ea649164693b78375520b1cd, type: 3}
+    normalMap: {fileID: 2800000, guid: 050b55908b3f67842b2f2927212909f7, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 232d3fea797033b469af76027e1650c9, type: 2}
+  - name: Vinyl_Triangle_V2
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 20
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: d9137453a6ebcda4eaec0ed69662f72d, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 86280124731eae040b3ea981c2589644, type: 3}
+    normalMap: {fileID: 2800000, guid: e7ce049eb6a714a45b7199d253e3d0d2, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: cd90f692a2474644eb68331f763d35c8, type: 2}
+  - name: Vinyl_Triangle_V3
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 21
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 11b1891e147821b45af7a0b7a6f5db3a, type: 3}
+    roughnessMap: {fileID: 2800000, guid: d51f9b25b6096d243ada3e6fa09a3a9b, type: 3}
+    normalMap: {fileID: 2800000, guid: cbbfc6e1951c54f43ac61fe3527ec621, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 881e461b5d044594f88d8d6c545d21cb, type: 2}
+  - name: Vinyl_Triangle_V4
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 22
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: b4aabb9d40880cc4592fc1425d13a886, type: 3}
+    roughnessMap: {fileID: 2800000, guid: a1bdef8b1c6f9e54c819bc62a7d2bd16, type: 3}
+    normalMap: {fileID: 2800000, guid: 0959433cafa797c46a21170fda9ba321, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: b7b46c9bbe8e477439f1d3008d98e66e, type: 2}
+  - name: Concrete_Wall
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 23
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 29f64b2861ef0c84e978854de700a67a, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 0d761c5a015ebc242ad053fef2a99bd1, type: 3}
+    normalMap: {fileID: 2800000, guid: 673a2f75b2e6eb74999779384878466f, type: 3}
+    color: {r: 0.93333334, g: 0.9098039, b: 0.8666667, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: c4bd167c492cd3146a4f390c37a16ca4, type: 2}
+  - name: Cushion_Rectangle
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 24
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 6d55645caea78c74b961030d14a2c09f, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 0b8a9d134d978ac46b0922f05be1ebb6, type: 3}
+    normalMap: {fileID: 2800000, guid: c1e7e839df8dcdf41879a098b5206c8e, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: 2b5e0ceb88dcea147beb251bfca117bd, type: 2}
+  - name: Glitter
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 25
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 694b197fa370d8d4ea28bc651da4bce5, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 307ed202ef969544aaa2dff2ad0d78a2, type: 3}
+    normalMap: {fileID: 2800000, guid: 46914b7e847db894985acda37cdfff3e, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 59476a54e57c387418bbc558f4a12553, type: 2}
+  - name: Cushion_RectangleVerticle
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 26
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: c6f5fcce0411b5647bd99509f95736d8, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 420d89927106d444191a870dbe0f310a, type: 3}
+    normalMap: {fileID: 2800000, guid: 17dce794f2706db4684cbc61a608c24f, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.2
+    icon: {fileID: 21300000, guid: d878ded99d86eb748988c9896849e4a3, type: 2}
+  - name: Marble_Wall
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 27
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 8a90afeedb680e041bb807f846dc1c3f, type: 3}
+    roughnessMap: {fileID: 2800000, guid: a13db338884065149bb6b43bc8f5c999, type: 3}
+    normalMap: {fileID: 2800000, guid: 3f03c544950f7e04ba2a841194aa06e5, type: 3}
+    color: {r: 0.92941177, g: 0.8745098, b: 0.8156863, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: 3fe4c6137edb4354ba9f9b738d3f1e5a, type: 2}
+  - name: Marble_Leaf
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 28
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: d753dd15c166e3740b86e74e63f1e0aa, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 91b72ee5f28d0fc4b8355f2075912fca, type: 3}
+    normalMap: {fileID: 2800000, guid: 1902e2757e2ef1e4daa095ede3fad161, type: 3}
+    color: {r: 0.92941177, g: 0.8745098, b: 0.8156863, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 91a68c9e54eb3d440be652c7f32ee721, type: 2}
+  - name: Partition_Panel
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 29
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 2d305fbc77c7ca841a234b00115963cf, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 18262cd0c0a8e2a4eb0ca029f32641ee, type: 3}
+    normalMap: {fileID: 2800000, guid: 477a2ed42b6697642ac67e2b13a0a48f, type: 3}
+    color: {r: 0.92941177, g: 0.8745098, b: 0.8156863, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: b7826298ee5f98f43af034a6c43cba1e, type: 2}
+  - name: SlateStone
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 30
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: ae6dbd30cdf5f6c4e84ea532fa159293, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 50297785a8be31845901bd396969034e, type: 3}
+    normalMap: {fileID: 2800000, guid: 8438a37580785aa4a90da795946071f2, type: 3}
+    color: {r: 0.92941177, g: 0.8745098, b: 0.8156863, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 9178770bd39aa624ba9d8b965810c862, type: 2}
+  - name: Smooth_Cement
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 31
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 68877ef9bca86494a80542ece0523efd, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 0.92941177, g: 0.8745098, b: 0.8156863, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: f00fc818294d22d42a18b8abd60d414f, type: 2}
+  - name: Sound_Proof_V1
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 32
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 58d4ef925cd005943b954fe68d87ee30, type: 3}
+    roughnessMap: {fileID: 2800000, guid: f8e31eb56e3d744429fe8481411dac82, type: 3}
+    normalMap: {fileID: 2800000, guid: 24fe41a963c04d146b64edc54e387255, type: 3}
+    color: {r: 0.92941177, g: 0.8745098, b: 0.8156863, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 464d5881c72debf46910446834eb7bf0, type: 2}
+  - name: Sound_Proof_V2
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 33
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: ea907b73c2d9b1a4ab1ee87209c0bdbb, type: 3}
+    roughnessMap: {fileID: 2800000, guid: c43c350003dbb94469691db744f49677, type: 3}
+    normalMap: {fileID: 2800000, guid: ca9f7396cf93fdc4daf633305c0bc49f, type: 3}
+    color: {r: 0.92941177, g: 0.8745098, b: 0.8156863, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: bda641c25d5b7c34b84aa5a03428aed1, type: 2}
+  - name: Terrazzo
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 34
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 109d59f6963bb74488a8764ea2a3bb55, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 00be71c5b9df5244da1e2a2b3933af85, type: 3}
+    normalMap: {fileID: 2800000, guid: 79b614552ea3f5345bdd76e5b5f3db05, type: 3}
+    color: {r: 0.92156863, g: 0.89411765, b: 0.8392157, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: a9b4b961168015e41bede558b6561126, type: 2}
+  - name: Terrazzo_V2
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 35
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 5f1c122b101e70040a2b30412da0a97e, type: 3}
+    roughnessMap: {fileID: 2800000, guid: afeb42133e1d1984fb5110274098ac49, type: 3}
+    normalMap: {fileID: 2800000, guid: 1829958be6739764587899da62eb3f4a, type: 3}
+    color: {r: 0.92156863, g: 0.89411765, b: 0.8392157, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: 076ea806913fd2448a1d772077cd4698, type: 2}
+  - name: Terrazzo_V3
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 36
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 01f002045aa3a8040bc353729ee07303, type: 3}
+    roughnessMap: {fileID: 2800000, guid: a2207b69543768b4e936eba56b8665b4, type: 3}
+    normalMap: {fileID: 2800000, guid: 2d3a4b86ea1fa634780c6a713f89d6c8, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: 536c1a00579da6743bad0ba02de5dd81, type: 2}
+  - name: Terrazzo_V4
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 37
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 6dd4cf51df2fb0d46827924ac357eafc, type: 3}
+    roughnessMap: {fileID: 2800000, guid: cac92807fcedfc041a1eaf795d14b204, type: 3}
+    normalMap: {fileID: 2800000, guid: 785983b07ab6a7f478bd3e77afac1040, type: 3}
+    color: {r: 0.93333334, g: 0.9098039, b: 0.8666667, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 1ba391441afa168419c4217d814c5ee1, type: 2}
+  - name: Terrazzo_Wall
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 38
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: a7b49d83f67e3e246b2c56b77379ca81, type: 3}
+    roughnessMap: {fileID: 2800000, guid: d3f7da7c5d686444e8e9c072babbc4e4, type: 3}
+    normalMap: {fileID: 2800000, guid: 395a8322ae6af564c8d82a47bc87190b, type: 3}
+    color: {r: 0.93333334, g: 0.9098039, b: 0.8666667, a: 1}
+    smoothness: 1
+    icon: {fileID: 21300000, guid: 38f38db528780bf4eab5d24d525bdc4d, type: 2}
+  - name: Tiles_Cement
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 39
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: be0fc0739dd98034cb71decc8e6da7b5, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 9f8b8ebec1b32694485dfe1a04f4ffd2, type: 3}
+    normalMap: {fileID: 2800000, guid: 4f4ac3b8aa660fe49abedc691abe2f19, type: 3}
+    color: {r: 0.93333334, g: 0.9098039, b: 0.8666667, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 6c8fe6023df678840b5daa7fefb7a5d7, type: 2}
+  - name: Tiles_Concrete
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 40
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: a15759a17a82b2541afa6a583336bda9, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 5078aeefa5f816840acc22e4c0136b21, type: 3}
+    normalMap: {fileID: 2800000, guid: 6cd4ba7f26b50be469eb360e89572e0b, type: 3}
+    color: {r: 0.93333334, g: 0.9098039, b: 0.8666667, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 581902b21060905428c4c8bda173cb9c, type: 2}
+  - name: Tiles_BrickStone
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 41
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 5eec4af236acb8c4ebf84372c2e9fc0f, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 2b6ce411124b26842a8163b1b73ef1cc, type: 3}
+    normalMap: {fileID: 2800000, guid: d0608d77624e8d3428653dcaf711fca7, type: 3}
+    color: {r: 0.93333334, g: 0.9098039, b: 0.8666667, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: aa21dcb53b111d8428c71a7d0059619f, type: 2}
+  - name: Tiles_Hexagon
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 42
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: a7e102afef888744fac386c1780899ca, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 7d6ed9b0c35f0ab4e9c430e105fc3392, type: 3}
+    normalMap: {fileID: 2800000, guid: a4d14423dd5f2e04f9389a4440afdcb2, type: 3}
+    color: {r: 0.93333334, g: 0.9098039, b: 0.8666667, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: 6722c13a0122cf148b2d3c1a4e8dfbd6, type: 2}
+  - name: Vinyl_Brick
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 43
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 4f9de13e71bdd2042ba38448740c6880, type: 3}
+    roughnessMap: {fileID: 2800000, guid: ba019e266a0514842b49edb33145d568, type: 3}
+    normalMap: {fileID: 2800000, guid: b04c88bed2e7e9848adddc89223b9df7, type: 3}
+    color: {r: 1, g: 0.9882353, b: 0.9372549, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: 1fe0633a321ac764bbfcd7a680febf33, type: 2}
+  - name: Vinyl_Circle
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 44
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 7f557c45717287347a5bd105319e20b5, type: 3}
+    roughnessMap: {fileID: 2800000, guid: b6f64cbc4876b9c49bc4172e6f496c2e, type: 3}
+    normalMap: {fileID: 0}
+    color: {r: 1, g: 0.9882353, b: 0.9372549, a: 1}
+    smoothness: 1
+    icon: {fileID: 21300000, guid: 08dd69ccaff2b184a9dd05529dbd46a5, type: 2}
+  - name: Vinyl_DNA
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 45
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 879aabe94fd946a4488223152c3e40a6, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 8351880f86457d54f8f201d9b383b2d1, type: 3}
+    normalMap: {fileID: 2800000, guid: 3e82d38e7458c4c4a9bd360fad11c720, type: 3}
+    color: {r: 1, g: 0.9882353, b: 0.9372549, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: f24d2a9b93c7ddc4ca2f8bac90067212, type: 2}
+  - name: Vinyl_MetallicStripes
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 46
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 4c5dc0f7f5d9fc840a40bffd94670273, type: 3}
+    roughnessMap: {fileID: 2800000, guid: bbabd7190a38bb649a5e2785746f30e6, type: 3}
+    normalMap: {fileID: 2800000, guid: bf9b71a75c37a5043ac0ddb641c5a87e, type: 3}
+    color: {r: 1, g: 0.9882353, b: 0.9372549, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: dc480feb00c062a4e9ab16eb1602d729, type: 2}
+  - name: Vinyl_Stripe
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 47
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: d4dfacb9d1c5176448046d7c707088db, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 53d6b733adb64f945b9de3d8144f8d89, type: 3}
+    normalMap: {fileID: 2800000, guid: 485b713cbfe227949b9f49441c67429e, type: 3}
+    color: {r: 1, g: 0.9882353, b: 0.9372549, a: 1}
+    smoothness: 1
+    icon: {fileID: 21300000, guid: f4f9092987238024ca8f1405d721b34d, type: 2}
+  - name: Vinyl_StripedBranch
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 48
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 12f0b6942eebe7b48af7a14716c6c103, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 89808c1b7bac33d48bd6da3b1cdfb9ed, type: 3}
+    normalMap: {fileID: 2800000, guid: 5e1b357d3d57fbf449edc9c9ebd524ef, type: 3}
+    color: {r: 1, g: 0.9882353, b: 0.9372549, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: 9a353b74c709aef429d2ddb804d59bcc, type: 2}
+  - name: Vinyl_Zebra
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 49
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 9a4bfb3f2c50b5543b4c9cb4d806118b, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 1f211cdd163f8fb45bbc8c48db65fa0f, type: 3}
+    normalMap: {fileID: 0}
+    color: {r: 1, g: 0.9882353, b: 0.9372549, a: 1}
+    smoothness: 1
+    icon: {fileID: 21300000, guid: c62b233b91134344299c668fdf1e5e4f, type: 2}
+  - name: White_Brick
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 50
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 883b90b1479c2da458bd592fff3a4159, type: 3}
+    roughnessMap: {fileID: 2800000, guid: b8d629a5163d7b24fa1b8d5643b7cd23, type: 3}
+    normalMap: {fileID: 2800000, guid: d601dc1b5c738de43a9ec26a5220970a, type: 3}
+    color: {r: 1, g: 0.98193496, b: 0.9292453, a: 1}
+    smoothness: 0.3
+    icon: {fileID: 21300000, guid: fcc4dd0aad846814e9ae9eb73bf365e8, type: 2}
+  - name: OrangeConcrete
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 51
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 5a1d24a02c6249a4ba0ef682eacbedf2, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 0.92941177, g: 0.92941177, b: 0.92941177, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 56224c615493f2a43a74566348e67ba4, type: 2}
+  - name: BlueConcrete
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 52
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 5cd1b03245b076444aa990cac81cfd2a, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 0.85490197, g: 0.85490197, b: 0.85490197, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: d963e7d5064137c40874c54e7399f7ae, type: 2}
+  - name: GreenConcrete
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 53
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 742b5a0b7d3c8bd4dab2c2c7eae47428, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 0.7019608, g: 0.6784314, b: 0.6431373, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 6a816e0cf25c1d8449b4f4b64b04bdea, type: 2}
+  - name: YellowConcrete
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 54
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 00907e4ad0331c048869c695626438fe, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 0.8117647, g: 0.69411767, b: 0.5529412, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: a249279765e63184685f13829ac93141, type: 2}
+  - name: PurpleConcrete
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 55
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: d1e5284856a866849a40061392b40a20, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 8678d131d842fc040bfd0b40942bb7a6, type: 2}
+  - name: RedConcrete
+    mainNameText: Wall YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 56
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 06ac7634aaf570043bc41e696298db5c, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 321263db541efe74799021800e3ed6c7, type: 2}
+  m_WallBarDecoDataList:
+  - name: Wall Bar 1
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 0bcf1bec0b042744faaf0b79598b8cf2, type: 3}
+    roughnessMap: {fileID: 2800000, guid: ba89fa372b01c174b99dfcf54a6f29c3, type: 3}
+    normalMap: {fileID: 0}
+    color: {r: 0.5924529, g: 0.5665964, b: 0.5488572, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 0}
+  - name: Wall Bar 2 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  - name: Wall Bar 3 empty
+    mainNameText:
+    replaceNameXXXText:
+    replaceNameYYYText:
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 0}
+    roughnessMap: {fileID: 0}
+    normalMap: {fileID: 0}
+    color: {r: 0, g: 0, b: 0, a: 1}
+    smoothness: 1
+    icon: {fileID: 0}
+  m_CeilingDecoDataList:
+  - name: Ceiling 1
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 1
+    price: 0
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 783f7b9a949c572488f0b37473e5400c, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 322f6bcfe0e66624db86b5fe625e4e40, type: 3}
+    normalMap: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0
+    icon: {fileID: 21300000, guid: 2b820bbb823b3a4438b43bae45ee1db6, type: 2}
+  - name: SquareTile
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 2
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 5d322505dae9ffc488fbd156bf7f1511, type: 3}
+    roughnessMap: {fileID: 2800000, guid: a39a2e959ce4b6f47802c57791af0887, type: 3}
+    normalMap: {fileID: 2800000, guid: 7f4eb547422473a4ca6ca6624794b415, type: 3}
+    color: {r: 0.7529412, g: 0.7764706, b: 0.7921569, a: 1}
+    smoothness: 0
+    icon: {fileID: 21300000, guid: 7712b80822e5dfd4298659c7e88d7683, type: 2}
+  - name: SmoothWood
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 3
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 915d63bb8639732489a2481f1e693c9b, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 915d63bb8639732489a2481f1e693c9b, type: 3}
+    normalMap: {fileID: 2800000, guid: 266f15f2f6eb22c47ad7b0dbd6c55609, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.184
+    icon: {fileID: 21300000, guid: fd42708b77f76e941a8666cb3bb32f21, type: 2}
+  - name: Wood_Board
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 4
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 36e71fbca3ecbfa4a938c26bc720aac2, type: 3}
+    roughnessMap: {fileID: 2800000, guid: e080b4dbe41d3ca48ba71a46c20e636b, type: 3}
+    normalMap: {fileID: 0}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: a42dd41e234cf884bbb8e2671ec9d225, type: 2}
+  - name: Wood_Panel_Thick
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 5
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: c8b0d3f22346aa0459b65299ad9a0776, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 907a393f110fdef46bdc56d33780f006, type: 3}
+    normalMap: {fileID: 2800000, guid: 363b2dd34cc8f304cbe3dd703f99461a, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: a13629038a81f3e44bd309f3125e57f9, type: 2}
+  - name: Wood_Panel_Thin
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 6
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: e84c63013430e47438a13e4df0365865, type: 3}
+    roughnessMap: {fileID: 2800000, guid: a56f6dc7f480659438914a6897a1234d, type: 3}
+    normalMap: {fileID: 2800000, guid: 0381e7268b005d64683bd568e716e5f7, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: ac730c948bdfccf459cb7e2ab5d0a533, type: 2}
+  - name: Ceiling_Rectangle
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 7
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: ceeee0af68cad2c4eb4ee99a1d5ba2c9, type: 3}
+    roughnessMap: {fileID: 2800000, guid: bcb95aa8516c0ac4db215016aacb4b79, type: 3}
+    normalMap: {fileID: 2800000, guid: 497930f644d5cac4dbd6eed15aab5b5c, type: 3}
+    color: {r: 0.7372549, g: 0.7254902, b: 0.6784314, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 454eb2fee786a7548ac8b7ce6a51dbc2, type: 2}
+  - name: Ceiling_Square
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 8
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: fb101f0d770463247b1c4eb4edfce359, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 26baa988f1b93194ca34584fbbf32842, type: 3}
+    normalMap: {fileID: 2800000, guid: 53147f48134722e479d52400063a7a08, type: 3}
+    color: {r: 0.7372549, g: 0.7254902, b: 0.6784314, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 110139f45c6c5cf48a736a58de929cfb, type: 2}
+  - name: Marble_Square
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 9
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 8b8c4d3703c1ab94792cda958055f760, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 467ba4219f1f3464d8d7d88a1007cec3, type: 3}
+    normalMap: {fileID: 2800000, guid: ed9a0ec782b3cd549985df0f7a1107fa, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: a1aeb6f54bf93454bb5dc0b09630b2b5, type: 2}
+  - name: Tiles_Brick
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 10
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: bd669371cfcb5a14fbc8d872a0c3ca05, type: 3}
+    roughnessMap: {fileID: 2800000, guid: d43b2419284ddee4d8f54e0613c0592b, type: 3}
+    normalMap: {fileID: 2800000, guid: ced41f1cf6447484bb9112f981c7da31, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 2c05203c0d3e1a64dbd4d2fb0364855a, type: 2}
+  - name: Tiles_Diamond
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 11
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: ca78712e4a13ec44fb95385bb9b09479, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 051b68edb899a9343ab3799e5c438c2a, type: 3}
+    normalMap: {fileID: 2800000, guid: dd9508392d7b6c542a3bce78d2594c5e, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 07c0028c78b71ec45a410d4ee7bcc92a, type: 2}
+  - name: Tiles_Rectangle
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 12
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 6d8a2a35eb52a3f4f8c3d4d60d893c19, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 8e26ca7d6b114fb4a8b5db6d02ce829f, type: 3}
+    normalMap: {fileID: 2800000, guid: 39e4d5bef0a24cb4c9a2de43f4104702, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: e76dd70ea82c3b14986bcb4e643edc4f, type: 2}
+  - name: Tiles_Square
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 13
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 4b8c7be9ea11bc845aa4230ba50d59da, type: 3}
+    roughnessMap: {fileID: 2800000, guid: c0191bb3135ba484fb30b29dff44f9b4, type: 3}
+    normalMap: {fileID: 2800000, guid: a79405d45c47c5b42b426122e0fabb26, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: dac24d8d317fe794ca58e7ecba121f41, type: 2}
+  - name: Vinyl_Diamond_V1
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 14
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 3a42d697d6c75544e97acfa308da2a10, type: 3}
+    roughnessMap: {fileID: 2800000, guid: b2bd8c2a325ea9047abc7745b11879a1, type: 3}
+    normalMap: {fileID: 2800000, guid: 33d216031e2d03f4e830effebd380f95, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 1e4f58523987f464b91272c8b26c447f, type: 2}
+  - name: Vinyl_Diamond_V2
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 15
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 70982a0f5f3dcdf46bb4e62f89d46d1f, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 7109d8ee14095604bb51ecb1e0f36cb4, type: 3}
+    normalMap: {fileID: 2800000, guid: 50b6296685d24fe488276f68b5fcb54e, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: edd4fcfe697e00d45ba378c8cc018e7a, type: 2}
+  - name: Vinyl_Diamond_V3
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 16
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 483cb428139f2d748a05234bf5d889c5, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 283b883c7565de14e909ed32b85118bc, type: 3}
+    normalMap: {fileID: 2800000, guid: 472f968654d171643b5e7b3b89be0b49, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: b34f3f9b0769df3489251c6d050aefad, type: 2}
+  - name: Vinyl_Triangle_V1
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 17
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 2a02420d811c49348bdc9343adecac97, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 9401c3a3ea649164693b78375520b1cd, type: 3}
+    normalMap: {fileID: 2800000, guid: 050b55908b3f67842b2f2927212909f7, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 232d3fea797033b469af76027e1650c9, type: 2}
+  - name: Vinyl_Triangle_V2
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 18
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: d9137453a6ebcda4eaec0ed69662f72d, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 86280124731eae040b3ea981c2589644, type: 3}
+    normalMap: {fileID: 2800000, guid: e7ce049eb6a714a45b7199d253e3d0d2, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: cd90f692a2474644eb68331f763d35c8, type: 2}
+  - name: Vinyl_Triangle_V3
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 19
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 11b1891e147821b45af7a0b7a6f5db3a, type: 3}
+    roughnessMap: {fileID: 2800000, guid: d51f9b25b6096d243ada3e6fa09a3a9b, type: 3}
+    normalMap: {fileID: 2800000, guid: cbbfc6e1951c54f43ac61fe3527ec621, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 881e461b5d044594f88d8d6c545d21cb, type: 2}
+  - name: Vinyl_Triangle_V4
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 20
+    price: 10000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: b4aabb9d40880cc4592fc1425d13a886, type: 3}
+    roughnessMap: {fileID: 2800000, guid: a1bdef8b1c6f9e54c819bc62a7d2bd16, type: 3}
+    normalMap: {fileID: 2800000, guid: 0959433cafa797c46a21170fda9ba321, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: b7b46c9bbe8e477439f1d3008d98e66e, type: 2}
+  - name: Ceiling_MetalBar
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 21
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 03b7829876faa2f498fb7205fb5b4da6, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 90cac1e70ac4f934d8cf320c3e31d9fa, type: 3}
+    normalMap: {fileID: 2800000, guid: 417a5e54d6d8f4b4baef0efba9ace76c, type: 3}
+    color: {r: 0.83137256, g: 0.8, b: 0.8, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: be4c02bd7e045584a9fca07f7caaf592, type: 2}
+  - name: Ceiling_Pad
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 22
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 05ea926b41f2ed941b1bea1d685054c0, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 41b145bb0c788614c888c1a39e50fe91, type: 3}
+    normalMap: {fileID: 2800000, guid: 1b12a29a426f6b24785ca2f41bf4ba71, type: 3}
+    color: {r: 0.76862746, g: 0.7372549, b: 0.7254902, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: b165e33a80cdb1a49a1aaec89d261f9b, type: 2}
+  - name: Ceiling_Plaster
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 23
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 51bbebadd6856614c8782fd6b562c399, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 9191544ec0ea47d46bf510c7f936dd62, type: 3}
+    normalMap: {fileID: 2800000, guid: 110bb31d594bbf745b2a6e3d25c23607, type: 3}
+    color: {r: 0.74509805, g: 0.74509805, b: 0.74509805, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 428ad42a5155dad4380c295509fb0872, type: 2}
+  - name: Ceiling_Vent
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 24
+    price: 5000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: cefc14350bff4ab44a066d1f46aa7090, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 7de4e2c9de3162643b32bdeb644f0905, type: 3}
+    normalMap: {fileID: 2800000, guid: dcc310a0653f61d4589959b6073ce780, type: 3}
+    color: {r: 0.74509805, g: 0.74509805, b: 0.74509805, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 738f4f03d0f13b84387d413cb865f49c, type: 2}
+  - name: Ceiling_Wood
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 25
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: d54fb5894f61c044a956eac734683ec3, type: 3}
+    roughnessMap: {fileID: 2800000, guid: cd4c4e21f41345f46a41bfb53bf4ff98, type: 3}
+    normalMap: {fileID: 2800000, guid: 7d14b1524fa77304881ff69a13a9b922, type: 3}
+    color: {r: 0.74509805, g: 0.74509805, b: 0.74509805, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 50a528d70666d934b96bb69fc8ea651a, type: 2}
+  - name: Ceiling_WoodBar
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 26
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 89cbef3b965eb5f4b810f03aca9a29e3, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 3df8d1d914b88b243ab9b47901383ef5, type: 3}
+    normalMap: {fileID: 2800000, guid: 969f9e6fd50d413468225495238a62ec, type: 3}
+    color: {r: 0.74509805, g: 0.74509805, b: 0.74509805, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 5753ba4f7bd870c4aa165a75ed84624b, type: 2}
+  - name: Ceiling_WoodHole
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 27
+    price: 2500
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 3d5adb603f8cdbd4894dc08f7980cc64, type: 3}
+    roughnessMap: {fileID: 2800000, guid: d16b8f9acdc7fe44bb178fa8fc9e833d, type: 3}
+    normalMap: {fileID: 2800000, guid: aebb467c8d9363442a446878806317bd, type: 3}
+    color: {r: 0.74509805, g: 0.74509805, b: 0.74509805, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: e80d404092cabbf4fb013fdbe9d5e23e, type: 2}
+  - name: OrangeConcrete
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 28
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 5a1d24a02c6249a4ba0ef682eacbedf2, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 56224c615493f2a43a74566348e67ba4, type: 2}
+  - name: BlueConcrete
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 29
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 5cd1b03245b076444aa990cac81cfd2a, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: d963e7d5064137c40874c54e7399f7ae, type: 2}
+  - name: GreenConcrete
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 30
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 742b5a0b7d3c8bd4dab2c2c7eae47428, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 0.7019608, g: 0.6784314, b: 0.6431373, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 6a816e0cf25c1d8449b4f4b64b04bdea, type: 2}
+  - name: YellowConcrete
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 31
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 00907e4ad0331c048869c695626438fe, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 0.7647059, g: 0.6784314, b: 0.6313726, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: a249279765e63184685f13829ac93141, type: 2}
+  - name: PurpleConcrete
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 32
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: d1e5284856a866849a40061392b40a20, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 8678d131d842fc040bfd0b40942bb7a6, type: 2}
+  - name: RedConcrete
+    mainNameText: Ceiling YYY
+    replaceNameXXXText:
+    replaceNameYYYText: 33
+    price: 1000
+    showBar: 0
+    mainTexture: {fileID: 2800000, guid: 06ac7634aaf570043bc41e696298db5c, type: 3}
+    roughnessMap: {fileID: 2800000, guid: 57972b89e2313dd459e7f16cd4669ab5, type: 3}
+    normalMap: {fileID: 2800000, guid: 557e521d255263a479f1a8bec94b473d, type: 3}
+    color: {r: 1, g: 1, b: 1, a: 1}
+    smoothness: 0.1
+    icon: {fileID: 21300000, guid: 321263db541efe74799021800e3ed6c7, type: 2}
+  m_PosterDecoList: 0100000002000000030000000400000005000000060000000700000008000000090000000a0000000b0000000c0000000d0000000e0000000f000000100000001100000012000000130000001400000015000000160000001700000018000000190000001a0000001b0000001c0000001d0000001e0000001f000000200000002100000022000000230000002400000025000000260000002700000028000000290000002a0000002b0000002c0000002d0000002e0000002f000000300000003100000032000000330000003400000035000000360000003700000038000000390000003a0000003b0000003c0000003d0000003e0000003f0000004000000041000000420000004300000044000000450000004600000047000000480000008100000082000000830000008400000085000000860000008700000088000000890000008a0000008b0000008c0000008d0000008e0000008f000000900000009100000092000000930000009400000095000000960000009700000098000000990000009a0000009b0000009c0000009d0000009e0000009f000000a0000000a1000000a2000000a3000000a4000000a5000000a6000000a7000000a8000000a9000000aa000000ab000000ac000000ad000000ae000000af000000b0000000b1000000b2000000b3000000b4000000b5000000b6000000b7000000
+  m_OtherDecoList: 5d0000005e0000005f0000006000000067000000680000005c000000490000004e0000004f00000050000000510000005600000057000000580000005a00000053000000550000005200000054000000610000005b0000006900000062000000650000006600000064000000630000004c0000004d0000004b0000004a0000006a0000006b000000590000006c0000006d0000006e0000006f000000700000007100000072000000730000007400000075000000760000007700000078000000790000007a0000007b0000007c0000007d0000007e0000007f00000080000000

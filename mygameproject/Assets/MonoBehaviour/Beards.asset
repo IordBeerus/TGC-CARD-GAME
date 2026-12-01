@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba0d19e247e26043fb0e53fe74aef089, type: 3}
+  m_Name: Beards
+  m_EditorClassIdentifier:
+  Hairstyles:
+  - Mesh: {fileID: 0}
+    Name: None
+    ShadowMap: {fileID: 2800000, guid: 67cb4bb7dd5cab44989bfa7fb38ceac3, type: 3}
+    AddCopyPoseScript: 0
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: f67800a7a6b45ab4ebab48f803e76744, type: 2}
+    Name: Beard_01
+    ShadowMap: {fileID: 2800000, guid: b96e381b01b033a46b49f6a26ed9c6dd, type: 3}
+    AddCopyPoseScript: 0
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: 98c06374d5f46224180ef865c51bbc9b, type: 2}
+    Name: Beard_02
+    ShadowMap: {fileID: 2800000, guid: d8337714180692049b77af9aa4b99550, type: 3}
+    AddCopyPoseScript: 0
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: 02f2cae5c48b1074fbf571c3f1e87442, type: 2}
+    Name: Beard_03
+    ShadowMap: {fileID: 2800000, guid: 37c3b49c36d4ef8469e5c2f409974ff0, type: 3}
+    AddCopyPoseScript: 0
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: 7b663b381a83452439bc6ac9d2ce97de, type: 2}
+    Name: Beard_04
+    ShadowMap: {fileID: 2800000, guid: d7a315c2f6a63ef459ea84bbefdd4b75, type: 3}
+    AddCopyPoseScript: 0
+    Icon: {fileID: 0}
+  ShadowMapProperty: _Beard_Shadow_Map
+  TintProperty: _Hair_Tint

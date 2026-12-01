@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba0d19e247e26043fb0e53fe74aef089, type: 3}
+  m_Name: Hair_MOptimized
+  m_EditorClassIdentifier:
+  Hairstyles:
+  - Mesh: {fileID: 0}
+    Name: None
+    ShadowMap: {fileID: 2800000, guid: 67cb4bb7dd5cab44989bfa7fb38ceac3, type: 3}
+    AddCopyPoseScript: 0
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: e5fb47dcc6a824a49b4666f2bf2729e7, type: 2}
+    Name: Side_Part_01
+    ShadowMap: {fileID: 2800000, guid: 7d0f6bf692f786945a761910ec0c6131, type: 3}
+    AddCopyPoseScript: 0
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: 3ad3607826d9f8e41a02e3937faf7193, type: 2}
+    Name: Side_Part_02
+    ShadowMap: {fileID: 2800000, guid: 56b51451f7288034dbe9947896be5227, type: 3}
+    AddCopyPoseScript: 0
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: ee90c64868b7ddb4ba8c1767fa3de0c0, type: 2}
+    Name: Long_01
+    ShadowMap: {fileID: 2800000, guid: 0595ec0a631db6743b07d13197a4dc33, type: 3}
+    AddCopyPoseScript: 1
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: 42514cb88fc976c4096d39a61036dcd9, type: 2}
+    Name: Short_Middle_Part_01
+    ShadowMap: {fileID: 2800000, guid: 4b08dfb661fc61440857c92e8c3e833c, type: 3}
+    AddCopyPoseScript: 0
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: 4bd7a9424ef12d5418d1b5428e9e3f25, type: 2}
+    Name: Short_Fringe_01
+    ShadowMap: {fileID: 2800000, guid: e91e22603ecfcd54f90bc599dbace35b, type: 3}
+    AddCopyPoseScript: 0
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: 0e13d0b1c8b51aa4290da30050e0f606, type: 2}
+    Name: Receded_01
+    ShadowMap: {fileID: 2800000, guid: f6a8c6d6d205a554db7da46ad1b67c98, type: 3}
+    AddCopyPoseScript: 0
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: 9b6f246d531c8d249b57d49c25cc5ae6, type: 2}
+    Name: Afro_Short_01
+    ShadowMap: {fileID: 2800000, guid: 3473bbfc767fda145b9c06f32cbb2992, type: 3}
+    AddCopyPoseScript: 0
+    Icon: {fileID: 0}
+  - Mesh: {fileID: 1709254077376921, guid: 9b6f246d531c8d249b57d49c25cc5ae6, type: 2}
+    Name: Afro_Curl_01
+    ShadowMap: {fileID: 2800000, guid: 1ecc5a1725c79fc4baf20ea5a7c697e3, type: 3}
+    AddCopyPoseScript: 1
+    Icon: {fileID: 0}
+  ShadowMapProperty: _Hair_Shadow_Map
+  TintProperty: _Hair_Tint

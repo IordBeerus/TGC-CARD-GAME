@@ -1,0 +1,652 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bb80a70dd5f65ef4ede3e27373372d50, type: 3}
+  m_Name: Text_ScriptableObject
+  m_EditorClassIdentifier:
+  m_RandomName1:
+  - Keze
+  - Ze
+  - muu
+  - Murill
+  - Xander
+  - Draco
+  - his
+  - Fyhkht
+  - neo
+  - Kxnxn
+  - Yami
+  - Iurik
+  - Jar
+  - T
+  - Osc
+  - Bear
+  - Pr
+  - Rage
+  - Kaz
+  - Grey
+  - Razo
+  - High
+  - Term
+  - Ghos
+  - Ras
+  - Yet
+  - Piee
+  - Drey
+  - Poe
+  - Djch
+  - Roy
+  - Roli
+  - lul
+  - Drade
+  - Dub
+  - Fabi
+  - Bud
+  - Zex
+  - Ha
+  - poe
+  m_RandomName2:
+  - nia
+  - min
+  - br
+  - troper
+  - rhu
+  - hf
+  - warcio
+  - ben
+  - mg
+  - hawk
+  - bch
+  - of
+  - mon
+  - one
+  - ling
+  - tr18
+  - cal
+  - casaba
+  - ter
+  - kri
+  - bott
+  - jay
+  - cross
+  - dot
+  - zomdo
+  - dwd
+  - js
+  - jeks
+  - t
+  - b
+  m_RandomName3:
+  - gran
+  - win
+  - bud
+  - men
+  - gen
+  - time
+  - ronus
+  - mons
+  - king
+  - ing
+  - na
+  - bawl
+  - Plazs
+  - sen
+  - eks
+  - fttv
+  - TV
+  - mund
+  - deude
+  - dood
+  - exel
+  - kunin
+  - uq
+  - ske
+  - ime
+  - t
+  - g
+  - to
+  - bb
+  - o
+  m_CardExpansionNameList:
+  - Tetramon Base
+  - Tetramon Destiny
+  - Tetramon Ghost
+  - Tetramon Ascension
+  - Tetramon Ascension
+  - Tetramon Ascension
+  - Tetramon Ascension
+  - Tetramon Ascension
+  m_CurrencyMaterialList:
+  - {fileID: 2100000, guid: b7661a298fda67e4cb673ad48d10b549, type: 2}
+  - {fileID: 2100000, guid: 18f65fdbe231fe84798e305af0638a9e, type: 2}
+  - {fileID: 2100000, guid: b014eb36afe4f2745b369979127f5bd2, type: 2}
+  - {fileID: 2100000, guid: c0920321fea37b848b0e75a68101ad66, type: 2}
+  - {fileID: 2100000, guid: d5de46c3bb5108449979146b6545a4f0, type: 2}
+  - {fileID: 2100000, guid: df53c2d69550cc342907edf2cbfff545, type: 2}
+  - {fileID: 2100000, guid: 068c58d0752f4554cb3fdea9439d18a1, type: 2}
+  - {fileID: 2100000, guid: 32ec654f95b149b4fb20a74632747ab2, type: 2}
+  m_PriceChangeTypeTextList:
+  - name: Common pack and card price might XXX
+    priceChangeType: 0
+  - name: Rare pack and card price might XXX
+    priceChangeType: 1
+  - name: Epic pack and card price might XXX
+    priceChangeType: 2
+  - name: Legendary pack and card price might XXX
+    priceChangeType: 3
+  - name: Rare, Epic or Legendary pack and card price might XXX
+    priceChangeType: 4
+  - name: Random rarity pack and card price might XXX
+    priceChangeType: 5
+  - name: Cards with Fire element might XXX price
+    priceChangeType: 6
+  - name: Cards with Earth element might XXX price
+    priceChangeType: 7
+  - name: Cards with Water element might XXX price
+    priceChangeType: 8
+  - name: Cards with Wind element might XXX price
+    priceChangeType: 9
+  - name: Cards with certain element might XXX price
+    priceChangeType: 10
+  - name: Cards with First Edition border might XXX price
+    priceChangeType: 11
+  - name: Cards with Silver border might XXX price
+    priceChangeType: 12
+  - name: Cards with Gold border might XXX price
+    priceChangeType: 13
+  - name: Cards with EX border might XXX price
+    priceChangeType: 14
+  - name: Cards with full art might XXX price
+    priceChangeType: 15
+  - name: Cards with certain border might XXX price
+    priceChangeType: 16
+  - name: All foil cards might XXX price
+    priceChangeType: 17
+  - name: All non-foil cards might XXX price
+    priceChangeType: 18
+  - name: Certain card packs or cards might XXX price
+    priceChangeType: 19
+  - name: Toys and figurine might XXX price
+    priceChangeType: 20
+  - name: Card packs and cards from Tetramon TCG might XXX price
+    priceChangeType: 21
+  m_CustomerReviewTextDataTableList:
+  - customerReviewType: 0
+    bad_TextList:
+    - Worst experience, there is nothing I want in the shop.
+    - First time and the last time!
+    - If i can rate 0 star i will.
+    - Bad experience
+    - Don't think I will be back
+    - Meh...
+    - Don't feel like coming back
+    - Don't overwork the staff please...
+    - Used to love coming here, but I think I'll pass next time.
+    - Worst experience, there is nothing I want in the shop.
+    normal_TextList:
+    - It's an ok shop, might visit again.
+    - Seems fine to me, had some fun time!
+    - Fine shop I guess
+    - It's ok, could be better
+    - It's fine
+    good_TextList:
+    - Good service, kind shop owner.
+    - Good shop!
+    - Really like XXX!
+    - VERY GOOD!
+    - XXX is the best card shop, will visit again!
+    - I make my deck with the packs I bought from XXX. I won the tournament. Thanks
+    - Staff is friendly and services are great!
+    - Staff is friendly and willing to help customer!
+    - Good stuff, great service!
+    - Genuinely recommend XXX!
+    - Fast and reliable seller!
+    - BEST SHOP XXX
+  - customerReviewType: 1
+    bad_TextList:
+    - This shop does not sell YYY
+    - Where is YYY?
+    - XXX does not sell YYY!!
+    - Why no YYY?
+    - I drove 50 miles to this shop to get YYY and they said they sold out? What a bummer!
+    - OH do you ever restock your stuff? Where is YYY!?
+    - Can't even get YYY for me? 1 star!
+    - I was psyched coz it's my son's birthday and I wanna get a YYY for him. Dale told me I can get YYY here but I guess he was lying. Now we are no longer friends.
+    normal_TextList:
+    - Do you sell YYY?
+    - I like XXX, just wish they sell YYY
+    - I bought some stuff I wanted, but can't find YYY
+    - I want YYY
+    good_TextList:
+    - Not bad, good shop to buy YYY.
+    - Good variety of things here at XXX.
+    - I got my YYY here, worth the visit.
+    - Plenty of products here, I love it!
+    - Many things at XXX!
+    - Amazing experience, got everything I wanted
+    - I didn't know what I needed until I came to this shop. Now I'm broke taking every last YYY off the shelves!
+    - It's a small shop but it packs a punch.
+    - Been looking for YYY in the last 3 shops but can't find 'em, thrilled to find it here!
+    - This place may be new but that owner sure knows what scratches a good 'ol TCG itch!
+    - 'Word of caution: only bring cash to this shop else you might rack up debts buying too much stuff!'
+    - If you're a TCG card collector, they have everything you can think of here.
+  - customerReviewType: 2
+    bad_TextList:
+    - Don't buy from XXX, way overpriced!
+    - YYY here is way overpriced! Shop elsewhere...
+    - Card shop with ridiculous product pricing.
+    - Unfair price on YYY.
+    - Expensive, do they weight the packs?
+    - Things are good, but it was so expensive.
+    - What a rip off! They tryna sell YYY so much more expensive from that other shop I went last week. No deal.
+    - Look carefully before you pay! Don't get ripped off like me!
+    - Oh they think they could pull one by setting crazy prices eh.. Nah, not for this smart customer. I'm buying YYY somewhere else
+    normal_TextList:
+    - It's ok, I feel that they are a bit pricey.
+    - YYY is a little expensive.
+    - Alright pricing, could be cheaper.
+    - This shop is definitely overcharging the customers for the YYY..
+    - Ugh.. I feel mixed. On one hand I can find most stuff, on the other hand, YYY is quite pricey.
+    - I hope they have some discount soon for YYY.
+    - The price for YYY was not that bad.. But not super great deals either.
+    good_TextList:
+    - Good price for the products here!
+    - Really cheap, will come again!
+    - Very cheap, will visit soon!
+    - YYY is really cheap, thank you!
+    - Absolutely a steal for YYY! Didn't expect that price here.
+    - Wow I'd definitely come back here just for the YYY! Hope they keep the price tho.
+    - I enjoy bargain hunting in this shop, I don't know how they keep the lights on with these prices!
+    - Love the prices here! Definitely getting what I need and not breaking the bank.
+  - customerReviewType: 3
+    bad_TextList:
+    - Card shop with ridiculous card pricing.
+    - Unfair price on the singles...
+    - Card price is EXPENSIVE!
+    - Buying cards here feels like a scam
+    - I want to buy some singles but it's kinda expensive
+    - Really pricey on some of the cards
+    - They are literally stealing my lunch money and trying to get away with that card pricing..
+    - Those singles are so expensive I don't even know who buys them.
+    - Woah did the shop think money grows on trees? Those cards are expensive as hell!
+    - Did they think they are the ONLY shop in town that sells cards??? With that price I hope noone buys them!
+    - Can I lodge a complaint for those exorbitant card prices?
+    normal_TextList:
+    - It's ok, I feel that the cards are a bit pricey.
+    - Ok pricing
+    - Alright pricing, singles could be cheaper.
+    - Argh the singles are staring at me but I ain't got no money to buy them.
+    good_TextList:
+    - Not bad, good shop to buy cards.
+    - Good price for the cards here!
+    - The card is really cheap!
+    - Love the cards I boought at XXX.
+  - customerReviewType: 4
+    bad_TextList:
+    - They don't sell card here...
+    - Can't find the cards I wanted
+    - Can't find the cards I wanted
+    - Can't find the cards I wanted
+    - Can't find the cards I wanted
+    - Can't find the cards I wanted
+    normal_TextList:
+    - I found some common cards here.
+    - I come here to get staples all the time, wish there are rare cards.
+    - Good mix of card varieties.
+    good_TextList:
+    - Saw some really rare cards
+    - They have an awesome collection in XXX!
+    - A lot of rare cards here
+    - The collection here is awesome!
+  - customerReviewType: 5
+    bad_TextList:
+    - Card shop with ridiculous fee.
+    - Unfair price for playing here.
+    - A little expensive to play here but ok I guess
+    normal_TextList:
+    - Fair price to play here .
+    - Nice time here, fee is a little high.
+    - I have nice time playing, a little expensive though
+    good_TextList:
+    - Good time playing here.
+    - This place is nice to play at!
+    - Comfortable, cozy. I love to play here.
+  - customerReviewType: 6
+    bad_TextList:
+    - Will not visit anymore, too smelly...
+    - STINKS!!!
+    - I had to get out as soon as I got in XXX, unbearable smell
+    - Oh god, I can't play here with the smells.
+    - I don't like the smell.
+    - A little smelly at XXX, I don't really like it.
+    - Man some of these customers' BO are nasty!
+    - No more visits for me. This dude infront of me was reaching his arm for something on the top shelf, and man I swear I could cry!
+    - Urgh.. That body odour is making my head spin!
+    - It's a bad day to have nose
+    normal_TextList:
+    - A little smelly but bearable I guess.
+    - It smells.
+    - Well some of the customers smell weird, but I guess I could just stay away from them.
+    - It stinks in this shop.. I couldn't breath
+    - It stinks a bit.
+    good_TextList:
+    - Not bad, quite clean!
+    - XXX tries to keep it clean, I respect that!
+    - XXX is clean, I love it!!
+    - This store is clean, thank you!!
+    - I love this store, no smell at all.
+    - Thumbs up for those spray! At least no more stinks on the players when I sit down and play cards.
+    - The place is neat and tidy.
+    - Good job keeping this place stink-free!
+    - For a TCG Card Shop, this place smells like roses!
+  - customerReviewType: 7
+    bad_TextList:
+    - Can't get in the store...
+    - The entrance is blocked!?
+    - I want to buy some cards but can't get into the store.
+    - Why is the door blocked!?
+    - If I knew the damn entrance is blocked off in this dump, I would have slept in.
+    - They setup some stuff to block the entrance, I wonder why?
+    - How do they expect us to get into this place?
+    normal_TextList: []
+    good_TextList: []
+  - customerReviewType: 8
+    bad_TextList:
+    - The owner just keeps opening card pack at the corner...
+    - Owner just ripping packs while I do my shopping
+    - Thought I saw someone weird opening packs at the shop corner, turns out it's the owner of XXX
+    - Ok is it just me or is it normal for the owner to be opening cardpacks all day?!
+    - That guy must have ripped up cases of card packs by now..
+    normal_TextList: []
+    good_TextList: []
+  - customerReviewType: 9
+    bad_TextList:
+    - The owner gave me a bunch of coins as change, why
+    - What am I supposed to do with all these coins!?
+    - Could've give me proper change, got a bag of coins instead...
+    - The owner gave me a lot of coins for some reason
+    - Did they ran out of money or something? I was handed a bunch of coins!
+    normal_TextList: []
+    good_TextList: []
+  - customerReviewType: 10
+    bad_TextList: []
+    normal_TextList: []
+    good_TextList:
+    - Very good, I highly recommend this shop. The owner put out free cards, just a joy to support this shop.
+    - One of the best TCG shops. Sells at fair prices and gives free cards instead of overcharging like competing shops.
+    - Very friendly and honest shop with a big passion for trading card games, thank you for the free cards!
+    - Best service. Keep up the good work!!
+    - Free bulk cards!
+    - I like that the owner put up free bulk cards for us, keeps the TCG community alive.
+    - Absolute peak TCG experience
+    - The owner is a certified gigachad of the trading card world. Helped me find every single card I needed for free!
+    - Peak customer service.
+    - The shop is fantastic, but honestly the owner is the real MVP.
+    - Amazing shop! Thanks for the free cards!!
+    - Found the cards I needed in the free bulk bin, thank you!
+    - Thank you very much for the free cards. Now I can finally play!
+    - Thanks for the free cards!
+    - Awesome, found some cards I needed in the bulk bin!
+  - customerReviewType: 11
+    bad_TextList:
+    - The shop is so dimly lit that I could barely read the card labels. It felt like I needed a flashlight just to see the prices.
+    - The store is way too dark, especially at night. I kept squinting just to look at the cards...
+    - I love card shops, but this one? Practically a cave. It's uncomfortable to shop when you can't see what you're buying
+    - I had to hold the cards up to my phone's flashlight just to make out the text.
+    - Too dark! The lighting makes it impossible to appreciate the artwork on the cards.
+    - I need a night vision goggles to play in this shop lol
+    - This place is ridiculously dark. I'm here to buy cards, not test my ability to navigate a cave. Turn on some lights or hand out flashlights at the door.
+    - I can't believe a store expects customers to shop in near darkness. It's impossible to see the cards, the shelves, or anything else. Completely unacceptable.
+    - Interesting experience playing in the dark, I think I managed to steal one of my opponent's card without him noticing, or maybe it is my own card? I have no idea
+    - Hard to play when you can't see the cards
+    normal_TextList:
+    - The shop is so dimly lit that I could barely read the card labels. It felt like I needed a flashlight just to see the prices.
+    - The store is way too dark, especially at night. I kept squinting just to look at the cards...
+    - I love card shops, but this one? Practically a cave. It's uncomfortable to shop when you can't see what you're buying
+    - I had to hold the cards up to my phone's flashlight just to make out the text.
+    - Too dark! The lighting makes it impossible to appreciate the artwork on the cards.
+    - I need a night vision goggles to play in this shop lol
+    - This place is ridiculously dark. I'm here to buy cards, not test my ability to navigate a cave. Turn on some lights or hand out flashlights at the door.
+    - I can't believe a store expects customers to shop in near darkness. It's impossible to see the cards, the shelves, or anything else. Completely unacceptable.
+    - Interesting experience playing in the dark, I think I managed to steal one of my opponent's card without him noticing, or maybe it is my own card? I have no idea
+    - Hard to play when you can't see the cards
+    good_TextList: []
+  - customerReviewType: 12
+    bad_TextList:
+    - The tournament was very poorly organized. For an event with an entry fee, I expected much better planning.
+    - Very frustrating tournament experience.
+    - Not a great environment for a competitive TCG event.
+    - I am disappointed with the tournament and felt misled.
+    - I was really excited for this tournament, but it ended up being a letdown.
+    - Poor tournament organization, long waits, not worth the time or money.
+    - This was one of the worst TCG tournaments I've ever attended. Total chaos from start to finish.
+    - The prizes were NOT what was advertised!
+    - What an embarrassing tournament. Poor planning, poor execution. I will not be coming back.
+    - This tournament was a complete dumpster fire.
+    - Entry fee taken, promises made, and none of them kept. The prizes were a joke compared to what was advertised.
+    - Once the tournament started, it was chaos. Organizers clearly didn't know what they were doing.
+    normal_TextList: []
+    good_TextList: []
+  - customerReviewType: 13
+    bad_TextList:
+    - My friend earned a prize, and the shop refused to honor it. That's unacceptable.
+    - The shop let my friend win, then acted like the prize didn't exist.
+    - Watching the shop deny my friend's prize completely ruined the event.
+    - My friend did everything right, but the shop wouldn't give the promised reward.
+    - The shop made promises it didn't keep. My friend deserved that prize.
+    - It's hard to support a shop that won't honor prizes fairly.
+    - My friend won fairly, yet the shop refused to make things right.
+    - The shop handled the tournament poorly by not honoring the prize.
+    - I felt bad for my friend after the shop denied the reward.
+    - The shop should stand behind its own tournament prizes.
+    - My friend left empty handed because the shop wouldn't honor the prize.
+    - It's disappointing when a shop doesn't keep its word.
+    - My friend earned the reward, but the shop failed to deliver.
+    - The shop's handling of the prize left a terrible impression.
+    - I won't trust this shop's tournaments after what happened to my friend.
+    - The shop had every opportunity to fix the issue but didn't.
+    - My friend's tournament win deserved reward, not excuses.
+    - The shop's refusal to honor the prize overshadowed the whole event.
+    - We came for a fair tournament, not broken promises.
+    - My friend earned the prize, but the shop let everyone down.
+    - Disappointing shop for missing prize.
+    - If prizes aren't honored, why compete at all?
+    - The shop made the tournament feel pointless by denying the reward.
+    - My friend didn’t get his prize in the tournament!
+    - The shop needs to take responsibility for its tournament prizes.
+    - My friend deserved better treatment than this.
+    - The shop's credibility took a hit after this tournament incident.
+    - It shouldn't be this difficult for a shop to honor a prize.
+    - My friend followed every rule, but the shop didn't follow through.
+    - The shop turned a fun event into a frustrating experience.
+    - The missing prize reflects poorly on the shop's organization.
+    - I can't recommend a shop that doesn't honor its rewards.
+    - The shop should value players enough to keep its promises.
+    - My friend earned that prize, and the shop should have acknowledged it.
+    - Broken promises hurt the community more than the missing prize itself.
+    - The shop's handling of the situation was disappointing from start to finish.
+    - We expected a celebration, not an argument over a prize.
+    - My friend was treated unfairly after winning.
+    - The shop needs to improve how it handles tournament rewards.
+    - It's frustrating to watch a shop ignore a legitimate prize claim.
+    - My friend left feeling cheated by the shop!
+    - The shop should have done the right thing and honored the reward.
+    - This shop lost our trust after refusing the prize.
+    - A tournament is only as good as the organizers' integrity.
+    - The shop failed to recognize my friend's hard earned result.
+    - I expected accountability, but all we got were excuses.
+    - The shop should rethink how it treats tournament winners.
+    - The event could have ended on a high note if the shop had honored the prize.
+    - This shop's refusal to honor the promised prize overshadowed everything else.
+    - My buddy won fair and square, but the shop acted like the prize never existed.
+    - Hard to support a shop that won't stand by its own prize pool.
+    - My friend earned the reward, but the shop found every excuse not to hand it over.
+    - The event was fun until the shop refused to honor the winnings.
+    - The shop lost a lot of trust after this tournament.
+    - A missing prize turned a great day into a bad memory.
+    - It's not a good look when a shop ignores its winners.
+    - I hope future players don't experience what my friend did.
+    - A simple promise should have been easy to keep.
+    - My friend won the match but lost faith in the shop.
+    - The event deserved a better ending than this.
+    - The shop failed to recognize an earned victory.
+    - The excitement ended the moment the shop denied the reward.
+    - The shop should be held accountable for its tournament promises.
+    - Great games, disappointing finish because of the missing prize.
+    normal_TextList: []
+    good_TextList: []
+  m_GamepadCtrlBtnSpriteList:
+  - {fileID: 21300000, guid: 9730968c867738b45a083b22fd116554, type: 2}
+  - {fileID: 21300000, guid: 5832e60475282614ea1fa197b368a049, type: 2}
+  - {fileID: 21300000, guid: bad2073e052c2254197dd3083d987658, type: 2}
+  - {fileID: 21300000, guid: 2f006824eda91eb4da8fdb23722d2e28, type: 2}
+  - {fileID: 21300000, guid: e678587cfc1dbb34fb7d08830add67bc, type: 2}
+  - {fileID: 21300000, guid: 7f6894298dc8b5a47b65ec55e9371e39, type: 2}
+  - {fileID: 21300000, guid: e06fbe249d6c2ad41b445c7d8fc2209d, type: 2}
+  - {fileID: 21300000, guid: 63456386c9decfc49a2e28f7c0bd8d5e, type: 2}
+  - {fileID: 21300000, guid: 439549b27fb542149a8abed44c22495e, type: 2}
+  - {fileID: 21300000, guid: 97086d1b7e4a71b40a3efcbb543a740f, type: 2}
+  - {fileID: 21300000, guid: 7893d85b6bdc05042ab2cff532dbcc59, type: 2}
+  - {fileID: 21300000, guid: ccb0ab4b17544fd46808479faae3ed1c, type: 2}
+  - {fileID: 21300000, guid: 5ec610c8307817d4bada8271d5048539, type: 2}
+  - {fileID: 21300000, guid: faa137f4efa93cf4a940a42db5472374, type: 2}
+  - {fileID: 21300000, guid: 74c9ec7d8a43f5c40abe983d3ece904e, type: 2}
+  - {fileID: 21300000, guid: 034524c8d62dfec438fed1902caa6f37, type: 2}
+  - {fileID: 21300000, guid: 1f7379acb5f1c8b4c922c8ead2dcb148, type: 2}
+  - {fileID: 21300000, guid: 5ecc228cfa2ea9f48b87b6c6672daecc, type: 2}
+  - {fileID: 21300000, guid: f4e99d3a722fb1645b7fcb60e093d927, type: 2}
+  - {fileID: 21300000, guid: a97c53c2a234a77489f31a98ebfd24e3, type: 2}
+  - {fileID: 21300000, guid: 1f3a3f9fc972cb1458940ec3a2c84f64, type: 2}
+  - {fileID: 21300000, guid: e9c915d037cc77b4bb063b92aee33efb, type: 2}
+  - {fileID: 21300000, guid: 929375a7159581a49bce56d3c1ee3c63, type: 2}
+  - {fileID: 21300000, guid: 257482bd1fbfa0e4d9b9234e8bd5676d, type: 2}
+  - {fileID: 0}
+  - {fileID: 21300000, guid: eae396a22b177a347bd8c948bac98a1c, type: 2}
+  m_XBoxCtrlBtnSpriteList:
+  - {fileID: 21300000, guid: 5453d32c337d8274ab67984292fb07c8, type: 2}
+  - {fileID: 21300000, guid: 0012b0529a246534a8e88a0f7bb68478, type: 2}
+  - {fileID: 21300000, guid: 0f27a4024b301aa40a28e80b86116c8e, type: 2}
+  - {fileID: 21300000, guid: 028a1d3e4309f874b8b9a5d5ce4e4ea3, type: 2}
+  - {fileID: 21300000, guid: d0c9986fe844ed6489217b6b6c367b80, type: 2}
+  - {fileID: 21300000, guid: 6e578ded24933ea41a5a80c2650cf96a, type: 2}
+  - {fileID: 21300000, guid: b5236e3e39949e746925a6a679171cb3, type: 2}
+  - {fileID: 21300000, guid: 5913e1c8ee5c43b45995d503bad22098, type: 2}
+  - {fileID: 21300000, guid: 89b5c781b36438f4885ce9f36a237cb5, type: 2}
+  - {fileID: 21300000, guid: 3151725757aa7af45a368e388f5eb87c, type: 2}
+  - {fileID: 21300000, guid: e19f8698ac16dfb439f5723f91b0a07c, type: 2}
+  - {fileID: 21300000, guid: 6fea0bb6eb4c8c74cbe53e662e5a4e8d, type: 2}
+  - {fileID: 21300000, guid: fb17f0cc4b17a1942bc56235689df68c, type: 2}
+  - {fileID: 21300000, guid: 327484a53c828504a94c6340f466a525, type: 2}
+  - {fileID: 21300000, guid: 9fabe87bf96605b479dccd184f5d91a9, type: 2}
+  - {fileID: 21300000, guid: b43bb9988eff7a74c84b9feb71f8ef97, type: 2}
+  - {fileID: 21300000, guid: aeca222c04f28354287ee80c2ec3b17a, type: 2}
+  - {fileID: 21300000, guid: c9df4c3e73040734ebadefd420b3989d, type: 2}
+  - {fileID: 21300000, guid: 072e8b6036f74d5418127629fd02da39, type: 2}
+  - {fileID: 21300000, guid: 13fa4380b7a529d48818f44912ec0c39, type: 2}
+  - {fileID: 21300000, guid: 2876571ef01efc84682d778f667a3dd3, type: 2}
+  - {fileID: 21300000, guid: 989b8f6a85855594f86ee7c7f2a341e3, type: 2}
+  - {fileID: 21300000, guid: 8f20500b7d668874784da65c8ade6b76, type: 2}
+  - {fileID: 21300000, guid: b21f74cb777aad542a740cbcd3738c3b, type: 2}
+  - {fileID: 21300000, guid: 81683657017091b48952378017b962c0, type: 2}
+  - {fileID: 21300000, guid: b274feac11f926b48adfbc1668114cb0, type: 2}
+  m_PSCtrlBtnSpriteList:
+  - {fileID: 21300000, guid: b1516dd1ed1777c43b7ddc15724c4fd6, type: 2}
+  - {fileID: 21300000, guid: dd79ee019510f6f4c9d4f65a222f8345, type: 2}
+  - {fileID: 21300000, guid: 45910064af5fd18408c4cce2629c7c12, type: 2}
+  - {fileID: 21300000, guid: d879553119c07c24c861965c2071ec24, type: 2}
+  - {fileID: 21300000, guid: 16e114e8c195c3841bb9993ce7fd6f8a, type: 2}
+  - {fileID: 21300000, guid: 25c068ca9f1100a40b0ce05866fb1ad5, type: 2}
+  - {fileID: 21300000, guid: aaa027452a5b4e94e847e4a7e8fc7f8f, type: 2}
+  - {fileID: 21300000, guid: 4b784d09d1ac8d24fbc96a307af53a64, type: 2}
+  - {fileID: 21300000, guid: 982dccd75a81dae4ca5229c2333f3c94, type: 2}
+  - {fileID: 21300000, guid: f4b7254159a2b904e850a2b561d4e79b, type: 2}
+  - {fileID: 21300000, guid: 8e3221f9fe96b674b9bac9c91b0cf6bc, type: 2}
+  - {fileID: 21300000, guid: ebacc0a23674d7b47993b8653fa650f8, type: 2}
+  - {fileID: 21300000, guid: d6694b114fc0f4c45bf2a846e9140740, type: 2}
+  - {fileID: 21300000, guid: 8906927895f4bc34b9b49cd70cff9992, type: 2}
+  - {fileID: 21300000, guid: f72c4561e6e28a84bbbb34673586ac84, type: 2}
+  - {fileID: 21300000, guid: 00e71ebc2da29f9469d072527d146c55, type: 2}
+  - {fileID: 21300000, guid: d9abd821e524b9046887d956652709af, type: 2}
+  - {fileID: 21300000, guid: 1b17574a14e5ba14a9f73692646a3207, type: 2}
+  - {fileID: 21300000, guid: ac45c568f1a1b2640b290fef39df1983, type: 2}
+  - {fileID: 21300000, guid: d4f5be04d2dbdfd4e8265f1eacede230, type: 2}
+  - {fileID: 21300000, guid: 2df4bbbce89aae8499d777704b1531b5, type: 2}
+  - {fileID: 21300000, guid: d986c6f80e28f6145a9fb6d56580976d, type: 2}
+  - {fileID: 21300000, guid: 539a5e30c5dcc584eac000ca8f257c69, type: 2}
+  - {fileID: 21300000, guid: d39c6824eeda7584689e4379efa3dcb9, type: 2}
+  - {fileID: 21300000, guid: 64618e078e6f5d34d9bced88639c71a1, type: 2}
+  - {fileID: 21300000, guid: 1a2b994714de5b74cb0e2d8e27a650f8, type: 2}
+  m_PS4CtrlBtnSpriteList:
+  - {fileID: 21300000, guid: 65569b0a2dbdbf743bbcb9f6d8b633c0, type: 2}
+  - {fileID: 21300000, guid: ba0f255768de15748a869cf370c3f6a8, type: 2}
+  - {fileID: 21300000, guid: 323f6143b8cd5bc48b2fc2702f3c6410, type: 2}
+  - {fileID: 21300000, guid: 24c53a1b3b0cb854da9cf965be4d3443, type: 2}
+  - {fileID: 21300000, guid: 0a566acc361f5004eaa40f757f839bbf, type: 2}
+  - {fileID: 21300000, guid: f9195f3029a628549a0efe2364b39582, type: 2}
+  - {fileID: 21300000, guid: 9ded9a0de39aa85418eb3ce6c782ec74, type: 2}
+  - {fileID: 21300000, guid: 3b2fb081d052c7f46af129e6a14f85a4, type: 2}
+  - {fileID: 21300000, guid: ad20a1cd2f7ce4840a8eed2da570c25f, type: 2}
+  - {fileID: 21300000, guid: 75fbe1a04f9adc243be207c742da0dc4, type: 2}
+  - {fileID: 21300000, guid: 6bf0a621afb227d4ebd4c1bb76237985, type: 2}
+  - {fileID: 21300000, guid: c8285c23058dde546bc462908e1b0121, type: 2}
+  - {fileID: 21300000, guid: 7910e9a1e1d8db64c9d7b6295ae28a99, type: 2}
+  - {fileID: 21300000, guid: 76adf106c8bb190448a96de232df52fc, type: 2}
+  - {fileID: 21300000, guid: b73edc75420dde54898c7d0754531f26, type: 2}
+  - {fileID: 21300000, guid: 81b3ed483ca0d5648888ea4f19a1a191, type: 2}
+  - {fileID: 21300000, guid: ffbb206475627804c9bca727103bd475, type: 2}
+  - {fileID: 21300000, guid: 913960b4060bcc64c9883b14155f2c8a, type: 2}
+  - {fileID: 21300000, guid: 071564a2525050645affcb16e478777a, type: 2}
+  - {fileID: 21300000, guid: 9f97c046a8c29174899419ec243e3895, type: 2}
+  - {fileID: 21300000, guid: 53b48cd2d9428c549b7bb9035b917c6a, type: 2}
+  - {fileID: 21300000, guid: c8c7520be32cef74d875ef8be4016cd4, type: 2}
+  - {fileID: 21300000, guid: 97eebf5c901878f499cd83f8ea54e164, type: 2}
+  - {fileID: 21300000, guid: 5bc081e57f8562f4982e457ed9ce6037, type: 2}
+  - {fileID: 21300000, guid: 23f6320d915a70a4889e75c7c3ffb231, type: 2}
+  - {fileID: 21300000, guid: 5ce6fa9357a456f4187a311c25208a38, type: 2}
+  m_SwitchCtrlBtnSpriteList:
+  - {fileID: 21300000, guid: 14bca5af92301a348a7dfc8d3357d724, type: 2}
+  - {fileID: 21300000, guid: 633009703fcd4994c95b67feebe08727, type: 2}
+  - {fileID: 21300000, guid: 08cab865896213d488a2aba5d8868626, type: 2}
+  - {fileID: 21300000, guid: 6e6b8eab1d4d2454cb4d48fafb2940a2, type: 2}
+  - {fileID: 21300000, guid: 8a236b80968fab7468137aabc04dbbc2, type: 3}
+  - {fileID: 21300000, guid: 109f34a108c3b504ba8f98d122165c72, type: 3}
+  - {fileID: 21300000, guid: 17c3aebe04ea01346af6d5e0207709a7, type: 3}
+  - {fileID: 21300000, guid: 60d4d68b947795d46be701c21abde32d, type: 3}
+  - {fileID: 21300000, guid: 670473abda219f144a28f290e489ac8f, type: 2}
+  - {fileID: 21300000, guid: 412c06713cbd31341a01783111b12383, type: 2}
+  - {fileID: 21300000, guid: c3b2415508357d64a8e7dafd5eb326ae, type: 2}
+  - {fileID: 21300000, guid: 9a8ddd393e979b8448c771fa57a53c1d, type: 2}
+  - {fileID: 21300000, guid: 31095f7765d572642bd0399d2acf61e1, type: 2}
+  - {fileID: 21300000, guid: 0e76de5a764e40746893c3f650ea3a15, type: 2}
+  - {fileID: 21300000, guid: 1369aff304be81740b1fd371836e8f3f, type: 2}
+  - {fileID: 21300000, guid: b9c0a3d3f8f67c24c8260782788b563c, type: 2}
+  - {fileID: 21300000, guid: ef6f7e434cbc8b44bbe73c2e24e9d390, type: 2}
+  - {fileID: 21300000, guid: 4494b3b51de865f46b0728568011b288, type: 2}
+  - {fileID: 21300000, guid: 394daeeb81dd5444e9a59efce76d348b, type: 2}
+  - {fileID: 21300000, guid: 01655bc6757cf064a9b7578461859790, type: 2}
+  - {fileID: 21300000, guid: 04c1112ed1f7c804c98cdeeceb040079, type: 2}
+  - {fileID: 21300000, guid: 5eaec95587260c143b5171c4d612a583, type: 2}
+  - {fileID: 21300000, guid: cfc5e6d2209b4eb4485646b981461deb, type: 2}
+  - {fileID: 21300000, guid: a644388b7ec4e6b41a079fe23b3fad84, type: 2}
+  - {fileID: 21300000, guid: ba510ae4e274d1545b9169e4ef065264, type: 2}
+  - {fileID: 21300000, guid: e9c50582978aed946ac47a56e1bb048b, type: 3}
+  m_KeyboardBtnImage: {fileID: 21300000, guid: 3a453b93c46b86c439e61a73d80c3579, type: 3}
+  m_LeftMouseClickImage: {fileID: 21300000, guid: c2e92cdaa8e99894290a53f4d9722e95, type: 3}
+  m_RightMouseClickImage: {fileID: 21300000, guid: ceddc5af2b6c37b4c985c0ae25e25308, type: 3}
+  m_LeftMouseHoldImage: {fileID: 21300000, guid: cf687cc5d85f7604d89a63866324f65a, type: 3}
+  m_RightMouseHoldImage: {fileID: 21300000, guid: f0a999cc934541845b77a79a5f3d49fa, type: 3}
+  m_MiddleMouseScrollImage: {fileID: 21300000, guid: bffa83c62ddbf734bb5264b138d63f7d, type: 3}
+  m_EnterImage: {fileID: 21300000, guid: e6796dded1cdd6243aa7bb3db6bff859, type: 3}
+  m_SpacebarImage: {fileID: 21300000, guid: 3aecef6c1cbf6f84f8d63d6bf308b1f6, type: 3}
+  m_TabImage: {fileID: 21300000, guid: 618e9e23b3e97f341b909b7b2ef7dd55, type: 3}
+  m_ShiftImage: {fileID: 21300000, guid: 56a5c79627949f14899d7b4a601aed52, type: 3}
+  m_QuestionMarkImage: {fileID: 21300000, guid: 32d30553527ca7d459f9a9eb52a9ffef, type: 3}
+  m_CtrlImage: {fileID: 21300000, guid: 9574687a633e08349bb14a98fc4665bc, type: 3}

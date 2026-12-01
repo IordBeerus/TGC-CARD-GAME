@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Bushes_01
+  m_Shader: {fileID: 4800000, guid: 812610a00a36a424ca79d8b6e823cb88, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _ALPHATEST_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 1
+  m_CustomRenderQueue: 2000
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+      _Base_Color:
+        m_Texture: {fileID: 2800000, guid: 0d741fc861e3cee41815d707d8869b52, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Mask:
+        m_Texture: {fileID: 2800000, guid: 16294b9979c5c1a468032a16b2328a32, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Noise:
+        m_Texture: {fileID: 2800000, guid: 8bac7bc60badda742ad77d9e963fa3f6, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _Normal:
+        m_Texture: {fileID: 2800000, guid: 90f94e95e588d264b980f2c3e76fc5e8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+      _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: {}
+    m_Floats:
+      _ASEOutlineWidth: 0
+      _Ambient_Occlusion: 0.83
+      _Amplitude: 0.15
+      _BumpScale: 1
+      _Cutoff: 0.75
+      _DetailNormalMapScale: 1
+      _DstBlend: 0
+      _GlossMapScale: 1
+      _Glossiness: 0
+      _GlossyReflections: 1
+      _Metallic: 0.098
+      _Mode: 1
+      _NormalScale: 1.1336533
+      _OcclusionStrength: 1
+      _Parallax: 0.02
+      _Scale_Normal: 0
+      _SmoothnessTextureChannel: 0
+      _Smoothness_Power: -3
+      _SpecularHighlights: 1
+      _SrcBlend: 1
+      _Tilling_Color: 1.49
+      _UVSec: 0
+      _Wind: 2.24
+      _WindPower: 0.075
+      _WindScale: 0.131
+      _WindSpeed: 0.274
+      _Wind_Size: 0.337
+      _Wind_Speed: 1.31
+      _ZWrite: 1
+      __dirty: 0
+    m_Colors:
+      _ASEOutlineColor: {r: 0, g: 0, b: 0, a: 0}
+      _AlbedoColor: {r: 1, g: 1, b: 1, a: 0}
+      _Color: {r: 1, g: 1, b: 1, a: 1}
+      _Color_Tilling: {r: 1, g: 1, b: 1, a: 0}
+      _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+      _Tilling: {r: 2.3, g: 1.6, b: 0, a: 0}
+      _Tint: {r: 0.7397911, g: 0.8207547, b: 0.71622455, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 0

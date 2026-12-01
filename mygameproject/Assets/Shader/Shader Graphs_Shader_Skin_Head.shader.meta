@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 6052152bc4593a94287d0da6e588367f
+timeCreated: 1796010643
+licenseType: Free
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures:
+  - _MFDetailMultiply_7a3bd1bc71454f2fa295c66ea8704d5f_Texture_1595795377_Texture2D: {fileID: 2800000, guid: 0878a354bf7dafa4ba9c881d269061e6, type: 3}
+  - _MFDetailTintable_0340e290422b4d5f9d5fab9ca82c915f_Texture_1595795377_Texture2D: {fileID: 2800000, guid: 6c314e84d6a158a43a7ce3bbfb74cefc, type: 3}
+  - _MFNormalAndCurvature_dd40a98747214256b5c1de5d17afd99a_CurvatureTexture_1595795377_Texture2D: {fileID: 2800000, guid: 899c63a8c3c858d49bd9c038363b79ef, type: 3}
+  - _MFNormalAndCurvature_dd40a98747214256b5c1de5d17afd99a_NormalTexture_2013629249_Texture2D: {fileID: 2800000, guid: df0a78954045b584089b9573f7aa5786, type: 3}
+  - _SampleTexture2D_2f03c0025ae3451bab1ff3475f242b00_Texture_1_Texture2D: {fileID: 2800000, guid: bb7f92edfacbb874ab430d5adc676b8f, type: 3}
+  - _SampleTexture2D_44e811d4910343f9be45e5701141b6d3_Texture_1_Texture2D: {fileID: 2800000, guid: 3a60cf535f93415448f35eb565b49853, type: 3}
+  - _SampleTexture2D_66a4ca3338f9458881afb1f05688e301_Texture_1_Texture2D: {fileID: 2800000, guid: 1004ea29dd58a2c4e9741736ad3d48a0, type: 3}
+  - _SampleTexture2D_b092676118094554bb9761a8ec83ad73_Texture_1_Texture2D: {fileID: 2800000, guid: 7724942c226e7ee46a04643acfec1b6d, type: 3}
+  userData:
+  assetBundleName:
+  assetBundleVariant:
