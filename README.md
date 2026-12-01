@@ -13,11 +13,13 @@ with AssetRipper and brought back to a playable state.
 
 **https://iordbeerus.github.io/TGC-CARD-GAME/**
 
-GitHub Pages serves the player page from `docs/`; the game data is too large for a Pages site
+GitHub Pages is configured with its source set to the `docs/` folder of `main`, so that address
+serves `docs/index.html` directly. The game data is too large for a Pages site
 (1 GB cap) and too large for one git file (100 MB cap), so it lives in `web-data/` as 13 ~90 MB
 parts. The page downloads them from `raw.githubusercontent.com` (which allows cross-origin
 reads), stitches them back into the original gzip file, unpacks it in the browser and hands the
-result to Unity. Expect a ~1.2 GB download the first time; the parts are cached by the browser.
+result to Unity. Expect a ~1.2 GB download the first time; the browser caches the parts, and the
+part URLs carry the data file's hash so a rebuild is picked up instead of a stale copy.
 
 Regenerate the pieces after a new Unity build:
 
