@@ -1,0 +1,74 @@
+{
+  "source": "WebGLBuild/Build/WebGLBuild.data.unityweb",
+  "size": 1224202097,
+  "sha256": "a8a0eec361ec45468945fc2c0e981a5af3c1eb90cdda70b474f0078c2e4735cf",
+  "contentEncoding": "gzip",
+  "baseUrl": "https://raw.githubusercontent.com/IordBeerus/TGC-CARD-GAME/main/web-data/",
+  "chunks": [
+    {
+      "name": "data.part00.bin",
+      "size": 94371840,
+      "sha256": "2df66437cec1e810d2f7f84e2e37724de5a7f0e5a3acb04ff61a9e81ab4ce6a3"
+    },
+    {
+      "name": "data.part01.bin",
+      "size": 94371840,
+      "sha256": "1330b2b82129925116f27b1418304b37ec7e4df627bbdfed29a9b453f17a9270"
+    },
+    {
+      "name": "data.part02.bin",
+      "size": 94371840,
+      "sha256": "e2203e601767c7978e6e3fd40ec7c31a98c6652fb5f777595b7bd75dfe179cbd"
+    },
+    {
+      "name": "data.part03.bin",
+      "size": 94371840,
+      "sha256": "21506a893d0a8f69c8b8522add40c6e45de85a5de63226d8e0d7e2234a84ad2d"
+    },
+    {
+      "name": "data.part04.bin",
+      "size": 94371840,
+      "sha256": "e7c9dbd67562937133969b9ca6af92141f3be25283d42b7e28ea58176a520642"
+    },
+    {
+      "name": "data.part05.bin",
+      "size": 94371840,
+      "sha256": "c166e843616fb21bcff43ef4d7fb575d0a72869d62d5ee46cd588ddf5fd211b9"
+    },
+    {
+      "name": "data.part06.bin",
+      "size": 94371840,
+      "sha256": "6875df1d800154d2930dafe457c367e4025d6c1d53b935bcd0def287a16039b7"
+    },
+    {
+      "name": "data.part07.bin",
+      "size": 94371840,
+      "sha256": "fcaf3f27ac4d223f5a512ca8c6edfb691ce37ee3f2a36d6ce1636b501e2880c6"
+    },
+    {
+      "name": "data.part08.bin",
+      "size": 94371840,
+      "sha256": "cc49c0788598e2d93ce97aed79f5fbb6daaf635b6e9d14df1f6c56501caf0c5a"
+    },
+    {
+      "name": "data.part09.bin",
+      "size": 94371840,
+      "sha256": "91df19f7fbf0a87fc3fa1c14ccbde541a1d687bffe694430f8ba87b18ccaa8eb"
+    },
+    {
+      "name": "data.part10.bin",
+      "size": 94371840,
+      "sha256": "e3d23d4879b89a0595bbfbbff8f1a677f4de58766bc2d43613767c4cb5414ec7"
+    },
+    {
+      "name": "data.part11.bin",
+      "size": 94371840,
+      "sha256": "0febff433a8622af4b22ecb1a48d70d4eb8672ad2d876b3fcd871165915294ef"
+    },
+    {
+      "name": "data.part12.bin",
+      "size": 91740017,
+      "sha256": "ae63956f664c87bd38f060f96e0643060b62aaa9001a0e1b756231e97f15c6c6"
+    }
+  ]
+}
