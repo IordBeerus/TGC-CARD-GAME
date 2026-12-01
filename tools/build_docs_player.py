@@ -34,6 +34,9 @@ NEW_SCRIPT = r'''      // served from a local web server (see README), the chunk
       }
 
       async function downloadChunks(manifest) {
+        // version the URLs by content hash: a part that changed is fetched fresh, and an old
+        // cached answer (raw.githubusercontent caches 404s too) can never stick around
+        var version = (manifest.sha256 || "").slice(0, 12);
         var parts = new Array(manifest.chunks.length);
         var received = new Array(manifest.chunks.length).fill(0);
         var next = 0;
@@ -49,7 +52,8 @@ NEW_SCRIPT = r'''      // served from a local web server (see README), the chunk
             var index = next++;
             if (index >= manifest.chunks.length) return;
             var chunk = manifest.chunks[index];
-            var res = await fetch(RAW_BASE + chunk.name, { cache: "force-cache" });
+            var url = RAW_BASE + chunk.name + (version ? "?v=" + version : "");
+            var res = await fetch(url, { cache: "default" });
             if (!res.ok) throw new Error("could not download " + chunk.name + " (HTTP " + res.status + ")");
             var bytes = new Uint8Array(chunk.size);
             var offset = 0;
