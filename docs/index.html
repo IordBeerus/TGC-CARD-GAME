@@ -165,7 +165,7 @@
             var index = next++;
             if (index >= manifest.chunks.length) return;
             var chunk = manifest.chunks[index];
-            var res = await fetch(manifest.baseUrl + chunk.name, { cache: "force-cache" });
+            var res = await fetch(RAW_BASE + chunk.name, { cache: "force-cache" });
             if (!res.ok) throw new Error("could not download " + chunk.name + " (HTTP " + res.status + ")");
             var bytes = new Uint8Array(chunk.size);
             var offset = 0;
