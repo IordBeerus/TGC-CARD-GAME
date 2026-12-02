@@ -13,6 +13,19 @@ with AssetRipper and brought back to a playable state.
 
 **https://iordbeerus.github.io/TGC-CARD-GAME/**
 
+Same page, also mirrored on Vercel: **https://tgc-card-game.vercel.app/**
+
+The Vercel project serves only `docs/` (about 25 MB, under Hobby's 100 MB CLI upload
+limit); the 1.2 GB of game data still comes from `raw.githubusercontent.com` in both
+cases. Redeploy it by hand after a rebuild:
+
+```bash
+cd docs && vercel deploy --prod --yes
+```
+
+The project is not linked to the GitHub repo, so a `git push` will not redeploy it
+(a repo-root build would have no `index.html` and could take over the production URL).
+
 GitHub Pages is configured with its source set to the `docs/` folder of `main`, so that address
 serves `docs/index.html` directly. The game data is too large for a Pages site
 (1 GB cap) and too large for one git file (100 MB cap), so it lives in `web-data/` as 13 ~90 MB
