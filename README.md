@@ -1,7 +1,7 @@
 # TGC Card Game
 
 Unity reconstruction of **Card Shop Simulator** (`OPNeonGames`), rebuilt from the shipped Android build
-with AssetRipper and brought back to a playable state.
+with brought back to a playable state.
 
 - **Unity version:** `6000.0.66f2`
 - **Render pipeline:** built-in
