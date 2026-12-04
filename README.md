@@ -15,6 +15,8 @@ with brought back to a playable state.
 
 Same page, also mirrored on Vercel: **https://tgc-card-game.vercel.app/**
 
+Same page, also mirrored on Netlify: **https://andwasm.netlify.app/**
+
 The Vercel project serves only `docs/` (about 25 MB, under Hobby's 100 MB CLI upload
 limit); the 1.2 GB of game data still comes from `raw.githubusercontent.com` in both
 cases. Redeploy it by hand after a rebuild:
